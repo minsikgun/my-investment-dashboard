@@ -6,6 +6,7 @@
 - API 키도 필요 없습니다.
 """
 import json
+import time
 import urllib.parse
 import urllib.request
 import xml.etree.ElementTree as ET
@@ -64,10 +65,11 @@ def save_history(item):
         json.dumps(out, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
 
 
-def fetch_news(query, limit):
-    """구글 뉴스 RSS에서 최신 기사 제목과 링크를 가져옵니다."""
+def fetch_news(query, limit, lang="ko"):
+    """구글 뉴스 RSS에서 최신 기사 제목과 링크를 가져옵니다. lang: ko(한국어) / en(영어)"""
+    locale = "&hl=ko&gl=KR&ceid=KR:ko" if lang == "ko" else "&hl=en-US&gl=US&ceid=US:en"
     url = ("https://news.google.com/rss/search?q="
-           + urllib.parse.quote(query) + "&hl=ko&gl=KR&ceid=KR:ko")
+           + urllib.parse.quote(query) + locale)
     root = ET.fromstring(get(url))
     items = []
     for it in root.iter("item"):
@@ -86,6 +88,109 @@ def fetch_news(query, limit):
         if len(items) >= limit:
             break
     return items
+
+
+# ---------- 3단계: SEC 공시 ----------
+# SEC는 요청마다 연락처가 담긴 User-Agent를 요구합니다.
+SEC_UA = {"User-Agent": "my-investment-dashboard minsikgun@users.noreply.github.com"}
+
+FORM_KO = {
+    "10-K": "연간 사업보고서", "10-K/A": "연간 사업보고서(정정)",
+    "10-Q": "분기 보고서", "10-Q/A": "분기 보고서(정정)",
+    "8-K": "주요 사건 보고서", "8-K/A": "주요 사건 보고서(정정)",
+    "S-1": "상장 신고서", "S-1/A": "상장 신고서(정정)", "424B4": "최종 투자설명서",
+    "DEF 14A": "주주총회 위임장 설명서", "SC 13G": "5% 이상 지분 보유 신고",
+    "SC 13G/A": "5% 이상 지분 보유 신고(정정)", "SC 13D": "5% 이상 지분 보유 신고(경영참여)",
+    "S-8": "임직원 주식보상 등록", "S-3": "증권 발행 등록", "144": "내부자 주식 매도 예정 신고",
+}
+ITEM_KO = {
+    "1.01": "주요 계약 체결", "1.02": "주요 계약 종료", "2.01": "자산 인수·처분",
+    "2.02": "실적 발표", "2.03": "채무 발생", "2.05": "구조조정", "2.06": "자산 손상",
+    "3.02": "주식 발행", "5.02": "임원·이사 변동", "5.03": "정관 변경",
+    "5.07": "주주총회 결과", "7.01": "공정 공시", "8.01": "기타 주요 사항", "9.01": "재무제표·첨부 자료",
+}
+# 너무 잦고 정보가 적은 서류(내부자 거래 개별 보고 등)는 제외합니다.
+SKIP_FORMS = {"3", "4", "5", "3/A", "4/A", "5/A"}
+
+
+def sec_get(url):
+    req = urllib.request.Request(url, headers=SEC_UA)
+    with urllib.request.urlopen(req, timeout=20) as r:
+        return json.loads(r.read())
+
+
+def fetch_filings(symbols, limit):
+    """종목 기호 → SEC 고유번호(CIK)를 찾고, 종목별 최근 공시 목록을 만듭니다."""
+    tickers = sec_get("https://www.sec.gov/files/company_tickers.json")
+    cik_of = {v["ticker"].upper(): int(v["cik_str"]) for v in tickers.values()}
+    result = {}
+    for sym in symbols:
+        cik = cik_of.get(sym.upper())
+        if not cik:
+            print(f"[공시] {sym}: SEC 고유번호를 찾지 못했습니다.")
+            continue
+        try:
+            sub = sec_get(f"https://data.sec.gov/submissions/CIK{cik:010d}.json")
+        except Exception as e:
+            print(f"[공시 실패] {sym}: {e}")
+            continue
+        r = sub["filings"]["recent"]
+        items = []
+        for i, form in enumerate(r["form"]):
+            if form in SKIP_FORMS:
+                continue
+            acc = r["accessionNumber"][i]
+            doc = r["primaryDocument"][i]
+            base = f"https://www.sec.gov/Archives/edgar/data/{cik}/{acc.replace('-', '')}"
+            codes = [c for c in (r.get("items", [""] * len(r["form"]))[i] or "").split(",") if c]
+            items.append({
+                "date": r["filingDate"][i],
+                "form": form,
+                "form_ko": FORM_KO.get(form, ""),
+                "items": [ITEM_KO.get(c, c) for c in codes if c != "9.01"],
+                "desc": r.get("primaryDocDescription", [""] * len(r["form"]))[i] or "",
+                "link": f"{base}/{doc}" if doc else f"{base}/",
+            })
+            if len(items) >= limit:
+                break
+        result[sym] = {"cik": cik, "company": sub.get("name", ""), "filings": items}
+        time.sleep(0.2)  # SEC 이용 규칙(초당 10회 이하) 준수
+    return result
+
+
+def build_research(cfg):
+    """3단계 결과를 data/research.json으로 저장합니다."""
+    symbols = [s["symbol"] for s in cfg["stocks"]]
+    try:
+        filings = fetch_filings(symbols, cfg.get("filings_per_company", 12))
+    except Exception as e:
+        print(f"[공시 실패] 종목 목록: {e}")
+        filings = {}
+    per_q = cfg.get("analyst_news_per_query", 4)
+    companies = []
+    for s in cfg["stocks"]:
+        f = filings.get(s["symbol"], {})
+        queries = s.get("analyst", [])
+        analyst = {"ko": [], "en": []}
+        for q, lang in zip(queries, ["ko", "en"]):
+            try:
+                analyst[lang] = fetch_news(q, per_q, lang)
+            except Exception as e:
+                print(f"[애널리스트 뉴스 실패] {q}: {e}")
+        companies.append({
+            "symbol": s["symbol"], "name": s["name"],
+            "cik": f.get("cik"), "company": f.get("company", ""),
+            "filings": f.get("filings", []), "analyst": analyst,
+        })
+        print(f"리서치 완료: {s['name']} (공시 {len(f.get('filings', []))}건)")
+    path = ROOT / "data" / "research.json"
+    old_ok = path.exists()
+    if not any(c["filings"] for c in companies) and old_ok:
+        print("공시를 하나도 받지 못해 기존 research.json을 유지합니다.")
+        return
+    out = {"updated": datetime.now(KST).strftime("%Y-%m-%d %H:%M"), "companies": companies}
+    path.write_text(json.dumps(out, ensure_ascii=False, indent=2), encoding="utf-8")
+    print("저장:", path)
 
 
 def make_briefing(stocks):
@@ -147,6 +252,7 @@ def main():
     path.write_text(json.dumps(out, ensure_ascii=False, indent=2), encoding="utf-8")
     print("저장:", path)
     save_archive(out)
+    build_research(cfg)
 
 
 def save_archive(out):

@@ -1,13 +1,85 @@
 {
   "stocks": [
-    { "symbol": "TSLA", "name": "Tesla",    "exchange": "NASDAQ", "desc": "전기차 · 자율주행 · 로보틱스",   "tag": "자동차 / AI",   "news": "테슬라 주가" },
-    { "symbol": "SPCX", "name": "SpaceX",   "exchange": "NASDAQ", "desc": "우주항공 · 위성통신 · 우주산업", "tag": "우주산업",      "news": "스페이스X 주가" },
-    { "symbol": "NVDA", "name": "NVIDIA",   "exchange": "NASDAQ", "desc": "AI 반도체 · GPU · 데이터센터",   "tag": "AI 반도체",     "news": "엔비디아 주가" },
-    { "symbol": "PLTR", "name": "Palantir", "exchange": "NASDAQ", "desc": "인공지능 · 빅데이터 · 소프트웨어", "tag": "AI 소프트웨어", "news": "팔란티어 주가" },
-    { "symbol": "IONQ", "name": "IonQ",     "exchange": "NYSE",   "desc": "양자컴퓨터 · 양자기술",          "tag": "양자컴퓨팅",    "news": "아이온큐 주가" },
-    { "symbol": "ANT",  "name": "Anthropic","exchange": "NASDAQ", "desc": "Claude AI · 인공지능 모델",      "tag": "생성형 AI",     "news": "앤트로픽 주가" }
+    {
+      "symbol": "TSLA",
+      "name": "Tesla",
+      "exchange": "NASDAQ",
+      "desc": "전기차 · 자율주행 · 로보틱스",
+      "tag": "자동차 / AI",
+      "news": "테슬라 주가",
+      "analyst": [
+        "테슬라 목표주가",
+        "Tesla stock price target analyst"
+      ]
+    },
+    {
+      "symbol": "SPCX",
+      "name": "SpaceX",
+      "exchange": "NASDAQ",
+      "desc": "우주항공 · 위성통신 · 우주산업",
+      "tag": "우주산업",
+      "news": "스페이스X 주가",
+      "analyst": [
+        "스페이스X 목표주가",
+        "SpaceX SPCX price target analyst"
+      ]
+    },
+    {
+      "symbol": "NVDA",
+      "name": "NVIDIA",
+      "exchange": "NASDAQ",
+      "desc": "AI 반도체 · GPU · 데이터센터",
+      "tag": "AI 반도체",
+      "news": "엔비디아 주가",
+      "analyst": [
+        "엔비디아 목표주가",
+        "Nvidia stock price target analyst"
+      ]
+    },
+    {
+      "symbol": "PLTR",
+      "name": "Palantir",
+      "exchange": "NASDAQ",
+      "desc": "인공지능 · 빅데이터 · 소프트웨어",
+      "tag": "AI 소프트웨어",
+      "news": "팔란티어 주가",
+      "analyst": [
+        "팔란티어 목표주가",
+        "Palantir stock price target analyst"
+      ]
+    },
+    {
+      "symbol": "IONQ",
+      "name": "IonQ",
+      "exchange": "NYSE",
+      "desc": "양자컴퓨터 · 양자기술",
+      "tag": "양자컴퓨팅",
+      "news": "아이온큐 주가",
+      "analyst": [
+        "아이온큐 목표주가",
+        "IonQ stock price target analyst"
+      ]
+    },
+    {
+      "symbol": "ANT",
+      "name": "Anthropic",
+      "exchange": "NASDAQ",
+      "desc": "Claude AI · 인공지능 모델",
+      "tag": "생성형 AI",
+      "news": "앤트로픽 주가",
+      "analyst": [
+        "앤트로픽 목표주가",
+        "Anthropic ANT stock price target analyst"
+      ]
+    }
   ],
-  "market_news": ["미국 증시", "기술주 나스닥", "AI 반도체 시장"],
+  "market_news": [
+    "미국 증시",
+    "기술주 나스닥",
+    "AI 반도체 시장"
+  ],
   "news_per_stock": 3,
-  "news_per_topic": 4
+  "news_per_topic": 4,
+  "analyst_news_per_query": 4,
+  "filings_per_company": 12
 }

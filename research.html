@@ -109,6 +109,31 @@ td .sym { color: #60a5fa; font-size: 13px; margin-left: 6px; }
 .table-view thead, .table-view tbody tr { display: table; width: 100%; table-layout: fixed; }
 @media (max-width: 600px) { .chart { height: 280px; } .stats { gap: 16px; } .stat .v { font-size: 17px; } }
 
+/* 3단계: 공시 */
+.two-col { display: grid; grid-template-columns: 3fr 2fr; gap: 18px; align-items: start; }
+.two-col > .box { min-width: 0; }
+@media (max-width: 900px) { .two-col { grid-template-columns: 1fr; } }
+@media (max-width: 600px) {
+  table.filings th, table.filings td { padding: 9px 6px; font-size: 14px; }
+  table.filings th:first-child, table.filings td:first-child { white-space: normal; width: 74px; }
+}
+.controls .meta { align-self: center; }
+table.filings { margin-top: 10px; }
+table.filings td { white-space: normal; vertical-align: top; text-align: left; line-height: 1.5; }
+table.filings th { text-align: left; }
+table.filings td:first-child { white-space: nowrap; color: #cbd5e1; }
+table.filings td:last-child, table.filings th:last-child { text-align: right; white-space: nowrap; }
+.form { display: inline-block; background: #263b58; color: #bfdbfe; border-radius: 6px;
+  padding: 2px 7px; font-size: 12px; font-weight: bold; white-space: nowrap; }
+.form.k { background: #3b2f5c; color: #ddd6fe; }   /* 10-K, 10-Q: 정기 보고서 */
+.form.e { background: #4a2a2a; color: #fecaca; }   /* 8-K: 주요 사건 */
+.new { color: #fbbf24; font-size: 11px; font-weight: bold; margin-left: 4px; }
+.items { color: #94a3b8; font-size: 13px; }
+.open { color: #60a5fa; font-size: 13px; }
+.open:hover { text-decoration: underline; }
+h3.sub { margin-top: 18px; color: #93c5fd; font-size: 15px; }
+.guide { margin: 8px 0 0; padding-left: 18px; line-height: 1.8; font-size: 14px; color: #cbd5e1; }
+
 footer {
   text-align: center; color: #64748b; padding: 30px; border-top: 1px solid #263449;
 }
@@ -126,7 +151,7 @@ footer {
   <nav class="tabs" id="tabs">
     <button class="tab" data-tab="briefing">날짜별 투자 브리핑</button>
     <button class="tab" data-tab="chart">종목별 주가 차트</button>
-    <button class="tab" data-tab="filings">기업 공시 · 투자은행 분석<span class="soon">준비 중</span></button>
+    <button class="tab" data-tab="filings">기업 공시 · 투자은행 분석</button>
     <button class="tab" data-tab="financials">실적 · 재무 분석<span class="soon">준비 중</span></button>
   </nav>
 
@@ -194,10 +219,42 @@ footer {
       </details>
     </div>
   </section>
+  <!-- 3단계: 기업 공시 · 투자은행 분석 -->
   <section class="panel" id="panel-filings">
-    <div class="box"><h2>기업 공시 · 투자은행 분석</h2>
-      <p>SEC 공시(10-K, 10-Q, 8-K) 목록과 목표주가 관련 뉴스가 들어갈 자리입니다.</p>
-      <p class="status">3단계에서 추가 예정</p></div>
+    <div class="controls">
+      <div class="seg" id="filing-picker" role="group" aria-label="종목 선택"></div>
+      <span class="meta" id="filing-updated"></span>
+    </div>
+
+    <div class="two-col">
+      <div class="box">
+        <h2>최근 SEC 공시</h2>
+        <span class="meta" id="filing-company"></span>
+        <div class="table-wrap"><table class="filings">
+          <thead><tr><th>제출일</th><th>서류</th><th>내용</th><th>원문</th></tr></thead>
+          <tbody id="filing-rows"></tbody>
+        </table></div>
+        <details class="table-view">
+          <summary>공시 종류 안내</summary>
+          <ul class="guide">
+            <li><b>10-K</b> 연간 사업보고서: 1년 실적, 재무제표, 사업 위험 요인을 담은 가장 자세한 보고서</li>
+            <li><b>10-Q</b> 분기 보고서: 분기마다 내는 실적·재무제표 (감사 전)</li>
+            <li><b>8-K</b> 주요 사건 보고서: 실적 발표, 임원 변동, 대형 계약 등 중요한 일이 생기면 4영업일 안에 제출</li>
+            <li><b>S-1 · 424B4</b> 상장 신고서 · 최종 투자설명서: 상장(IPO) 때 내는 서류</li>
+            <li><b>DEF 14A</b> 주주총회 위임장 설명서: 주총 안건, 임원 보수 등</li>
+          </ul>
+        </details>
+      </div>
+
+      <div class="box">
+        <h2>투자은행 · 애널리스트 동향</h2>
+        <span class="meta">목표주가 · 투자의견 관련 뉴스 (Google 뉴스 검색 결과)</span>
+        <h3 class="sub">국내 기사</h3>
+        <div id="analyst-ko"></div>
+        <h3 class="sub">해외 기사 (영문)</h3>
+        <div id="analyst-en"></div>
+      </div>
+    </div>
   </section>
   <section class="panel" id="panel-financials">
     <div class="box"><h2>실적 · 재무 분석</h2>
@@ -468,6 +525,54 @@ async function initChart() {
   selectStock(w.stocks.some((s) => s.symbol === want) ? want : (w.stocks[0] || {}).symbol);
 }
 initChart();
+
+/* ---------- 3단계: 기업 공시 · 투자은행 분석 ---------- */
+const filing = { data: null, symbol: null };
+
+function daysAgo(d) { return (Date.now() - new Date(d + "T00:00:00").getTime()) / 864e5; }
+
+function renderFilings() {
+  const c = (filing.data.companies || []).find((x) => x.symbol === filing.symbol);
+  document.querySelectorAll("#filing-picker button").forEach((b) => b.classList.toggle("on", b.dataset.s === filing.symbol));
+  if (!c) return;
+  $("filing-company").textContent = c.company ? `${c.company} · SEC 고유번호(CIK) ${c.cik}` : "";
+  $("filing-rows").innerHTML = c.filings.length ? c.filings.map((f) => {
+    const cls = /^10-[KQ]/.test(f.form) ? "k" : /^8-K/.test(f.form) ? "e" : "";
+    const what = [f.form_ko, f.items.length ? `<span class="items">${f.items.map(esc).join(" · ")}</span>` : ""]
+      .filter(Boolean).join("<br>") || `<span class="items">${esc(f.desc)}</span>`;
+    return `<tr>
+      <td>${esc(f.date)}${daysAgo(f.date) <= 7 ? '<span class="new">NEW</span>' : ""}</td>
+      <td><span class="form ${cls}">${esc(f.form)}</span></td>
+      <td>${what}</td>
+      <td><a class="open" href="${esc(f.link)}" target="_blank" rel="noopener">열기 ↗</a></td></tr>`;
+  }).join("") : `<tr><td colspan="4" class="status">공시 정보가 없습니다.</td></tr>`;
+  $("analyst-ko").innerHTML = newsList(c.analyst.ko);
+  $("analyst-en").innerHTML = newsList(c.analyst.en);
+}
+
+async function initFilings() {
+  try {
+    const r = await fetch("data/research.json?t=" + Date.now());
+    if (!r.ok) throw new Error(r.status);
+    filing.data = await r.json();
+  } catch (e) {
+    $("filing-rows").innerHTML = `<tr><td colspan="4" class="status">공시 데이터가 아직 없습니다. 다음 자동 업데이트 후에 표시됩니다.</td></tr>`;
+    return;
+  }
+  $("filing-updated").textContent = "업데이트 " + filing.data.updated + " (한국시간)";
+  $("filing-picker").innerHTML = filing.data.companies.map((c) =>
+    `<button data-s="${esc(c.symbol)}">${esc(c.name)}</button>`).join("");
+  $("filing-picker").addEventListener("click", (e) => {
+    const b = e.target.closest("button"); if (!b) return;
+    filing.symbol = b.dataset.s;
+    const url = new URL(location.href); url.searchParams.set("s", b.dataset.s); history.replaceState(null, "", url);
+    renderFilings();
+  });
+  const want = new URLSearchParams(location.search).get("s");
+  filing.symbol = filing.data.companies.some((c) => c.symbol === want) ? want : filing.data.companies[0].symbol;
+  renderFilings();
+}
+initFilings();
 </script>
 </body>
 </html>
