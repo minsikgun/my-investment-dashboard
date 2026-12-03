@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="ko">
 <head>
@@ -11,15 +10,18 @@ body {
   margin: 0;
   background: #0b1120;
   color: #e5e7eb;
-  font-family: Arial, sans-serif;
+  font-family: Arial, "Apple SD Gothic Neo", "Malgun Gothic", sans-serif;
+  word-break: keep-all;
 }
+a { color: inherit; text-decoration: none; }
 header {
   padding: 28px 7%;
   background: #111b2e;
   border-bottom: 1px solid #263449;
 }
 header h1 { margin: 0; color: #60a5fa; }
-header p { color: #94a3b8; }
+header p { color: #94a3b8; margin-bottom: 0; }
+.updated { font-size: 13px; color: #64748b; margin-top: 6px; }
 main { max-width: 1200px; margin: auto; padding: 30px 20px; }
 h2 { color: #93c5fd; margin-top: 32px; }
 .summary {
@@ -28,9 +30,11 @@ h2 { color: #93c5fd; margin-top: 32px; }
   border-radius: 14px;
   margin-bottom: 28px;
 }
+.summary h2 { margin-top: 0; }
+.briefing { margin: 0; padding-left: 20px; line-height: 1.9; }
 .grid {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
   gap: 18px;
 }
 .card {
@@ -38,11 +42,15 @@ h2 { color: #93c5fd; margin-top: 32px; }
   border: 1px solid #293b55;
   border-radius: 14px;
   padding: 22px;
+  display: flex;
+  flex-direction: column;
 }
 .card h3 { margin: 0 0 10px; font-size: 21px; }
 .ticker { color: #60a5fa; font-weight: bold; }
+.desc { color: #cbd5e1; margin: 10px 0 0; }
 .tag {
   display: inline-block;
+  align-self: flex-start;
   background: #263b58;
   color: #bfdbfe;
   padding: 5px 10px;
@@ -50,7 +58,21 @@ h2 { color: #93c5fd; margin-top: 32px; }
   font-size: 12px;
   margin-top: 12px;
 }
+.price-row { display: flex; align-items: baseline; gap: 10px; margin-top: 16px; }
+.price { font-size: 28px; font-weight: bold; font-variant-numeric: tabular-nums; }
+.chg { font-weight: bold; font-variant-numeric: tabular-nums; }
+.up { color: #f87171; }    /* 상승: 빨강 (한국식) */
+.down { color: #60a5fa; }  /* 하락: 파랑 (한국식) */
+.flat { color: #94a3b8; }
+.spark { width: 100%; height: 48px; margin-top: 10px; display: block; }
 .status { color: #fbbf24; font-size: 13px; }
+.card-news { margin-top: 14px; border-top: 1px solid #293b55; padding-top: 10px; }
+.card-news summary { cursor: pointer; color: #93c5fd; font-size: 14px; }
+.news-list { list-style: none; margin: 8px 0 0; padding: 0; }
+.news-list li { padding: 7px 0; border-bottom: 1px solid #1f2e45; font-size: 14px; line-height: 1.5; }
+.news-list li:last-child { border-bottom: 0; }
+.news-list a:hover { color: #93c5fd; text-decoration: underline; }
+.meta { display: block; color: #64748b; font-size: 12px; }
 section { margin-bottom: 35px; }
 .info {
   background: #17243a;
@@ -58,6 +80,12 @@ section { margin-bottom: 35px; }
   border-radius: 14px;
   line-height: 1.9;
 }
+.news-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 18px;
+}
+.news-grid h3 { margin: 0 0 4px; color: #bfdbfe; font-size: 16px; }
 footer {
   text-align: center;
   color: #64748b;
@@ -71,78 +99,23 @@ footer {
 <header>
   <h1>MY INVESTMENT DASHBOARD</h1>
   <p>Global Stock & AI Investment Research</p>
+  <div class="updated" id="updated">데이터 불러오는 중…</div>
 </header>
 
 <main>
   <section class="summary">
-    <h2>해외주식 투자 정보 센터</h2>
-    <p>나만의 글로벌 기업 분석 및 투자 정보 대시보드입니다.</p>
-    <p>관심 기업 6개 | 미국 주식 및 AI 산업</p>
+    <h2>📰 오늘의 투자 브리핑</h2>
+    <ul class="briefing" id="briefing"><li>불러오는 중…</li></ul>
   </section>
 
   <section>
     <h2>MY WATCHLIST</h2>
-    <div class="grid">
-
-      <div class="card">
-        <h3>Tesla</h3>
-        <div class="ticker">NASDAQ : TSLA</div>
-        <p>전기차 · 자율주행 · 로보틱스</p>
-        <span class="tag">자동차 / AI</span>
-        <p class="status">주가 데이터 연동 전</p>
-      </div>
-
-      <div class="card">
-        <h3>SpaceX</h3>
-        <div class="ticker">SPCX</div>
-        <p>우주항공 · 위성통신 · 우주산업</p>
-        <span class="tag">우주산업</span>
-        <p class="status">거래 정보 확인 필요</p>
-      </div>
-
-      <div class="card">
-        <h3>NVIDIA</h3>
-        <div class="ticker">NASDAQ : NVDA</div>
-        <p>AI 반도체 · GPU · 데이터센터</p>
-        <span class="tag">AI 반도체</span>
-        <p class="status">주가 데이터 연동 전</p>
-      </div>
-
-      <div class="card">
-        <h3>Palantir</h3>
-        <div class="ticker">NASDAQ : PLTR</div>
-        <p>인공지능 · 빅데이터 · 소프트웨어</p>
-        <span class="tag">AI 소프트웨어</span>
-        <p class="status">주가 데이터 연동 전</p>
-      </div>
-
-      <div class="card">
-        <h3>IonQ</h3>
-        <div class="ticker">NYSE : IONQ</div>
-        <p>양자컴퓨터 · 양자기술</p>
-        <span class="tag">양자컴퓨팅</span>
-        <p class="status">주가 데이터 연동 전</p>
-      </div>
-
-      <div class="card">
-        <h3>Anthropic</h3>
-        <div class="ticker">ANT</div>
-        <p>Claude AI · 인공지능 모델</p>
-        <span class="tag">생성형 AI</span>
-        <p class="status">상장 및 거래 정보 확인 필요</p>
-      </div>
-
-    </div>
+    <div class="grid" id="watchlist"></div>
   </section>
 
   <section>
     <h2>MARKET NEWS</h2>
-    <div class="info">
-      <p>📌 주요 경제 및 금융 뉴스</p>
-      <p>📌 미국 증시 및 기술주 동향</p>
-      <p>📌 AI 산업 및 반도체 시장 동향</p>
-      <p class="status">뉴스 데이터 연동 전</p>
-    </div>
+    <div class="news-grid" id="market-news"></div>
   </section>
 
   <section>
@@ -161,7 +134,8 @@ footer {
     <div class="info">
       본 홈페이지는 개인 투자 정보 관리 및
       기업 분석을 위한 공간입니다.
-      투자 판단과 책임은 투자자 본인에게 있습니다.
+      투자 판단과 책임은 투자자 본인에게 있습니다.<br>
+      <span class="meta">주가: Yahoo Finance · 뉴스: Google 뉴스 · 매일 오전 7시(한국시간) 자동 업데이트, 실시간 시세가 아닙니다.</span>
     </div>
   </section>
 </main>
@@ -170,5 +144,89 @@ footer {
   MY INVESTMENT DASHBOARD © 2026
 </footer>
 
+<script>
+const $ = (id) => document.getElementById(id);
+const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) =>
+  ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+
+function fmt(n, cur) {
+  const v = Number(n).toLocaleString("en-US", { minimumFractionDigits: 2, maximumFractionDigits: 2 });
+  return cur === "USD" ? "$" + v : v;
+}
+
+// 최근 1개월 종가로 작은 선 그래프(스파크라인)를 그립니다.
+function sparkline(values, cls) {
+  if (!values || values.length < 2) return "";
+  const w = 260, h = 48, p = 3;
+  const min = Math.min(...values), max = Math.max(...values), span = max - min || 1;
+  const pts = values.map((v, i) =>
+    `${(p + i * (w - 2 * p) / (values.length - 1)).toFixed(1)},${(h - p - (v - min) / span * (h - 2 * p)).toFixed(1)}`
+  ).join(" ");
+  const color = cls === "up" ? "#f87171" : cls === "down" ? "#60a5fa" : "#94a3b8";
+  return `<svg class="spark" viewBox="0 0 ${w} ${h}" preserveAspectRatio="none" aria-label="최근 1개월 주가 흐름">
+    <polyline fill="none" stroke="${color}" stroke-width="2" stroke-linejoin="round" points="${pts}"/></svg>`;
+}
+
+function newsList(items) {
+  if (!items || !items.length) return `<p class="status">관련 뉴스가 없습니다.</p>`;
+  return `<ul class="news-list">${items.map((n) => `
+    <li><a href="${esc(n.link)}" target="_blank" rel="noopener">${esc(n.title)}</a>
+      <span class="meta">${esc(n.source)}${n.date ? " · " + esc(n.date) : ""}</span></li>`).join("")}</ul>`;
+}
+
+function card(s) {
+  let priceHtml = `<p class="status">주가 데이터 준비 중</p>`;
+  if (s.price != null) {
+    const cls = s.change_pct > 0 ? "up" : s.change_pct < 0 ? "down" : "flat";
+    const arrow = cls === "up" ? "▲" : cls === "down" ? "▼" : "–";
+    priceHtml = `
+      <div class="price-row">
+        <span class="price">${fmt(s.price, s.currency)}</span>
+        <span class="chg ${cls}">${arrow} ${Math.abs(s.change).toFixed(2)} (${s.change_pct > 0 ? "+" : ""}${s.change_pct.toFixed(2)}%)</span>
+      </div>
+      ${sparkline(s.history, cls)}`;
+  }
+  const news = s.news ? `
+    <details class="card-news">
+      <summary>관련 뉴스 ${s.news.length}건</summary>
+      ${newsList(s.news)}
+    </details>` : "";
+  return `
+    <div class="card">
+      <h3>${esc(s.name)}</h3>
+      <div class="ticker">${esc(s.exchange)} : ${esc(s.symbol)}</div>
+      ${priceHtml}
+      <p class="desc">${esc(s.desc)}</p>
+      <span class="tag">${esc(s.tag)}</span>
+      ${news}
+    </div>`;
+}
+
+async function load() {
+  let data = null;
+  try {
+    const r = await fetch("data/market.json?t=" + Date.now());
+    if (r.ok) data = await r.json();
+  } catch (e) { /* 아직 데이터 파일이 없을 수 있음 */ }
+
+  if (!data) {
+    // 첫 자동 업데이트 전: 관심종목 목록만 보여 줍니다.
+    const w = await fetch("watchlist.json").then((r) => r.json()).catch(() => ({ stocks: [] }));
+    $("updated").textContent = "아직 첫 자동 업데이트 전입니다.";
+    $("briefing").innerHTML = "<li>GitHub의 Actions 탭에서 '매일 투자정보 업데이트'를 한 번 실행하면 데이터가 채워집니다.</li>";
+    $("watchlist").innerHTML = w.stocks.map((s) => card({ ...s, news: null })).join("");
+    $("market-news").innerHTML = `<div class="info"><p class="status">뉴스 데이터 준비 중</p></div>`;
+    return;
+  }
+
+  $("updated").textContent = "마지막 업데이트: " + data.updated + " (한국시간)";
+  $("briefing").innerHTML = data.briefing.map((l) => `<li>${esc(l)}</li>`).join("");
+  $("watchlist").innerHTML = data.stocks.map(card).join("");
+  $("market-news").innerHTML = (data.market_news || []).map((t) => `
+    <div class="info"><h3>📌 ${esc(t.topic)}</h3>${newsList(t.items)}</div>`).join("")
+    || `<div class="info"><p class="status">뉴스 데이터 없음</p></div>`;
+}
+load();
+</script>
 </body>
 </html>

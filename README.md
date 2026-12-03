@@ -1,2 +1,20 @@
 # my-investment-dashboard
 My AI Investment Dashboard
+
+관심종목 주가·뉴스·투자 브리핑을 매일 아침 자동으로 업데이트하는 개인 투자 홈페이지입니다.
+
+## 파일 구성
+| 파일 | 역할 |
+|---|---|
+| `index.html` | 홈페이지 화면 (6단계) |
+| `watchlist.json` | 관심종목 목록 — 종목을 바꾸려면 이 파일만 고치세요 |
+| `scripts/update.py` | 주가(Yahoo Finance)·뉴스(Google 뉴스) 수집 + 브리핑 생성 (7단계) |
+| `.github/workflows/daily-update.yml` | 매일 오전 7시(한국시간) 자동 실행 (7단계) |
+| `data/market.json` | 자동으로 만들어지는 데이터 파일 (직접 수정 X) |
+
+## 관심종목 바꾸기
+`watchlist.json`의 `stocks`에 항목을 추가·삭제합니다. `symbol`은 야후 파이낸스 기호입니다
+(미국: `AAPL`, 코스피: `005930.KS`, 코스닥: `xxxxxx.KQ`).
+
+## 바로 업데이트하기
+Actions 탭 → "매일 투자정보 업데이트" → Run workflow
