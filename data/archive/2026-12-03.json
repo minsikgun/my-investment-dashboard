@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03 15:34",
+  "updated": "2026-12-03 15:39",
   "briefing": [
     "관심종목 6개 중 상승 5개, 하락 1개입니다.",
     "가장 많이 오른 종목은 IonQ(+3.23%)입니다.",
@@ -28,10 +28,10 @@
           "date": "11/30 17:00"
         },
         {
-          "title": "테슬라·스페이스X, 주가 동반상승…'합병설' 호재로",
-          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5KVERUV1h2Tl91ZG5qbVk0d3FLbGdLQmstT1o3RDQtVU9WUkI1RENlUjk0ODVCSGFVaHplLVNoZ1Y5cEVFVHQ1YlVrLVJ2STVSVjRyQzZB?oc=5",
-          "source": "지디넷코리아",
-          "date": "12/01 08:58"
+          "title": "StoneX, SPCX 거래설 속 테슬라 목표주가 $475 유지",
+          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE0zcHdnNHZfcXZfaFdsbmFDa01Sbm1KSVdLT3I0NUhaUk9pUUNiOU95VTJnQ2VhQTdEdmItd3g3cUZjZWJnOHp1S2g0TGhuMjcteVhaOUd3MlJXMlpGT1ZSYXZpX09RSlE3WVhtQjVjYXVqTFdf?oc=5",
+          "source": "Investing.com 한국어",
+          "date": "12/02 22:20"
         }
       ],
       "change": 0.13,
@@ -342,16 +342,16 @@
           "date": "12/03 12:00"
         },
         {
-          "title": "뉴욕증시 혼조, 기술주 밀리고 헬스케어·금융주 올랐다",
-          "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9iNUlsR01iRWJHMXlSaWxNSkZPNHRCdjhpV2tOUkdJbzlDU0hzbko0OTZNNGJyN1FJdV9BU2xqSUctTXM0VkpQb0prU05tXzVjTXdNQ3RTdnk?oc=5",
-          "source": "네이버페이 머니스토리",
-          "date": "12/03 09:56"
-        },
-        {
           "title": "낮에도 밤에도 美 주식 산다…23시간 거래 '서학개미' 이탈 가속하나",
           "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5NMU5Ib0t3WUhUTlR4NkhNNkUtQl90WGVibUljNWU2Y3Q2UnhxdlJpM0luN0ZhaW9oZnY2a3hWU2loWll3YmVDZi1XODlvWFE3LUVYcU9QS1N0RHlU?oc=5",
           "source": "뉴스핌",
           "date": "12/03 14:41"
+        },
+        {
+          "title": "뉴욕증시 혼조, 기술주 밀리고 헬스케어·금융주 올랐다",
+          "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9iNUlsR01iRWJHMXlSaWxNSkZPNHRCdjhpV2tOUkdJbzlDU0hzbko0OTZNNGJyN1FJdV9BU2xqSUctTXM0VkpQb0prU05tXzVjTXdNQ3RTdnk?oc=5",
+          "source": "네이버페이 머니스토리",
+          "date": "12/03 09:56"
         }
       ]
     },
@@ -388,16 +388,16 @@
       "topic": "AI 반도체 시장",
       "items": [
         {
-          "title": "반도체 시장 성장 전망 또 뛰었다…2027년 2조6000억달러 눈앞",
-          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9iV1puVzdkY2tMVGI2WXo0eVZXWE5COElUQmI0UUlvN1laSmVOajUtdGx5cEJ5Si1KX2pLU0NEOXloOXNqUV96XzlLQUt4Q1QxMEtFS3h4YzFlOS1yMGJlUTBkdzhpem1h?oc=5",
-          "source": "테크월드",
-          "date": "12/03 11:00"
-        },
-        {
           "title": "\"가격보다 물량\"…AI가 뒤바꾼 메모리 반도체 시장",
           "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOdGF6clNQc090cDQ0bHJ1eFUtMGZ6VzBZUDlVbmZQUl9sS0J6aXNSNGNRcTdobG5PRXd3OHJKMWEwNklRUEE0UHJIRy05TzdhamlvYUE4SjUtUXVjVDEtTnZXWkpLRXBhcGNzY21XcUhwV2ljQVIwTzh6VDd6cFVPUg?oc=5",
           "source": "이데일리",
           "date": "12/03 15:20"
+        },
+        {
+          "title": "반도체 시장 성장 전망 또 뛰었다…2027년 2조6000억달러 눈앞",
+          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9iV1puVzdkY2tMVGI2WXo0eVZXWE5COElUQmI0UUlvN1laSmVOajUtdGx5cEJ5Si1KX2pLU0NEOXloOXNqUV96XzlLQUt4Q1QxMEtFS3h4YzFlOS1yMGJlUTBkdzhpem1h?oc=5",
+          "source": "테크월드",
+          "date": "12/03 11:00"
         },
         {
           "title": "세계 반도체 시장, AI 수요 폭발에 내년 44% 성장해 2.59조 달러 돌파 전망",
