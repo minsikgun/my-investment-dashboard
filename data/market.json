@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03 15:46",
+  "updated": "2026-12-03 15:48",
   "briefing": [
     "관심종목 6개 중 상승 5개, 하락 1개입니다.",
     "가장 많이 오른 종목은 IonQ(+3.23%)입니다.",
@@ -297,16 +297,16 @@
           "date": "12/01 07:01"
         },
         {
+          "title": "‘최악의 11월’ 보낸 미 증시…앤트로픽은 15.86% ↑[투자360]",
+          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5vN1RMZVF2cGFMZE9KMWZsbWktdC1QdldSM0lDQ0ZaTm0tUGMxQkNOTmVkMEZ2Y1pyelpVd2NxekphMUY0MFBEbFJUVW8zZE5BMVpqME1B?oc=5",
+          "source": "헤럴드경제",
+          "date": "12/01 08:15"
+        },
+        {
           "title": "앤트로픽, '속도제한' 선언에도 주가 16% 급등",
           "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE8xLThHUVdidkdaLWk4ODViVGE1Uk41NXZ0X196NjJneEJfYkQxOF9ueEx0RUtLUS05amg5ZjZSdU45czhrTUU1VEZlQmx5WG1DYkF4eWZIbXBQR3PSAWBBVV95cUxQWmVmbDZEY3ZoRTV4YlRKenhDbnoyQkltVy1iSURyUk96aTZYYmk2Tnl6WVBLYXd5WDI2Vkx5cEgwZXd0N1lBVlgyRm1pcWtSQVltc1F6Y0cyQ3RIUnZ1QjU?oc=5",
           "source": "연합뉴스",
           "date": "12/01 06:42"
-        },
-        {
-          "title": "앤트로픽, 상장 첫날 시초가 장중 돌파...나스닥100 편입 전망",
-          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBmcXRiaXFYUFlHc0JnR1ZQZFUzMmp5V1JTUm43WndxYUdjdVZ3UG9zbEJubFZhVGJQMUVlbG5ISDlfQjdILVh6aFgyNFU3R19YSHUtRUdrcmFoOHVyLUI4MlpBbjRKQzdud0E?oc=5",
-          "source": "AI타임스",
-          "date": "12/02 12:15"
         }
       ],
       "change": 1.02,
@@ -359,10 +359,10 @@
       "topic": "기술주 나스닥",
       "items": [
         {
-          "title": "[해외시황] 뉴욕증시, 엔비디아發 기술주 약세에 '혼조'…나스닥 0.45%↓",
-          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5TWmpaUWI0UFJYODJ2c3ZudlJtc2lmR29qWTBvYzB1R3BUbUFRb1c5MnJVNzZzV1N0UUdtMVJxWEQtd08yVWYtNndsellmTEk3azBYekxzSXF0TUJ0d0ZPSXhmZHBpSW9zSUZtb3RVbzkzdw?oc=5",
-          "source": "프라임경제",
-          "date": "12/03 08:48"
+          "title": "뉴욕증시, AI 기술주 강세에 3일째 상승…나스닥 1.3%↑(종합)",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5NUWhlT1ZwaVVRMnFPWjZReDR1cHZLMlJFOGVlaXNwUWZkeXpRSDlsV1RaWVhQMUxTRzBpYnIxVEhzSG9SQ01YZnYxYk9fZm1CWEtLNHdFc2VwRTDSAWBBVV95cUxNMTE0RGsxSTlrZHhTUFFiVnJlRGNLUE4zNnBpcHgwS3hnUml6RE1fYzJDNWNxdS1xcmI4c2l5UVRCSVpQZ2hUS1A1SkN2MFBGdFI4NmpxR1RrRHB2bXBJb0k?oc=5",
+          "source": "연합뉴스",
+          "date": "12/02 07:04"
         },
         {
           "title": "[뉴욕증시] 대중국 반도체 규제 우려에 기술주 약세…나스닥 0.45%↓",
@@ -371,16 +371,16 @@
           "date": "12/03 08:08"
         },
         {
-          "title": "뉴욕증시, AI 기술주 강세에 3일째 상승…나스닥 1.3%↑(종합)",
-          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5NUWhlT1ZwaVVRMnFPWjZReDR1cHZLMlJFOGVlaXNwUWZkeXpRSDlsV1RaWVhQMUxTRzBpYnIxVEhzSG9SQ01YZnYxYk9fZm1CWEtLNHdFc2VwRTDSAWBBVV95cUxNMTE0RGsxSTlrZHhTUFFiVnJlRGNLUE4zNnBpcHgwS3hnUml6RE1fYzJDNWNxdS1xcmI4c2l5UVRCSVpQZ2hUS1A1SkN2MFBGdFI4NmpxR1RrRHB2bXBJb0k?oc=5",
-          "source": "연합뉴스",
-          "date": "12/02 07:04"
-        },
-        {
           "title": "나스닥-필반 내렸지만 국내 기술주는 외국인-기관 매수에 강한 반등...오후에도 이어갈까",
-          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5PWVpfZXNYQVYwV05VdDJvdnlaejJhamxpdlNwempVa2VuTTZROFdBNTNrNzZBNDZvUlNCWDRySDZaVDQ1S1ZNMVZMd1B2bW1GaFNkLUJnLUIxS1VpNkFaZ1NKMmpYOXNpOFZQUmxR?oc=5",
+          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBXSW1hSFNtUXJjZlhnbnlMTURCTElVM2RhS2lVcWZPSHBoUGQ3eUJxTm5mcEVvbG5DVnVvU0VhX2tITDZDTklHQkZHdTF6T0JSSmVfaFVjUHZ4WGxMNW1taTZaXzM1cTBvVVc5QQ?oc=5",
           "source": "베이비타임즈",
           "date": "12/03 11:13"
+        },
+        {
+          "title": "뉴욕증시, AI 기술주 강세에 지속 상승…나스닥 1.45%↑",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE8yekdCZTFKY0NNamZUcTVZeU1VTUtYaHNBdlhqLUVNYUFvSjFfc1dzSEY5aG5jZWZmemVJM3BLbVgxSVBvOUFocTc3cU5VeVhubFp3UjVobjB5NWc?oc=5",
+          "source": "KBS 뉴스",
+          "date": "12/01 06:37"
         }
       ]
     },
