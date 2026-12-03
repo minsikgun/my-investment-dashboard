@@ -10,8 +10,9 @@ My AI Investment Dashboard
 | `watchlist.json` | 관심종목 목록 — 종목을 바꾸려면 이 파일만 고치세요 |
 | `scripts/update.py` | 주가(Yahoo Finance)·뉴스(Google 뉴스) 수집 + 브리핑 생성 (7단계) |
 | `.github/workflows/daily-update.yml` | 매일 오전 7시(한국시간) 자동 실행 (7단계) |
-| `research.html` | 투자 리서치 페이지 — 날짜별 브리핑, 종목별 주가 차트, SEC 공시·애널리스트 동향 (이후 재무 추가 예정) |
+| `research.html` | 투자 리서치 페이지 — 날짜별 브리핑, 종목별 주가 차트, SEC 공시·애널리스트 동향, 분기 실적·재무 |
 | `data/market.json` | 자동으로 만들어지는 최신 데이터 파일 (직접 수정 X) |
+| `data/financials.json` | 종목별 최근 12분기 매출·영업이익·순이익·EPS (SEC XBRL) |
 | `data/research.json` | 종목별 SEC 공시 목록 + 목표주가 관련 뉴스 |
 | `data/history/` | 종목별 1년 주가 (`TSLA.json` 등, 차트용) |
 | `data/archive/` | 날짜별로 보관되는 브리핑 (`YYYY-MM-DD.json`, 목록은 `index.json`) |
@@ -22,3 +23,6 @@ My AI Investment Dashboard
 
 ## 바로 업데이트하기
 Actions 탭 → "매일 투자정보 업데이트" → Run workflow
+
+## SEC 연락처 (공시·재무 데이터용)
+SEC는 자동 수집 시 "이름 이메일" 형식의 연락처를 요구합니다. 저장소 Settings → Secrets and variables → Actions의 `SEC_USER_AGENT` 비밀값에 저장되어 있습니다.

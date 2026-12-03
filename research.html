@@ -134,6 +134,25 @@ table.filings td:last-child, table.filings th:last-child { text-align: right; wh
 h3.sub { margin-top: 18px; color: #93c5fd; font-size: 15px; }
 .guide { margin: 8px 0 0; padding-left: 18px; line-height: 1.8; font-size: 14px; color: #cbd5e1; }
 
+/* 4단계: 실적 · 재무 */
+.tiles { display: grid; grid-template-columns: repeat(auto-fit, minmax(170px, 1fr)); gap: 14px; margin-top: 14px; }
+.tile { background: #111b2e; border: 1px solid #22324b; border-radius: 12px; padding: 14px 16px; }
+.tile .k { color: #94a3b8; font-size: 13px; display: block; margin-bottom: 6px; }
+.tile .v { font-size: 22px; font-weight: bold; font-variant-numeric: tabular-nums; }
+.tile .d { display: block; font-size: 13px; margin-top: 4px; font-variant-numeric: tabular-nums; }
+.legend { display: flex; gap: 16px; align-items: center; font-size: 13px; color: #cbd5e1; }
+.legend i { display: inline-block; width: 12px; height: 12px; border-radius: 3px; margin-right: 6px; vertical-align: -1px; }
+.fin-chart { height: 340px; }
+.fin-chart .zero { stroke: #7c8aa0; stroke-width: 1; }
+.fin-chart rect.bar { cursor: default; }
+.fin-chart rect.bar.dim { opacity: 0.45; }
+table.fin-table th, table.fin-table td { font-size: 14px; }
+table.fin-table th { color: #94a3b8; line-height: 1.3; }
+table.fin-table tr.sub td { color: #94a3b8; font-size: 12px; padding-top: 0; border-bottom-color: #1f2e45; }
+table.fin-table tr.main td { border-bottom: 0; padding-bottom: 3px; }
+table.fin-table td:first-child { color: #cbd5e1; position: sticky; left: 0; background: #17243a; }
+.fin-note { margin-top: 12px; line-height: 1.7; }
+
 footer {
   text-align: center; color: #64748b; padding: 30px; border-top: 1px solid #263449;
 }
@@ -152,7 +171,7 @@ footer {
     <button class="tab" data-tab="briefing">날짜별 투자 브리핑</button>
     <button class="tab" data-tab="chart">종목별 주가 차트</button>
     <button class="tab" data-tab="filings">기업 공시 · 투자은행 분석</button>
-    <button class="tab" data-tab="financials">실적 · 재무 분석<span class="soon">준비 중</span></button>
+    <button class="tab" data-tab="financials">실적 · 재무 분석</button>
   </nav>
 
   <!-- 1단계: 날짜별 투자 브리핑 -->
@@ -256,10 +275,43 @@ footer {
       </div>
     </div>
   </section>
+  <!-- 4단계: 실적 · 재무 분석 -->
   <section class="panel" id="panel-financials">
-    <div class="box"><h2>실적 · 재무 분석</h2>
-      <p>분기별 매출 · 영업이익 · 순이익 · EPS 표와 차트가 들어갈 자리입니다.</p>
-      <p class="status">4단계에서 추가 예정</p></div>
+    <div class="controls">
+      <div class="seg" id="fin-picker" role="group" aria-label="종목 선택"></div>
+      <span class="meta" id="fin-updated"></span>
+    </div>
+
+    <div class="box">
+      <div class="chart-head">
+        <div>
+          <h2 id="fin-title">불러오는 중…</h2>
+          <span class="meta" id="fin-sub"></span>
+        </div>
+      </div>
+      <div class="tiles" id="fin-tiles"></div>
+    </div>
+
+    <div class="box">
+      <div class="chart-head">
+        <h2>분기별 매출 · 순이익</h2>
+        <div class="legend">
+          <span><i style="background:#338ced"></i>매출</span>
+          <span><i style="background:#e76624"></i>순이익</span>
+        </div>
+      </div>
+      <div class="chart fin-chart" id="fin-chart"></div>
+    </div>
+
+    <div class="box">
+      <h2>분기 실적 표</h2>
+      <div class="table-wrap"><table class="fin-table" id="fin-table"></table></div>
+      <p class="meta fin-note">
+        단위: 미국 달러(억 달러 = 1억 달러). 기간은 실제 달력 월 기준입니다(회사마다 회계연도가 다름).
+        전년 대비는 1년 전 같은 분기와 비교한 값입니다. 4분기 금액은 연간 실적에서 1~3분기를 빼서 계산했고,
+        4분기 EPS는 이렇게 계산할 수 없어 비워 둡니다. 자료: SEC EDGAR XBRL 재무 데이터.
+      </p>
+    </div>
   </section>
 </main>
 
@@ -574,6 +626,168 @@ async function initFilings() {
   renderFilings();
 }
 initFilings();
+
+/* ---------- 4단계: 실적 · 재무 분석 ---------- */
+const fin = { data: null, symbol: null };
+const C_REV = "#338ced", C_NI = "#e76624";
+
+// 금액 표시: 1억 달러 이상은 '억 달러', 그보다 작으면 '만 달러'
+function usd(v) {
+  if (v == null) return "–";
+  const a = Math.abs(v), sign = v < 0 ? "-" : "";
+  if (a >= 1e8) return sign + (a / 1e8).toLocaleString("ko-KR", { maximumFractionDigits: a >= 1e10 ? 0 : 1 }) + "억 달러";
+  return sign + Math.round(a / 1e4).toLocaleString("ko-KR") + "만 달러";
+}
+function qLabel(q) {   // "25.07~09" (해를 넘기면 "25.10~26.01")
+  const [sy, sm] = q.start.split("-"), [ey, em] = q.end.split("-");
+  return sy === ey ? `${sy.slice(2)}.${sm}~${em}` : `${sy.slice(2)}.${sm}~${ey.slice(2)}.${em}`;
+}
+function yoyOf(qs, i, key) {   // 1년 전 같은 분기(종료일 약 365일 전)와 비교
+  const end = new Date(qs[i].end);
+  const prev = qs.find((q) => Math.abs((end - new Date(q.end)) / 864e5 - 365) <= 20);
+  const a = qs[i][key], b = prev && prev[key];
+  if (a == null || b == null || b === 0) return null;
+  return (a - b) / Math.abs(b) * 100;
+}
+// 전년 대비: 손실이 끼면 %가 의미 없으므로 흑자전환·적자전환·적자 축소/확대로 표시
+function yoyText(qs, i, key) {
+  const end = new Date(qs[i].end);
+  const prev = qs.find((q) => Math.abs((end - new Date(q.end)) / 864e5 - 365) <= 20);
+  const a = qs[i][key], b = prev && prev[key];
+  if (a == null || b == null) return `<span class="flat">–</span>`;
+  if (b < 0 && a >= 0) return `<span class="up">흑자전환</span>`;
+  if (b >= 0 && a < 0) return `<span class="down">적자전환</span>`;
+  if (b < 0 && a < 0) return a > b ? `<span class="up">적자 축소</span>` : `<span class="down">적자 확대</span>`;
+  return chgSpan(yoyOf(qs, i, key));
+}
+function eps(v) { return v == null ? "–" : (v < 0 ? "-$" : "$") + Math.abs(v).toFixed(2); }
+function chgSpan(v, suffix = "") {
+  if (v == null) return `<span class="flat">–</span>`;
+  return `<span class="${dirClass(v)}">${v > 0 ? "▲" : v < 0 ? "▼" : ""} ${Math.abs(v).toFixed(1)}%${suffix}</span>`;
+}
+
+function renderFin() {
+  const c = (fin.data.companies || []).find((x) => x.symbol === fin.symbol);
+  document.querySelectorAll("#fin-picker button").forEach((b) => b.classList.toggle("on", b.dataset.s === fin.symbol));
+  if (!c) return;
+  $("fin-title").textContent = `${c.name} (${c.symbol})`;
+  const all = c.quarters || [];
+  if (!all.length) {
+    $("fin-sub").textContent = "";
+    $("fin-tiles").innerHTML = `<p class="status">분기 재무 데이터가 아직 없습니다. ${c.symbol === "ANT" ? "상장 직후라 첫 분기 보고서(10-Q)가 제출되면 표시됩니다." : ""}</p>`;
+    $("fin-chart").innerHTML = ""; $("fin-table").innerHTML = "";
+    return;
+  }
+  const idx = all.map((_, i) => i).slice(-8);   // 화면에는 최근 8분기
+  const qs = idx.map((i) => all[i]);
+  const L = all.length - 1, last = all[L];
+
+  // 요약 카드
+  const margin = last.revenue && last.operating_income != null ? last.operating_income / last.revenue * 100 : null;
+  const prevMargin = (() => { const p = all.find((q) => Math.abs((new Date(last.end) - new Date(q.end)) / 864e5 - 365) <= 20);
+    return p && p.revenue && p.operating_income != null ? p.operating_income / p.revenue * 100 : null; })();
+  $("fin-sub").textContent = `최근 분기: ${last.start} ~ ${last.end}`;
+  $("fin-tiles").innerHTML = `
+    <div class="tile"><span class="k">매출</span><span class="v">${usd(last.revenue)}</span><span class="d">전년 대비 ${yoyText(all, L, "revenue")}</span></div>
+    <div class="tile"><span class="k">영업이익</span><span class="v">${usd(last.operating_income)}</span><span class="d">영업이익률 ${margin == null ? "–" : margin.toFixed(1) + "%"}${prevMargin == null || margin == null ? "" : ` (1년 전 ${prevMargin.toFixed(1)}%)`}</span></div>
+    <div class="tile"><span class="k">순이익</span><span class="v">${usd(last.net_income)}</span><span class="d">전년 대비 ${yoyText(all, L, "net_income")}</span></div>
+    <div class="tile"><span class="k">주당순이익(EPS, 희석)</span><span class="v">${eps(last.eps)}</span><span class="d">전년 대비 ${yoyText(all, L, "eps")}</span></div>`;
+
+  drawFinChart(qs);
+
+  // 표: 행 = 항목, 열 = 분기 (오래된 → 최신)
+  const head = `<thead><tr><th>항목</th>${qs.map((q) => `<th>${qLabel(q)}</th>`).join("")}</tr></thead>`;
+  const row = (label, key, fmt) => `<tr class="main"><td>${label}</td>${qs.map((q) => `<td>${fmt(q[key])}</td>`).join("")}</tr>`;
+  const yoyRow = (key) => `<tr class="sub"><td>전년 대비</td>${idx.map((i) => `<td>${yoyText(all, i, key)}</td>`).join("")}</tr>`;
+  const marginRow = `<tr class="sub"><td>영업이익률</td>${qs.map((q) => `<td>${q.revenue && q.operating_income != null ? (q.operating_income / q.revenue * 100).toFixed(1) + "%" : "–"}</td>`).join("")}</tr>`;
+  $("fin-table").innerHTML = head + "<tbody>" +
+    row("매출", "revenue", usd) + yoyRow("revenue") +
+    row("영업이익", "operating_income", usd) + marginRow +
+    row("순이익", "net_income", usd) + yoyRow("net_income") +
+    row("EPS (희석)", "eps", eps) + yoyRow("eps") + "</tbody>";
+}
+
+function drawFinChart(qs) {
+  const box = $("fin-chart");
+  if (!box.clientWidth) return;
+  const W = box.clientWidth, H = box.clientHeight, m = { t: 14, r: 10, b: 30, l: 64 };
+  const vals = qs.flatMap((q) => [q.revenue, q.net_income]).filter((v) => v != null);
+  const yt = niceTicks(Math.min(0, ...vals), Math.max(0, ...vals), 5);
+  const y0 = yt[0], y1 = yt[yt.length - 1];
+  const Y = (v) => m.t + (y1 - v) / (y1 - y0 || 1) * (H - m.t - m.b);
+  const slot = (W - m.l - m.r) / qs.length;
+  const bw = Math.min(28, slot * 0.32), gap = 2;
+  const axisLabel = (v) => v === 0 ? "0" : (Math.abs(v) >= 1e8 ? (v / 1e8).toLocaleString("ko-KR") + "억" : (v / 1e4).toLocaleString("ko-KR") + "만");
+
+  // 막대: 0에서 시작, 끝(값 쪽)만 4px 둥글게
+  const bar = (x, v, color, key, i) => {
+    if (v == null) return "";
+    const top = Y(Math.max(v, 0)), bot = Y(Math.min(v, 0)), h = Math.max(1, bot - top), r = Math.min(4, h / 2, bw / 2);
+    const d = v >= 0
+      ? `M${x},${bot} V${top + r} Q${x},${top} ${x + r},${top} H${x + bw - r} Q${x + bw},${top} ${x + bw},${top + r} V${bot} Z`
+      : `M${x},${top} V${bot - r} Q${x},${bot} ${x + r},${bot} H${x + bw - r} Q${x + bw},${bot} ${x + bw},${bot - r} V${top} Z`;
+    return `<path class="bar" d="${d}" fill="${color}" data-i="${i}"/>`;
+  };
+  let marks = "";
+  qs.forEach((q, i) => {
+    const cx = m.l + slot * i + slot / 2;
+    marks += bar(cx - bw - gap / 2, q.revenue, C_REV, "revenue", i) + bar(cx + gap / 2, q.net_income, C_NI, "net_income", i);
+  });
+  box.innerHTML = `
+    <svg viewBox="0 0 ${W} ${H}" role="img" aria-label="분기별 매출과 순이익 막대 차트">
+      ${yt.map((v) => `<line class="${v === 0 ? "zero" : "grid"}" x1="${m.l}" x2="${W - m.r}" y1="${Y(v)}" y2="${Y(v)}"/>
+        <text class="axis" x="${m.l - 8}" y="${Y(v) + 4}" text-anchor="end">${axisLabel(v)}</text>`).join("")}
+      ${qs.map((q, i) => `<text class="axis" x="${m.l + slot * i + slot / 2}" y="${H - 9}" text-anchor="middle">${qLabel(q)}</text>`).join("")}
+      ${marks}
+      ${qs.map((_, i) => `<rect class="hit" x="${m.l + slot * i}" y="0" width="${slot}" height="${H - m.b}" fill="transparent" data-i="${i}"/>`).join("")}
+    </svg>
+    <div class="tip" id="fin-tip"></div>`;
+
+  const tip = $("fin-tip");
+  box.querySelectorAll("rect.hit").forEach((h) => {
+    const enter = () => {
+      const i = +h.dataset.i, q = qs[i];
+      box.querySelectorAll("path.bar").forEach((b) => b.classList.toggle("dim", +b.dataset.i !== i));
+      tip.innerHTML = `${q.start} ~ ${q.end}<br>
+        <span style="color:${C_REV}">■</span> 매출 <b>${usd(q.revenue)}</b><br>
+        <span style="color:${C_NI}">■</span> 순이익 <b>${usd(q.net_income)}</b>`;
+      tip.style.display = "block";
+      const x = m.l + slot * i + slot / 2;
+      tip.style.left = Math.max(0, Math.min(W - tip.offsetWidth, x - tip.offsetWidth / 2)) + "px";
+      tip.style.top = "4px";
+    };
+    h.addEventListener("mouseenter", enter);
+    h.addEventListener("touchstart", enter, { passive: true });
+    h.addEventListener("mouseleave", () => { tip.style.display = "none"; box.querySelectorAll("path.bar").forEach((b) => b.classList.remove("dim")); });
+  });
+}
+
+async function initFin() {
+  try {
+    const r = await fetch("data/financials.json?t=" + Date.now());
+    if (!r.ok) throw new Error(r.status);
+    fin.data = await r.json();
+  } catch (e) {
+    $("fin-title").textContent = "실적 · 재무 분석";
+    $("fin-tiles").innerHTML = `<p class="status">재무 데이터가 아직 없습니다. 다음 자동 업데이트 후에 표시됩니다.</p>`;
+    return;
+  }
+  $("fin-updated").textContent = "업데이트 " + fin.data.updated + " (한국시간)";
+  $("fin-picker").innerHTML = fin.data.companies.map((c) => `<button data-s="${esc(c.symbol)}">${esc(c.name)}</button>`).join("");
+  $("fin-picker").addEventListener("click", (e) => {
+    const b = e.target.closest("button"); if (!b) return;
+    fin.symbol = b.dataset.s;
+    const url = new URL(location.href); url.searchParams.set("s", b.dataset.s); history.replaceState(null, "", url);
+    renderFin();
+  });
+  const want = new URLSearchParams(location.search).get("s");
+  fin.symbol = fin.data.companies.some((c) => c.symbol === want) ? want : fin.data.companies[0].symbol;
+  renderFin();
+  document.querySelector('[data-tab="financials"]').addEventListener("click", () => setTimeout(renderFin, 0));
+  window.addEventListener("hashchange", () => setTimeout(renderFin, 0));
+  let t; window.addEventListener("resize", () => { clearTimeout(t); t = setTimeout(renderFin, 150); });
+}
+initFin();
 </script>
 </body>
 </html>
