@@ -7,6 +7,7 @@
 """
 import gzip
 import json
+import re
 import time
 import urllib.error
 import urllib.parse
@@ -127,12 +128,14 @@ def sec_get(url):
                 body = gzip.decompress(body)
             return json.loads(body)
     except urllib.error.HTTPError as e:
-        snippet = e.read()[:300]
+        body = e.read()
         try:
-            snippet = gzip.decompress(snippet)
+            body = gzip.decompress(body)
         except Exception:
             pass
-        raise RuntimeError(f"HTTP {e.code} {url} :: {snippet[:200]!r}")
+        text = re.sub(r"<[^>]+>", " ", body.decode("utf-8", "replace"))
+        text = re.sub(r"\s+", " ", text).strip()
+        raise RuntimeError(f"HTTP {e.code} {url} :: {text[:400]}")
 
 
 def fetch_filings(stocks, limit):
