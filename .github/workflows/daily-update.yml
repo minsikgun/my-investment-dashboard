@@ -20,6 +20,8 @@ jobs:
           python-version: "3.12"
 
       - name: 주가·뉴스 가져오기
+        env:
+          SEC_USER_AGENT: ${{ secrets.SEC_USER_AGENT }}   # SEC 공시용 "이름 이메일" (Settings → Secrets)
         run: python scripts/update.py
 
       - name: 바뀐 내용 저장(커밋)

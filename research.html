@@ -535,7 +535,7 @@ function renderFilings() {
   const c = (filing.data.companies || []).find((x) => x.symbol === filing.symbol);
   document.querySelectorAll("#filing-picker button").forEach((b) => b.classList.toggle("on", b.dataset.s === filing.symbol));
   if (!c) return;
-  $("filing-company").textContent = c.company ? `${c.company} · SEC 고유번호(CIK) ${c.cik}` : "";
+  $("filing-company").textContent = c.cik ? `${c.company || c.name} · SEC 고유번호(CIK) ${c.cik}` : "";
   $("filing-rows").innerHTML = c.filings.length ? c.filings.map((f) => {
     const cls = /^10-[KQ]/.test(f.form) ? "k" : /^8-K/.test(f.form) ? "e" : "";
     const what = [f.form_ko, f.items.length ? `<span class="items">${f.items.map(esc).join(" · ")}</span>` : ""]
@@ -545,7 +545,8 @@ function renderFilings() {
       <td><span class="form ${cls}">${esc(f.form)}</span></td>
       <td>${what}</td>
       <td><a class="open" href="${esc(f.link)}" target="_blank" rel="noopener">열기 ↗</a></td></tr>`;
-  }).join("") : `<tr><td colspan="4" class="status">공시 정보가 없습니다.</td></tr>`;
+  }).join("") : `<tr><td colspan="4"><span class="status">공시 목록을 아직 받지 못했습니다.</span><br>
+      ${c.cik ? `<a class="open" href="https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=${encodeURIComponent(c.cik)}&type=&dateb=&owner=exclude&count=40" target="_blank" rel="noopener">SEC 사이트에서 ${esc(c.name)} 공시 직접 보기 ↗</a>` : ""}</td></tr>`;
   $("analyst-ko").innerHTML = newsList(c.analyst.ko);
   $("analyst-en").innerHTML = newsList(c.analyst.en);
 }

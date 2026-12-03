@@ -7,6 +7,7 @@
 """
 import gzip
 import json
+import os
 import re
 import time
 import urllib.error
@@ -94,8 +95,9 @@ def fetch_news(query, limit, lang="ko"):
 
 
 # ---------- 3단계: SEC 공시 ----------
-# SEC는 요청마다 연락처가 담긴 User-Agent를 요구합니다.
-SEC_UA = {"User-Agent": "my-investment-dashboard minsikgun@users.noreply.github.com"}
+# SEC는 요청마다 "이름 이메일" 형식의 연락처(User-Agent)를 요구합니다.
+# 이메일이 공개 저장소에 드러나지 않도록 GitHub 비밀값(SEC_USER_AGENT)에서 읽습니다.
+SEC_UA = {"User-Agent": os.environ.get("SEC_USER_AGENT", "").strip()}
 
 FORM_KO = {
     "10-K": "연간 사업보고서", "10-K/A": "연간 사업보고서(정정)",
@@ -159,6 +161,9 @@ def fetch_filings(stocks, limit):
             sub = sec_get(f"https://data.sec.gov/submissions/CIK{cik:010d}.json")
         except Exception as e:
             print(f"[공시 실패] {sym}: {e}")
+            if "HTTP 403" in str(e):
+                print("[공시] SEC가 요청을 거부해 나머지 종목도 건너뜁니다. SEC_USER_AGENT 값을 확인하세요.")
+                break
             continue
         r = sub["filings"]["recent"]
         items = []
@@ -186,11 +191,14 @@ def fetch_filings(stocks, limit):
 
 def build_research(cfg):
     """3단계 결과를 data/research.json으로 저장합니다."""
-    try:
-        filings = fetch_filings(cfg["stocks"], cfg.get("filings_per_company", 12))
-    except Exception as e:
-        print(f"[공시 실패] 종목 목록: {e}")
-        filings = {}
+    filings = {}
+    if not SEC_UA["User-Agent"]:
+        print("[공시] SEC_USER_AGENT 비밀값이 없어 공시 수집을 건너뜁니다.")
+    else:
+        try:
+            filings = fetch_filings(cfg["stocks"], cfg.get("filings_per_company", 12))
+        except Exception as e:
+            print(f"[공시 실패] {e}")
     per_q = cfg.get("analyst_news_per_query", 4)
     companies = []
     for s in cfg["stocks"]:
@@ -204,15 +212,21 @@ def build_research(cfg):
                 print(f"[애널리스트 뉴스 실패] {q}: {e}")
         companies.append({
             "symbol": s["symbol"], "name": s["name"],
-            "cik": f.get("cik"), "company": f.get("company", ""),
+            "cik": f.get("cik") or s.get("cik"), "company": f.get("company", ""),
             "filings": f.get("filings", []), "analyst": analyst,
         })
         print(f"리서치 완료: {s['name']} (공시 {len(f.get('filings', []))}건)")
     path = ROOT / "data" / "research.json"
-    old_ok = path.exists()
-    if not any(c["filings"] for c in companies) and old_ok:
-        print("공시를 하나도 받지 못해 기존 research.json을 유지합니다.")
-        return
+    # 이번에 공시를 못 받았으면, 예전에 받아 둔 공시 목록은 그대로 살려 둡니다.
+    if path.exists():
+        try:
+            prev = {c["symbol"]: c for c in json.loads(path.read_text(encoding="utf-8"))["companies"]}
+            for c in companies:
+                if not c["filings"] and prev.get(c["symbol"], {}).get("filings"):
+                    c["filings"] = prev[c["symbol"]]["filings"]
+                    c["company"] = c["company"] or prev[c["symbol"]].get("company", "")
+        except Exception:
+            pass
     out = {"updated": datetime.now(KST).strftime("%Y-%m-%d %H:%M"), "companies": companies}
     path.write_text(json.dumps(out, ensure_ascii=False, indent=2), encoding="utf-8")
     print("저장:", path)
