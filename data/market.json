@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04 08:32",
+  "updated": "2026-12-04 08:55",
   "briefing": [
     "관심종목 6개 중 상승 3개, 하락 3개입니다.",
     "가장 많이 오른 종목은 IonQ(+20.32%)입니다.",
@@ -16,16 +16,16 @@
       "price": 424.76,
       "news": [
         {
-          "title": "테슬라 스페이스X 합병, 서학개미 전략은?",
-          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPTk9OMmtaV05GQmtjWktkQ25NUlZWaVVnaDh4SFliWjhZa3NxNElvZ19CUk9uQ0I1UWJWWnRVNXJRY09OVF95cW4yNldaaEJUekRUTk9qUlRERkJ5Vjg4Rm1zN08tNmtkMVVrYnM3U3VCei1oallQM0hCYVFYN0JrX29WaTNNVkgzb3R3?oc=5",
-          "source": "조선일보",
-          "date": "12/02 08:52"
-        },
-        {
           "title": "[美특징주]테슬라, 스페이스X와 합병 합의 아직…시간외 주가↓",
           "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQSV93TkNUbTFfOW96bzBkTG9OUXFKUDBtVVdSYkc5VkQ0QXlhdDBfVjZvWXlrbHZvU0NyRXBsNldlS3ZjRjl3TzYxbHFPUVlGcDkxZlJRMkFGdjhCanVEZVhBSHdOaW5COUN2dVNfQUsyaVRzdVNwdHRBdC0wLWNMRg?oc=5",
           "source": "이데일리",
           "date": "12/04 08:11"
+        },
+        {
+          "title": "테슬라 스페이스X 합병, 서학개미 전략은?",
+          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPTk9OMmtaV05GQmtjWktkQ25NUlZWaVVnaDh4SFliWjhZa3NxNElvZ19CUk9uQ0I1UWJWWnRVNXJRY09OVF95cW4yNldaaEJUekRUTk9qUlRERkJ5Vjg4Rm1zN08tNmtkMVVrYnM3U3VCei1oallQM0hCYVFYN0JrX29WaTNNVkgzb3R3?oc=5",
+          "source": "조선일보",
+          "date": "12/02 08:52"
         },
         {
           "title": "테슬라 주가, 오늘 상승하는 이유는?",
@@ -132,16 +132,16 @@
           "date": "12/04 07:48"
         },
         {
+          "title": "젠슨 황 청문회에 뉴욕 증시·엔비디아 주가 '요동'",
+          "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE00YWk3TmlFODNtV2dYdWtIczlsbmczV09nRVdRRDYzbk50R3pQcEhlQnhoMl9hY19rMHdzN1JxQ0pXelM4dnZMNktNYzRGb3NIY3F5aXVncl9MVWUwM2c?oc=5",
+          "source": "YTN",
+          "date": "12/04 07:59"
+        },
+        {
           "title": "젠슨 황 청문회에 뉴욕 증시 혼조 마감...엔비디아 주가 -0.76% 하락",
           "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFB2aWVxaW5NNkpldGhxdlBYRHoyYWxJMnNLd1g4ME5oa1lGczZrajNLY0RYNGdIRHlrM1F5TEwxQl85aFN6SVNpQUUxUnF5YmRFdFVmSkt0al9fQTF4LWc?oc=5",
           "source": "YTN",
           "date": "12/04 06:39"
-        },
-        {
-          "title": "젠슨 황 청문회에 뉴욕 증시·엔비디아 주가 '요동'",
-          "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE4wRGcwMXhuMGw5Nm1xWTBKUk9sREhCYVJRSzlIWnZrQUN3dXV0b0pWSG1Ud3VtN3REQTFWbVlrcWVDYjg3Q3hweEhmNnpMUHZQS2NNbXItbVdEbUpPUUE?oc=5",
-          "source": "YTN",
-          "date": "12/04 07:05"
         }
       ],
       "change": -1.15,
@@ -193,10 +193,10 @@
           "date": "12/03 23:19"
         },
         {
-          "title": "\"초대형 기업 AI 표준 자리매김\"…번스타인, 팔란티어에 월가 최고 목표가 제시",
-          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFA0ckMwWEw0RFJ1N3BPc0xFaUFDY0NMYWxYTVZfUWhGZVZrbERhNldldk5nODZmVTAzYVJNTkFQQ0s2MERKNEMyVkFIc2ptb3JrUWhndWd3QUlhY0l0bzhZWGk2WV8tQzVOYVp0cENPTHDSAXRBVV95cUxPZDk2ZzE4cy1GaVkxZ2V4VlIxZHl4ODZDalRqbFROOTlXTzViNTVYU1A3RmYyOGVWMlJWOUs2aVpnaHlRcGR2SXJVVWhtSThFVjlSSUJpTXlBbVFSTXlibkRQVHdQNlNfMzlwekkyMDhXU1BsWg?oc=5",
-          "source": "연합인포맥스",
-          "date": "12/02 09:33"
+          "title": "팔란티어(PLTR) 주가, 새로운 국방 계약 체결로 16% 과대평가되었을 가능성",
+          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQcjlieXNNTGNfX2ZNeVhKMjdVZHVOOVZKcUpSZXFzelI2YTlnb2E0cjRuZThLZXZ4M2RTWk56VDRUcWFNdDRZRWxwbkFDRDZMY2VzVkNYWWxFTjc5Y3cxOFp0SGdMZHdQeEFYWkdaVWFPX2NqemdlQ2VYWFlyc0ZJaGZVOUczT2w3R0JKQ190YzVZWi1HbFZ3Wkd2YVloSXFTRDd0b3hB0gGmAUFVX3lxTFByOWJ5c01MY19fZk15WEoyN1VkdU45VkpxSlJlcXN6UjZhOWdvYTRyNG5lOEtldngzZFNaTnpUNFRxYU10NFlFbHBuQUNENkxjZXNWQ1hZbEVONzljdzE4WnRIZ0xkd1B4QVhaR1pVYU9fY2p6Z2VDZVhYWXJzRkloZlU5RzNPbDdHQkpDX3RjNVlaLUdsVndaR3ZhWWhJcVNEN3RveEE?oc=5",
+          "source": "Simply Wall St",
+          "date": "12/03 19:11"
         }
       ],
       "change": -2.07,
@@ -401,16 +401,16 @@
           "date": "12/03 15:37"
         },
         {
-          "title": "반도체 시장 성장 전망 또 뛰었다…2027년 2조6000억달러 눈앞",
-          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9iV1puVzdkY2tMVGI2WXo0eVZXWE5COElUQmI0UUlvN1laSmVOajUtdGx5cEJ5Si1KX2pLU0NEOXloOXNqUV96XzlLQUt4Q1QxMEtFS3h4YzFlOS1yMGJlUTBkdzhpem1h?oc=5",
-          "source": "테크월드",
-          "date": "12/03 11:00"
-        },
-        {
           "title": "\"가격보다 물량\"…AI가 뒤바꾼 메모리 반도체 시장",
           "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOdGF6clNQc090cDQ0bHJ1eFUtMGZ6VzBZUDlVbmZQUl9sS0J6aXNSNGNRcTdobG5PRXd3OHJKMWEwNklRUEE0UHJIRy05TzdhamlvYUE4SjUtUXVjVDEtTnZXWkpLRXBhcGNzY21XcUhwV2ljQVIwTzh6VDd6cFVPUg?oc=5",
           "source": "이데일리",
           "date": "12/03 15:20"
+        },
+        {
+          "title": "[기고/김주회의 기술주권 ③] 연구실의 혁신을 세계 시장으로, 대한민국 AI 반도체의 미래",
+          "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE50ZnIwbmVpNUtHQ1BUcG5YN2ZNbmowVFF5d2NheG1vU3FvUUVVdlVsY1Yxa2dCSzBTSzA0Z0JDVDlkcGNpTEgzMw?oc=5",
+          "source": "특허뉴스",
+          "date": "12/03 14:11"
         }
       ]
     }
