@@ -358,18 +358,31 @@ def pick_investing(pool, keywords, limit):
     return out
 
 
-def fetch_ib_news(name_en, limit):
-    """대형 투자은행 이름 + 종목 + 목표주가로 영문 뉴스를 찾고, 은행 이름을 표시합니다."""
+def _mentions(title, keywords):
+    return any(re.search(r"\b" + re.escape(k) + r"\b", title, re.I) for k in keywords)
+
+
+def fetch_ib_news(name_en, keywords, limit):
+    """대형 투자은행 이름 + 종목 + 목표주가로 영문 뉴스를 찾습니다.
+    제목에 은행 이름과 종목 이름이 모두 있는 기사만 남기고, 같은 제목은 하나만 둡니다."""
     banks = " OR ".join(f'"{b}"' for b in IB_NAMES)
-    items = fetch_news(f"({banks}) {name_en} price target", limit * 2, "en")
-    out = []
+    items = fetch_news(f'({banks}) "{name_en}" price target', 40, "en")
+    out, seen = [], set()
     for i in items:
         hit = next((b for b in IB_NAMES if b.lower() in i["title"].lower()), None)
-        if hit:
+        key = re.sub(r"\W+", " ", i["title"].lower()).strip()[:80]
+        if hit and _mentions(i["title"], keywords) and key not in seen:
+            seen.add(key)
             out.append(i | {"bank": hit})
         if len(out) >= limit:
             break
     return out
+
+
+def fetch_investing_search(name_en, keywords, limit):
+    """Investing.com 기사 중 이 종목 기사를 Google 뉴스 검색으로 찾습니다(제목·링크만)."""
+    items = fetch_news(f'"{name_en}" site:investing.com', 30, "en")
+    return [i | {"source": "Investing.com"} for i in items if _mentions(i["title"], keywords)][:limit]
 
 
 # Finnhub (무료 API 키, GitHub 비밀값 FINNHUB_API_KEY)
@@ -443,16 +456,26 @@ def build_research(cfg):
                 analyst[lang] = fetch_news(q, per_q, lang)
             except Exception as e:
                 print(f"[애널리스트 뉴스 실패] {q}: {e}")
+        kw = s.get("keywords", [s["name"], s["symbol"]])
         try:
-            analyst["ib"] = fetch_ib_news(s.get("name_en", s["name"]), 6)
+            analyst["ib"] = fetch_ib_news(s.get("name_en", s["name"]), kw, 6)
         except Exception as e:
             print(f"[투자은행 뉴스 실패] {s['symbol']}: {e}")
         try:
             analyst["seeking_alpha"] = fetch_seeking_alpha(s["symbol"], 6)
         except Exception as e:
             print(f"[Seeking Alpha 실패] {s['symbol']}: {e}")
-        analyst["investing"] = pick_investing(
-            investing_pool, s.get("keywords", [s["name"], s["symbol"]]), 6)
+        # Investing.com: 공식 피드에서 찾은 기사(투자의견 우선) + 검색으로 찾은 기사, 링크 중복 제거
+        inv = pick_investing(investing_pool, kw, 6)
+        try:
+            links = {i["link"] for i in inv}
+            titles = {i["title"].lower() for i in inv}
+            for i in fetch_investing_search(s.get("name_en", s["name"]), kw, 8):
+                if i["link"] not in links and i["title"].lower() not in titles:
+                    inv.append(i)
+        except Exception as e:
+            print(f"[Investing.com 검색 실패] {s['symbol']}: {e}")
+        analyst["investing"] = inv[:6]
 
         consensus = None
         if FINNHUB_KEY:
