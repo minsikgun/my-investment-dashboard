@@ -124,6 +124,32 @@ def main():
     path = ROOT / "data" / "market.json"
     path.write_text(json.dumps(out, ensure_ascii=False, indent=2), encoding="utf-8")
     print("저장:", path)
+    save_archive(out)
+
+
+def save_archive(out):
+    """1단계 – 날짜별 브리핑 보관: data/archive/YYYY-MM-DD.json + 날짜 목록(index.json)"""
+    # 주가를 하나도 못 받은 날은 보관하지 않습니다(빈 브리핑이 쌓이지 않도록).
+    if not any(s.get("price") is not None for s in out["stocks"]):
+        print("주가 데이터가 없어 보관을 건너뜁니다.")
+        return
+    folder = ROOT / "data" / "archive"
+    folder.mkdir(parents=True, exist_ok=True)
+    day = out["updated"][:10]  # "2026-12-03"
+    (folder / f"{day}.json").write_text(
+        json.dumps(out, ensure_ascii=False, indent=2), encoding="utf-8")
+
+    index_path = folder / "index.json"
+    try:
+        dates = json.loads(index_path.read_text(encoding="utf-8"))["dates"]
+    except Exception:
+        dates = []
+    if day not in dates:
+        dates.append(day)
+    dates.sort(reverse=True)  # 최신 날짜가 맨 앞
+    index_path.write_text(json.dumps({"dates": dates}, ensure_ascii=False, indent=2),
+                          encoding="utf-8")
+    print(f"보관: {day} (총 {len(dates)}일)")
 
 
 if __name__ == "__main__":

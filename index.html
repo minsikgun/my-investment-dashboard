@@ -86,6 +86,25 @@ section { margin-bottom: 35px; }
   gap: 18px;
 }
 .news-grid h3 { margin: 0 0 4px; color: #bfdbfe; font-size: 16px; }
+.research-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 14px;
+}
+.research-link {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  background: #17243a;
+  border: 1px solid #293b55;
+  border-radius: 14px;
+  padding: 20px 22px;
+  transition: border-color .15s, background .15s;
+}
+.research-link:hover { border-color: #60a5fa; background: #1b2b45; }
+.research-link .status { font-size: 12px; white-space: nowrap; }
+.research-link .go { color: #60a5fa; font-weight: bold; white-space: nowrap; }
 footer {
   text-align: center;
   color: #64748b;
@@ -120,12 +139,15 @@ footer {
 
   <section>
     <h2>INVESTMENT RESEARCH</h2>
-    <div class="info">
-      <p>📊 기업별 실적 및 재무 분석</p>
-      <p>📈 종목별 주가 차트</p>
-      <p>📑 기업 공시 및 투자은행 분석</p>
-      <p>📰 날짜별 해외주식 투자 브리핑</p>
-      <p class="status">분석 자료 추가 예정</p>
+    <div class="research-grid">
+      <a class="research-link" href="research.html#financials">
+        <span>📊 기업별 실적 및 재무 분석</span><span class="status">준비 중</span></a>
+      <a class="research-link" href="research.html#chart">
+        <span>📈 종목별 주가 차트</span><span class="status">준비 중</span></a>
+      <a class="research-link" href="research.html#filings">
+        <span>📑 기업 공시 및 투자은행 분석</span><span class="status">준비 중</span></a>
+      <a class="research-link ready" href="research.html#briefing">
+        <span>📰 날짜별 해외주식 투자 브리핑</span><span class="go">보기 →</span></a>
     </div>
   </section>
 

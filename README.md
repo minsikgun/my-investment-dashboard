@@ -10,7 +10,9 @@ My AI Investment Dashboard
 | `watchlist.json` | 관심종목 목록 — 종목을 바꾸려면 이 파일만 고치세요 |
 | `scripts/update.py` | 주가(Yahoo Finance)·뉴스(Google 뉴스) 수집 + 브리핑 생성 (7단계) |
 | `.github/workflows/daily-update.yml` | 매일 오전 7시(한국시간) 자동 실행 (7단계) |
-| `data/market.json` | 자동으로 만들어지는 데이터 파일 (직접 수정 X) |
+| `research.html` | 투자 리서치 페이지 — 날짜별 브리핑 (이후 차트·공시·재무 추가 예정) |
+| `data/market.json` | 자동으로 만들어지는 최신 데이터 파일 (직접 수정 X) |
+| `data/archive/` | 날짜별로 보관되는 브리핑 (`YYYY-MM-DD.json`, 목록은 `index.json`) |
 
 ## 관심종목 바꾸기
 `watchlist.json`의 `stocks`에 항목을 추가·삭제합니다. `symbol`은 야후 파이낸스 기호입니다
