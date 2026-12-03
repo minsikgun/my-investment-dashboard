@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03 15:57",
+  "updated": "2026-12-03 15:59",
   "companies": [
     {
       "symbol": "TSLA",
@@ -8,100 +8,112 @@
       "company": "Tesla, Inc.",
       "filings": [
         {
-          "date": "2026-12-02",
-          "form": "DEFA14A",
-          "form_ko": "",
+          "date": "2026-10-27",
+          "form": "SCHEDULE 13G/A",
+          "form_ko": "5% 이상 지분 보유 신고(정정)",
           "items": [],
-          "desc": "DEFA14A",
-          "link": "https://www.sec.gov/Archives/edgar/data/1318605/000110465926133875/tm267596d19_defa14a.htm"
+          "desc": "",
+          "link": "https://www.sec.gov/Archives/edgar/data/1318605/000201238326003852/xslSCHEDULE_13G_X02/primary_doc.xml"
         },
         {
-          "date": "2026-12-01",
-          "form": "DEFA14A",
-          "form_ko": "",
+          "date": "2026-10-22",
+          "form": "10-Q",
+          "form_ko": "분기 보고서",
           "items": [],
-          "desc": "DEFA14A",
-          "link": "https://www.sec.gov/Archives/edgar/data/1318605/000110465926133427/tm267596d18_defa14a.htm"
+          "desc": "10-Q",
+          "link": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026066775/tsla-20260930.htm"
         },
         {
-          "date": "2026-11-23",
-          "form": "DEFA14A",
-          "form_ko": "",
-          "items": [],
-          "desc": "DEFA14A",
-          "link": "https://www.sec.gov/Archives/edgar/data/1318605/000110465926131169/tm267596d17_defa14a.htm"
+          "date": "2026-10-21",
+          "form": "8-K",
+          "form_ko": "주요 사건 보고서",
+          "items": [
+            "실적 발표"
+          ],
+          "desc": "8-K",
+          "link": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026066738/tsla-20261021.htm"
         },
         {
-          "date": "2026-11-20",
-          "form": "DEFA14A",
+          "date": "2026-10-19",
+          "form": "ARS",
           "form_ko": "",
           "items": [],
-          "desc": "DEFA14A",
-          "link": "https://www.sec.gov/Archives/edgar/data/1318605/000110465926130698/tm267596d16_defa14a.htm"
+          "desc": "ARS",
+          "link": "https://www.sec.gov/Archives/edgar/data/1318605/000110465926116718/tm2626016d2_ars.pdf"
         },
         {
-          "date": "2026-11-19",
-          "form": "DEFA14A",
-          "form_ko": "",
+          "date": "2026-10-19",
+          "form": "DEF 14A",
+          "form_ko": "주주총회 위임장 설명서",
           "items": [],
-          "desc": "DEFA14A",
-          "link": "https://www.sec.gov/Archives/edgar/data/1318605/000110465926130227/tm267596d15_defa14a.htm"
+          "desc": "DEF 14A",
+          "link": "https://www.sec.gov/Archives/edgar/data/1318605/000110465926116700/tm267596-1_def14a.htm"
         },
         {
-          "date": "2026-11-18",
-          "form": "DEFA14A",
-          "form_ko": "",
-          "items": [],
-          "desc": "DEFA14A",
-          "link": "https://www.sec.gov/Archives/edgar/data/1318605/000110465926129807/tm267596d14_defa14a.htm"
+          "date": "2026-10-02",
+          "form": "8-K",
+          "form_ko": "주요 사건 보고서",
+          "items": [
+            "실적 발표"
+          ],
+          "desc": "8-K",
+          "link": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026064366/tsla-20261002.htm"
         },
         {
-          "date": "2026-11-17",
-          "form": "DEFA14A",
-          "form_ko": "",
-          "items": [],
-          "desc": "DEFA14A",
-          "link": "https://www.sec.gov/Archives/edgar/data/1318605/000110465926129146/tm267596d13_defa14a.htm"
+          "date": "2026-09-29",
+          "form": "8-K",
+          "form_ko": "주요 사건 보고서",
+          "items": [
+            "주요 계약 체결",
+            "주요 계약 종료",
+            "채무 발생"
+          ],
+          "desc": "8-K",
+          "link": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026063820/tsla-20260929.htm"
         },
         {
-          "date": "2026-11-16",
-          "form": "DEFA14A",
-          "form_ko": "",
+          "date": "2026-07-23",
+          "form": "10-Q",
+          "form_ko": "분기 보고서",
           "items": [],
-          "desc": "DEFA14A",
-          "link": "https://www.sec.gov/Archives/edgar/data/1318605/000110465926128559/tm267596d12_defa14a.htm"
+          "desc": "10-Q",
+          "link": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026049270/tsla-20260630.htm"
         },
         {
-          "date": "2026-11-09",
-          "form": "DEFA14A",
-          "form_ko": "",
-          "items": [],
-          "desc": "DEFA14A",
-          "link": "https://www.sec.gov/Archives/edgar/data/1318605/000110465926124575/tm267596d11_defa14a.htm"
+          "date": "2026-07-22",
+          "form": "8-K",
+          "form_ko": "주요 사건 보고서",
+          "items": [
+            "실적 발표"
+          ],
+          "desc": "8-K",
+          "link": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026049213/tsla-20260722.htm"
         },
         {
-          "date": "2026-11-06",
-          "form": "DEFA14A",
-          "form_ko": "",
-          "items": [],
-          "desc": "DEFA14A",
-          "link": "https://www.sec.gov/Archives/edgar/data/1318605/000110465926123945/tm267596d10_defa14a.htm"
+          "date": "2026-07-02",
+          "form": "8-K",
+          "form_ko": "주요 사건 보고서",
+          "items": [
+            "실적 발표"
+          ],
+          "desc": "8-K",
+          "link": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026046717/tsla-20260702.htm"
         },
         {
-          "date": "2026-11-02",
-          "form": "DEFA14A",
-          "form_ko": "",
+          "date": "2026-06-17",
+          "form": "SCHEDULE 13G/A",
+          "form_ko": "5% 이상 지분 보유 신고(정정)",
           "items": [],
-          "desc": "DEFA14A",
-          "link": "https://www.sec.gov/Archives/edgar/data/1318605/000110465926121458/tm267596d9_defa14a.htm"
+          "desc": "",
+          "link": "https://www.sec.gov/Archives/edgar/data/1318605/000110465926075203/xslSCHEDULE_13G_X02/primary_doc.xml"
         },
         {
-          "date": "2026-10-29",
-          "form": "DEFA14A",
-          "form_ko": "",
+          "date": "2026-05-29",
+          "form": "SD",
+          "form_ko": "분쟁광물 보고서",
           "items": [],
-          "desc": "DEFA14A",
-          "link": "https://www.sec.gov/Archives/edgar/data/1318605/000110465926120263/tm267596d8_defa14a.htm"
+          "desc": "FORM SD",
+          "link": "https://www.sec.gov/Archives/edgar/data/1318605/000110465926068275/tm2615395d1_sd.htm"
         }
       ],
       "analyst": {
@@ -168,7 +180,7 @@
         {
           "date": "2026-11-16",
           "form": "SCHEDULE 13G/A",
-          "form_ko": "",
+          "form_ko": "5% 이상 지분 보유 신고(정정)",
           "items": [],
           "desc": "",
           "link": "https://www.sec.gov/Archives/edgar/data/1181412/000121390026120715/xslSCHEDULE_13G_X02/primary_doc.xml"
@@ -176,7 +188,7 @@
         {
           "date": "2026-11-13",
           "form": "SCHEDULE 13G/A",
-          "form_ko": "",
+          "form_ko": "5% 이상 지분 보유 신고(정정)",
           "items": [],
           "desc": "",
           "link": "https://www.sec.gov/Archives/edgar/data/1181412/000142601226000007/xslSCHEDULE_13G_X02/primary_doc.xml"
@@ -228,17 +240,9 @@
           "link": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026066482/spcx-20261020.htm"
         },
         {
-          "date": "2026-09-22",
-          "form": "144",
-          "form_ko": "내부자 주식 매도 예정 신고",
-          "items": [],
-          "desc": "",
-          "link": "https://www.sec.gov/Archives/edgar/data/1181412/000195004726009740/xsl144X01/primary_doc.xml"
-        },
-        {
           "date": "2026-08-14",
           "form": "SCHEDULE 13G",
-          "form_ko": "",
+          "form_ko": "5% 이상 지분 보유 신고",
           "items": [],
           "desc": "",
           "link": "https://www.sec.gov/Archives/edgar/data/1181412/000142601226000004/xslSCHEDULE_13G_X02/primary_doc.xml"
@@ -246,7 +250,7 @@
         {
           "date": "2026-08-14",
           "form": "SCHEDULE 13G",
-          "form_ko": "",
+          "form_ko": "5% 이상 지분 보유 신고",
           "items": [],
           "desc": "",
           "link": "https://www.sec.gov/Archives/edgar/data/1181412/000119312526352289/xslSCHEDULE_13G_X02/primary_doc.xml"
@@ -265,10 +269,18 @@
         {
           "date": "2026-08-13",
           "form": "SCHEDULE 13G",
-          "form_ko": "",
+          "form_ko": "5% 이상 지분 보유 신고",
           "items": [],
           "desc": "",
           "link": "https://www.sec.gov/Archives/edgar/data/1181412/000110465926095936/xslSCHEDULE_13G_X02/primary_doc.xml"
+        },
+        {
+          "date": "2026-08-11",
+          "form": "SCHEDULE 13G",
+          "form_ko": "5% 이상 지분 보유 신고",
+          "items": [],
+          "desc": "",
+          "link": "https://www.sec.gov/Archives/edgar/data/1181412/000121390026087780/xslSCHEDULE_13G_X02/primary_doc.xml"
         }
       ],
       "analyst": {
@@ -306,22 +318,22 @@
             "date": "12/03 05:22"
           },
           {
+            "title": "SpaceX and Tesla Could Announce a Merger Soon. Here’s What I’m Doing With SpaceX's Stock.",
+            "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPb2pUbmN0OGUyZjltNzhvNHYyeEZrS0s1U2g5M0lnazdEVkxmam44VHo3bEtFbXRnbURjbFJad1NpSGUyQnBrRTU3dTVCSHJVUF9IcEFFdnc4VmtmZ1pKNHM4M3hwX1ctS3Q0WW5INnJULWppR3dNNWp6eG5LZVEyV0FpUmg3YkN5a3JFTjdzaGxtV1BJOEQ5ZmpjekQtcFhfMVFlV0ZEQ0lpSWo3ampocEpocWNUbVdUdDRYMTA0ci1yQWd1enBj?oc=5",
+            "source": "The Motley Fool",
+            "date": "12/03 07:46"
+          },
+          {
             "title": "Sticking With This SpaceX Price Target After Bloom Energy Report",
             "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNX3RHVGt1U2ZlN2Rka2JFM3l3N1FBbGpOYVpXZE4zMklUYlpwWF8wRTlMcVBtZnRjcktodm1EaERyR09FLWNuMWNmSEplcVZFQ1BOM1QwM3podHRTQkZaSUFhSU9vR3A3WVRJQlhqVEpnQTZMQWhydmgwZGwxZFhGd3NoNjBNMHcxekN6TGZiWmZmQmxBM20tRFM4TGFoVS1fTmd5eQ?oc=5",
             "source": "RealMoney Pro",
             "date": "12/02 01:24"
           },
           {
-            "title": "Tesla Buyout Could Offer 21% Upside: Dan Ives Says Deal Would Be Positive for ‘AI Arms Race’",
-            "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQaGlvRXFGb0Q1QnpBeWNXa05OclBQRXQ5djNacDVseDBxMHRNclBVWVNESGdNaXk1TXpaX1R0SlE3b2hPbVJuUVZFal9ZTFI3ZUtPMFJuV1NTX1lyM3dmRjlPWFpKbWVOYWowbzYxenpyWVBfRnUzTUdCellqWVFqdGN0c05URmpXOUVhRVVld1dOQU1xOFNLczJORlJPa0hpMmE5Rl83Ym5vVlpMQVAtcjhWN1RjWTZOVTlwc2RsU18xVDBNa2ViMVlMYm1JNjJOanFkTnpOQUMtNVF3ckg1QUVoQkRMYUMzbkN5WHg5OGY1MGFIVHo4?oc=5",
-            "source": "Benzinga",
-            "date": "12/01 02:11"
-          },
-          {
-            "title": "SPCX vs. TSLA: What a Potential $3.5 Trillion SpaceX-Tesla Deal Means for Both Stocks",
-            "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNSDNyNHZ1ekxtYUtUSXhadXBhQzltODBOa0k1djdaWVRUSy1IcHBoakFNT2J5VUlTQlp1dDRlMmo3TlhsblFyclVrbFBET1FENXdLWEVJOHM3OUJBQVZfV3FTOHNhcE1sN2RQeDBLb00zeGEtdENDSEVrMDhIX1Y0ckZpUjNPZWZxdDg5Mk5jOVhXeTcxazdwLTB0WnQxemFRTGo2N0xNOWlXQTBZOWMzLWZDT09WRHhUQ0NiYkhiV1Z5czRH?oc=5",
-            "source": "Barchart.com",
-            "date": "12/02 01:56"
+            "title": "Tesla Upgraded For 'Speeding Toward A Merger' With SpaceX",
+            "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE54Tm1OMS1ZX1NwVUwwOTloUHJVZTFKUFVsc05IZjVpc0pMWnFVRzlRcVZvVFhHQ3JCSVpEWXVIQUpFblptMmdOVVhTLUdndVk4dndFckhZOFVzdVNNcXBDdmNZTDhuSUFwcjlFcU4wQXBJdVBKRVc1MmRBYw?oc=5",
+            "source": "Investor's Business Daily",
+            "date": "12/01 06:04"
           }
         ]
       }
@@ -343,14 +355,6 @@
           "link": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000090/nvda-20261122.htm"
         },
         {
-          "date": "2026-11-19",
-          "form": "144",
-          "form_ko": "내부자 주식 매도 예정 신고",
-          "items": [],
-          "desc": "",
-          "link": "https://www.sec.gov/Archives/edgar/data/1045810/000192109426001223/xsl144X01/primary_doc.xml"
-        },
-        {
           "date": "2026-11-17",
           "form": "8-K",
           "form_ko": "주요 사건 보고서",
@@ -359,14 +363,6 @@
           ],
           "desc": "8-K",
           "link": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000088/nvda-20261117.htm"
-        },
-        {
-          "date": "2026-11-16",
-          "form": "13F-HR",
-          "form_ko": "",
-          "items": [],
-          "desc": "",
-          "link": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000084/xslForm13F_X02/primary_doc.xml"
         },
         {
           "date": "2026-11-12",
@@ -379,22 +375,6 @@
           "link": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000082/nvda-20261111.htm"
         },
         {
-          "date": "2026-09-21",
-          "form": "144",
-          "form_ko": "내부자 주식 매도 예정 신고",
-          "items": [],
-          "desc": "",
-          "link": "https://www.sec.gov/Archives/edgar/data/1045810/000192109426001040/xsl144X01/primary_doc.xml"
-        },
-        {
-          "date": "2026-09-17",
-          "form": "144",
-          "form_ko": "내부자 주식 매도 예정 신고",
-          "items": [],
-          "desc": "",
-          "link": "https://www.sec.gov/Archives/edgar/data/1045810/000195824426000615/xsl144X01/primary_doc.xml"
-        },
-        {
           "date": "2026-09-03",
           "form": "8-K",
           "form_ko": "주요 사건 보고서",
@@ -405,14 +385,6 @@
           "link": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000078/nvda-20260902.htm"
         },
         {
-          "date": "2026-09-02",
-          "form": "144",
-          "form_ko": "내부자 주식 매도 예정 신고",
-          "items": [],
-          "desc": "",
-          "link": "https://www.sec.gov/Archives/edgar/data/1045810/000162828026060177/xsl144X01/primary_doc.xml"
-        },
-        {
           "date": "2026-08-31",
           "form": "N-PX",
           "form_ko": "",
@@ -421,20 +393,72 @@
           "link": "https://www.sec.gov/Archives/edgar/data/1045810/000110465926103913/xslN-PX_X01/primary_doc.xml"
         },
         {
-          "date": "2026-08-31",
-          "form": "144",
-          "form_ko": "내부자 주식 매도 예정 신고",
-          "items": [],
-          "desc": "",
-          "link": "https://www.sec.gov/Archives/edgar/data/1045810/000192109426000969/xsl144X01/primary_doc.xml"
-        },
-        {
           "date": "2026-08-26",
           "form": "10-Q",
           "form_ko": "분기 보고서",
           "items": [],
           "desc": "10-Q",
           "link": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000075/nvda-20260726.htm"
+        },
+        {
+          "date": "2026-08-26",
+          "form": "8-K",
+          "form_ko": "주요 사건 보고서",
+          "items": [
+            "실적 발표"
+          ],
+          "desc": "8-K",
+          "link": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000073/nvda-20260826.htm"
+        },
+        {
+          "date": "2026-08-17",
+          "form": "8-K",
+          "form_ko": "주요 사건 보고서",
+          "items": [
+            "주요 계약 체결",
+            "채무 발생",
+            "공정 공시"
+          ],
+          "desc": "8-K",
+          "link": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000069/nvda-20260817.htm"
+        },
+        {
+          "date": "2026-07-20",
+          "form": "SCHEDULE 13G",
+          "form_ko": "5% 이상 지분 보유 신고",
+          "items": [],
+          "desc": "",
+          "link": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000062/xslSCHEDULE_13G_X01/primary_doc.xml"
+        },
+        {
+          "date": "2026-07-02",
+          "form": "8-K",
+          "form_ko": "주요 사건 보고서",
+          "items": [
+            "임원·이사 변동"
+          ],
+          "desc": "8-K",
+          "link": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000060/nvda-20260628.htm"
+        },
+        {
+          "date": "2026-06-30",
+          "form": "8-K",
+          "form_ko": "주요 사건 보고서",
+          "items": [
+            "주주총회 결과"
+          ],
+          "desc": "8-K",
+          "link": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000056/nvda-20260624.htm"
+        },
+        {
+          "date": "2026-06-18",
+          "form": "8-K",
+          "form_ko": "주요 사건 보고서",
+          "items": [
+            "기타 주요 사항"
+          ],
+          "desc": "8-K",
+          "link": "https://www.sec.gov/Archives/edgar/data/1045810/000119312526275783/d48176d8k.htm"
         }
       ],
       "analyst": {
@@ -446,16 +470,16 @@
             "date": "12/03 03:58"
           },
           {
-            "title": "골드만삭스 \"엔비디아, 지금이 매수 시점\"… 목표주가 285달러 제시",
-            "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1KQVNkamtEMDZiR1U5YlhGcDNKTXB2cDR2ckg5akZ1M0dFVS1tZU5Ia0pTWDJYYlFEX1dNZURjaEMtT0U2YXgyWDVMb2xMbmJRY1BTejk2YUMwSnVSN2xxdXF3?oc=5",
-            "source": "초이스스탁US",
-            "date": "06/16 00:33"
+            "title": "Yorkville Ives, AI 수요 압박 시험에도 엔비디아 목표주가 유지",
+            "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9kN0ZYM0QxalF5TXpCYVEyNm9GR0FTSHZ0SFFjT3VLcl9pdzFxNHJweTVuWEcyem0zd0dESTQ2WEdxWGxRb0E3TkVZcERnaXpKRG81dE9Pa2NHYTBNUnMzRk9LQi01NEVrSzctY1VYbDRpUHNU?oc=5",
+            "source": "Investing.com 한국어",
+            "date": "12/01 23:09"
           },
           {
-            "title": "엔비디아, 브로드컴, 테슬라, 스페이스X",
-            "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5fZ2V2OUVSZEZYUVZLeWlnVEhiOE9qTDZnNUJXQXE2UjBIUnRFN0N6U2k2clBoa1pXQ05xeDBGRlZHOVdFVXF0aklXT01MNXpvSjdhWFpQeGY3bmxEUUFla3I3Zk9YYXRwWVo4RUxIekpsQms?oc=5",
-            "source": "마켓인",
-            "date": "11/30 22:16"
+            "title": "젠슨 황 없는 엔비디아 주가 얼마짜리?…월가 목표주가 최대 60% 하향 > 시애틀 뉴스/핫이슈",
+            "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9TSVYtMWl3bllFRHZtc3FhcktMbmhYdDI2anM1UlNrNmdYZWtYc2RkS08yQ3ZNSkRiVTJGZVQyYUZsbUhKZlVTa2ZR?oc=5",
+            "source": "SeattleN",
+            "date": "11/28 11:32"
           },
           {
             "title": "엔비디아 목표주가 줄하향…미즈호 220달러·UBS 240달러로 낮춰",
@@ -499,92 +523,12 @@
       "company": "Palantir Technologies Inc.",
       "filings": [
         {
-          "date": "2026-12-01",
-          "form": "144",
-          "form_ko": "내부자 주식 매도 예정 신고",
-          "items": [],
-          "desc": "",
-          "link": "https://www.sec.gov/Archives/edgar/data/1321655/000195004726011699/xsl144X01/primary_doc.xml"
-        },
-        {
-          "date": "2026-12-01",
-          "form": "144",
-          "form_ko": "내부자 주식 매도 예정 신고",
-          "items": [],
-          "desc": "",
-          "link": "https://www.sec.gov/Archives/edgar/data/1321655/000195004726011697/xsl144X01/primary_doc.xml"
-        },
-        {
-          "date": "2026-11-20",
-          "form": "144",
-          "form_ko": "내부자 주식 매도 예정 신고",
-          "items": [],
-          "desc": "",
-          "link": "https://www.sec.gov/Archives/edgar/data/1321655/000195004726011415/xsl144X01/primary_doc.xml"
-        },
-        {
-          "date": "2026-11-20",
-          "form": "144",
-          "form_ko": "내부자 주식 매도 예정 신고",
-          "items": [],
-          "desc": "",
-          "link": "https://www.sec.gov/Archives/edgar/data/1321655/000195004726011414/xsl144X01/primary_doc.xml"
-        },
-        {
-          "date": "2026-11-20",
-          "form": "144",
-          "form_ko": "내부자 주식 매도 예정 신고",
-          "items": [],
-          "desc": "",
-          "link": "https://www.sec.gov/Archives/edgar/data/1321655/000195004726011412/xsl144X01/primary_doc.xml"
-        },
-        {
-          "date": "2026-11-20",
-          "form": "144",
-          "form_ko": "내부자 주식 매도 예정 신고",
-          "items": [],
-          "desc": "",
-          "link": "https://www.sec.gov/Archives/edgar/data/1321655/000195004726011411/xsl144X01/primary_doc.xml"
-        },
-        {
-          "date": "2026-11-20",
-          "form": "144",
-          "form_ko": "내부자 주식 매도 예정 신고",
-          "items": [],
-          "desc": "",
-          "link": "https://www.sec.gov/Archives/edgar/data/1321655/000195004726011389/xsl144X01/primary_doc.xml"
-        },
-        {
-          "date": "2026-11-19",
-          "form": "144",
-          "form_ko": "내부자 주식 매도 예정 신고",
-          "items": [],
-          "desc": "",
-          "link": "https://www.sec.gov/Archives/edgar/data/1321655/000195004726011344/xsl144X01/primary_doc.xml"
-        },
-        {
           "date": "2026-11-16",
           "form": "SCHEDULE 13G/A",
-          "form_ko": "",
+          "form_ko": "5% 이상 지분 보유 신고(정정)",
           "items": [],
           "desc": "",
           "link": "https://www.sec.gov/Archives/edgar/data/1321655/000132165526000050/xslSCHEDULE_13G_X01/primary_doc.xml"
-        },
-        {
-          "date": "2026-11-12",
-          "form": "144",
-          "form_ko": "내부자 주식 매도 예정 신고",
-          "items": [],
-          "desc": "",
-          "link": "https://www.sec.gov/Archives/edgar/data/1321655/000195004726010983/xsl144X01/primary_doc.xml"
-        },
-        {
-          "date": "2026-11-10",
-          "form": "144",
-          "form_ko": "내부자 주식 매도 예정 신고",
-          "items": [],
-          "desc": "",
-          "link": "https://www.sec.gov/Archives/edgar/data/1321655/000195004726010948/xsl144X01/primary_doc.xml"
         },
         {
           "date": "2026-11-03",
@@ -593,6 +537,97 @@
           "items": [],
           "desc": "10-Q",
           "link": "https://www.sec.gov/Archives/edgar/data/1321655/000132165526000048/pltr-20260930.htm"
+        },
+        {
+          "date": "2026-11-02",
+          "form": "8-K",
+          "form_ko": "주요 사건 보고서",
+          "items": [
+            "실적 발표",
+            "공정 공시"
+          ],
+          "desc": "8-K",
+          "link": "https://www.sec.gov/Archives/edgar/data/1321655/000132165526000045/pltr-20261102.htm"
+        },
+        {
+          "date": "2026-08-04",
+          "form": "10-Q",
+          "form_ko": "분기 보고서",
+          "items": [],
+          "desc": "10-Q",
+          "link": "https://www.sec.gov/Archives/edgar/data/1321655/000132165526000041/pltr-20260630.htm"
+        },
+        {
+          "date": "2026-08-03",
+          "form": "8-K",
+          "form_ko": "주요 사건 보고서",
+          "items": [
+            "실적 발표",
+            "공정 공시"
+          ],
+          "desc": "8-K",
+          "link": "https://www.sec.gov/Archives/edgar/data/1321655/000132165526000039/pltr-20260803.htm"
+        },
+        {
+          "date": "2026-07-01",
+          "form": "SCHEDULE 13G",
+          "form_ko": "5% 이상 지분 보유 신고",
+          "items": [],
+          "desc": "",
+          "link": "https://www.sec.gov/Archives/edgar/data/1321655/000132165526000036/xslSCHEDULE_13G_X01/primary_doc.xml"
+        },
+        {
+          "date": "2026-06-09",
+          "form": "8-K",
+          "form_ko": "주요 사건 보고서",
+          "items": [
+            "주주총회 결과"
+          ],
+          "desc": "8-K",
+          "link": "https://www.sec.gov/Archives/edgar/data/1321655/000132165526000033/pltr-20260603.htm"
+        },
+        {
+          "date": "2026-05-15",
+          "form": "SCHEDULE 13G/A",
+          "form_ko": "5% 이상 지분 보유 신고(정정)",
+          "items": [],
+          "desc": "",
+          "link": "https://www.sec.gov/Archives/edgar/data/1321655/000132165526000030/xslSCHEDULE_13G_X01/primary_doc.xml"
+        },
+        {
+          "date": "2026-05-15",
+          "form": "PX14A6G",
+          "form_ko": "",
+          "items": [],
+          "desc": "",
+          "link": "https://www.sec.gov/Archives/edgar/data/1321655/000121465926006347/pti515261px14a6g.htm"
+        },
+        {
+          "date": "2026-05-05",
+          "form": "10-Q",
+          "form_ko": "분기 보고서",
+          "items": [],
+          "desc": "10-Q",
+          "link": "https://www.sec.gov/Archives/edgar/data/1321655/000132165526000028/pltr-20260331.htm"
+        },
+        {
+          "date": "2026-05-04",
+          "form": "8-K",
+          "form_ko": "주요 사건 보고서",
+          "items": [
+            "실적 발표",
+            "공정 공시"
+          ],
+          "desc": "8-K",
+          "link": "https://www.sec.gov/Archives/edgar/data/1321655/000132165526000026/pltr-20260504.htm"
+        },
+        {
+          "date": "2026-04-30",
+          "form": "SCHEDULE 13G",
+          "form_ko": "5% 이상 지분 보유 신고",
+          "items": [],
+          "desc": "",
+          "link": "https://www.sec.gov/Archives/edgar/data/1321655/000210011926000893/xslSCHEDULE_13G_X02/primary_doc.xml"
         }
       ],
       "analyst": {
@@ -636,16 +671,16 @@
             "date": "12/01 20:41"
           },
           {
-            "title": "Palantir Technologies Inc. (PLTR) Stock Price, News, Quote & History",
-            "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9tS1BCeDc3NzRoYzdyWWFJU29fU09PYmN2MGFmS2hXMktYNFdtNFJUMWtxT0duOVpXU2QyTVRjcFptbGwtU04tVWlJbkFncURiaHc?oc=5",
-            "source": "Yahoo! Finance Canada",
-            "date": "12/01 14:27"
-          },
-          {
             "title": "Two investment banks have recommended buying Palantir stock. The stock is trading 20% below its all-time high.",
             "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPUFhrN2dmMlFZeF9fVTNZTzJDVHhxaTJPbWtid21sYk9vWmFSX1VOd2lrUDVreThPZTlBZGpzRko4b3V4Y3hOcDNGdnJZaVhWbVBoOEJ1TUwyeHFqQl9nOVpNSlp1NXl6Q2ljb2NIVUJJLWlPZ2ZSVEJjVk5RdS1COVhHUUQ1NHBVTEVuWHNsMkpNWXRUZTV4d1p3M3VrcFpvcDRRamtKTURLZ1lWUGlqWV9mckZqRnBLZjVmdlVtYV9ibjFRUVpQd19UbWxkaFN4Njl5RDBR?oc=5",
             "source": "Oninvest",
             "date": "12/01 20:48"
+          },
+          {
+            "title": "Palantir Stock Has 40% Upside Potential, According to Wall Street",
+            "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQSGN2VzdaMnNKSjgtVUFWNkM0R3VrUHF4OFFGSWFPX1VfcDhsaWU3S3I0ZS1vdlQ2OGdlYVpTQkJmdkd3R04wOUctOTZXQ1lXVjQ0cTZxaTR6SVMtcVg2Zk1YelpZZldMeWNVc1c4ZFd5S1hsRjUxRE9IUWNPbzloYzZnTEVTN1ExQ3NtLU5IUlRoZzllcWdtRVNhV29kZUtfcDU2UHRpc3dLa1k?oc=5",
+            "source": "24/7 Wall St.",
+            "date": "12/01 02:33"
           }
         ]
       }
@@ -656,14 +691,6 @@
       "cik": 1824920,
       "company": "IonQ, Inc.",
       "filings": [
-        {
-          "date": "2026-12-01",
-          "form": "144",
-          "form_ko": "내부자 주식 매도 예정 신고",
-          "items": [],
-          "desc": "",
-          "link": "https://www.sec.gov/Archives/edgar/data/1824920/000195004726011708/xsl144X01/primary_doc.xml"
-        },
         {
           "date": "2026-11-13",
           "form": "8-K",
@@ -679,7 +706,7 @@
         {
           "date": "2026-11-13",
           "form": "424B7",
-          "form_ko": "",
+          "form_ko": "추가 주식 매각 투자설명서",
           "items": [],
           "desc": "424B7",
           "link": "https://www.sec.gov/Archives/edgar/data/1824920/000119312526461012/ionq-20261113.htm"
@@ -716,7 +743,7 @@
         {
           "date": "2026-10-30",
           "form": "SCHEDULE 13G",
-          "form_ko": "",
+          "form_ko": "5% 이상 지분 보유 신고",
           "items": [],
           "desc": "",
           "link": "https://www.sec.gov/Archives/edgar/data/1824920/000210011926001617/xslSCHEDULE_13G_X02/primary_doc.xml"
@@ -724,7 +751,7 @@
         {
           "date": "2026-10-27",
           "form": "SCHEDULE 13G/A",
-          "form_ko": "",
+          "form_ko": "5% 이상 지분 보유 신고(정정)",
           "items": [],
           "desc": "",
           "link": "https://www.sec.gov/Archives/edgar/data/1824920/000201238326003800/xslSCHEDULE_13G_X02/primary_doc.xml"
@@ -742,7 +769,7 @@
         {
           "date": "2026-10-14",
           "form": "424B5",
-          "form_ko": "",
+          "form_ko": "추가 발행 투자설명서",
           "items": [],
           "desc": "424B5",
           "link": "https://www.sec.gov/Archives/edgar/data/1824920/000119312526421074/d165327d424b5.htm"
@@ -750,7 +777,7 @@
         {
           "date": "2026-10-14",
           "form": "424B5",
-          "form_ko": "",
+          "form_ko": "추가 발행 투자설명서",
           "items": [],
           "desc": "424B5",
           "link": "https://www.sec.gov/Archives/edgar/data/1824920/000119312526421072/d162787d424b5.htm"
@@ -766,6 +793,16 @@
           ],
           "desc": "8-K",
           "link": "https://www.sec.gov/Archives/edgar/data/1824920/000119312526419609/ionq-20261009.htm"
+        },
+        {
+          "date": "2026-09-08",
+          "form": "8-K",
+          "form_ko": "주요 사건 보고서",
+          "items": [
+            "공정 공시"
+          ],
+          "desc": "8-K",
+          "link": "https://www.sec.gov/Archives/edgar/data/1824920/000119312526384388/ionq-20260908.htm"
         }
       ],
       "analyst": {
@@ -836,7 +873,7 @@
           "items": [
             "주요 계약 체결",
             "주식 발행",
-            "3.03",
+            "주주 권리 변경",
             "정관 변경",
             "공정 공시",
             "기타 주요 사항"
@@ -851,14 +888,6 @@
           "items": [],
           "desc": "424B4",
           "link": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm"
-        },
-        {
-          "date": "2026-11-19",
-          "form": "FWP",
-          "form_ko": "",
-          "items": [],
-          "desc": "FWP",
-          "link": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026074937/anthropicpbc-fwppricing.htm"
         },
         {
           "date": "2026-11-19",
@@ -878,43 +907,11 @@
         },
         {
           "date": "2026-11-18",
-          "form": "EFFECT",
-          "form_ko": "",
-          "items": [],
-          "desc": "",
-          "link": "https://www.sec.gov/Archives/edgar/data/2130357/999999999526003574/xslEFFECTX01/primary_doc.xml"
-        },
-        {
-          "date": "2026-11-18",
           "form": "S-1MEF",
           "form_ko": "",
           "items": [],
           "desc": "S-1MEF",
           "link": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026074904/anthropic-sx1mef.htm"
-        },
-        {
-          "date": "2026-11-18",
-          "form": "CERT",
-          "form_ko": "",
-          "items": [],
-          "desc": "",
-          "link": "https://www.sec.gov/Archives/edgar/data/2130357/000135445726001088/ANT_8A_Cert_0002130357.pdf"
-        },
-        {
-          "date": "2026-11-18",
-          "form": "FWP",
-          "form_ko": "",
-          "items": [],
-          "desc": "FWP",
-          "link": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026074628/anthropicpbc-fwpjapanprospa.htm"
-        },
-        {
-          "date": "2026-11-17",
-          "form": "8-A12B",
-          "form_ko": "",
-          "items": [],
-          "desc": "8-A12B",
-          "link": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026074342/anthropic-8xa12b.htm"
         },
         {
           "date": "2026-11-17",
@@ -925,12 +922,52 @@
           "link": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026074338/anthropicpbc-sx1ax3.htm"
         },
         {
-          "date": "2026-11-12",
-          "form": "FWP",
+          "date": "2026-11-10",
+          "form": "S-1/A",
+          "form_ko": "상장 신고서(정정)",
+          "items": [],
+          "desc": "S-1/A",
+          "link": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026072484/anthropicpbc-sx1ax2.htm"
+        },
+        {
+          "date": "2026-11-02",
+          "form": "S-1/A",
+          "form_ko": "상장 신고서(정정)",
+          "items": [],
+          "desc": "S-1/A",
+          "link": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026068676/anthropicpbc-sx1ax1.htm"
+        },
+        {
+          "date": "2026-10-26",
+          "form": "S-1",
+          "form_ko": "상장 신고서",
+          "items": [],
+          "desc": "S-1",
+          "link": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026067168/anthropicpbc-sx1.htm"
+        },
+        {
+          "date": "2026-10-09",
+          "form": "DRS/A",
           "form_ko": "",
           "items": [],
-          "desc": "FWP",
-          "link": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026073045/anthropicpbc-fwpjapanamend.htm"
+          "desc": "",
+          "link": "https://www.sec.gov/Archives/edgar/data/2130357/000213035726000014/filename1.htm"
+        },
+        {
+          "date": "2026-10-01",
+          "form": "DRS/A",
+          "form_ko": "",
+          "items": [],
+          "desc": "",
+          "link": "https://www.sec.gov/Archives/edgar/data/2130357/000213035726000009/filename1.htm"
+        },
+        {
+          "date": "2026-09-04",
+          "form": "DRS/A",
+          "form_ko": "",
+          "items": [],
+          "desc": "",
+          "link": "https://www.sec.gov/Archives/edgar/data/2130357/000162827926001111/filename1.htm"
         }
       ],
       "analyst": {
@@ -969,8 +1006,8 @@
           },
           {
             "title": "Dear Anthropic Stock Fans, Mark Your Calendars for December 11",
-            "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOX0Z0bjNBeEVRMF9GM2pBNnRQR2JkV0VXRFFUcXQxWDM3Rzg2WjVZVExwd2Vyd042UmltVTFmcWg3eWpja3RjWGd1LVFjeEc3X2huU01sVWhueDUwR1BGOGdsdkttZEdyYVNfcWxmZ3FieXF0Zm42OUtZVEJwWm5sZE00UHRNQ0hnbkVMLVR6cUVPY2x0dG11NGMyTQ?oc=5",
-            "source": "Yahoo Finance",
+            "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOUkFpRjZyN2diZHJMR2kwZ3ZIMDRaemE4TGZOSDdCWjhIRFZ4alZUeHB0QTVsZHlQR09ueTNXeE9waWpHQThWalFzN05Bc0pBaW9wNEJhTHgzZHBHUFFmUl95aC01bkFHOWo4MzkwSVF1dnVhUU1abDdVSl8yNGVLdHVOajJKVWFna3M3YUMwNktmR1VGRjV3OVprUzZ2MkZFcU5sWEZMYlo?oc=5",
+            "source": "Barchart.com",
             "date": "12/02 07:25"
           },
           {
@@ -980,10 +1017,10 @@
             "date": "12/03 03:06"
           },
           {
-            "title": "Anthropic Stock Has More Post-IPO Upside: Ives Says Runway 'Still in Early Days'",
-            "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPM3loYkRDT0JwNVlYYndJbFRyc1BRczBnN2xTR2JudjlhWm8zcTFBUmlQNXMwYUo0REpUZTRMZnd3b0liNm9XdkZ2TnA4Qnh3SHBnb1JSeERsOXJ0YW1GWndPMEZDNWFtV21PdFhSWlhKckpRMzRxZ3BBMW5TVWJuQ2ktRUNtdEluR3NnNVlLRGhTMG5UeU9rQlVNSjY5bHA5YWZtaDlITU0wZkJyZUg0eVl2cWl1V0lPcHBPazd5ZnZEVnl5S1BoTzBRbnU0NGJETzdYX2s4TlNaN3M1cFRiX2RXY0gtVWtO?oc=5",
-            "source": "Benzinga",
-            "date": "12/01 08:17"
+            "title": "Anthropic (ANT) Stock Forecast & Analyst Ratings",
+            "link": "https://news.google.com/rss/articles/CBMitwJBVV95cUxOd2JpZVo5dklCVXdpQ3N4RGpMcm8tcHBmWS1PTmZJdHJrb01qUVhoZnRZNTRrU3hXbUlGN0ljbG9wR29QTWJPQmRpUno0VjhpdXF6NDR4NUlCTDBoLS0xN1F0dEVfbUs2bW44X2N0cHk4QzJPQnFoTnhxdy1fWksyQl8yeFVpT0hoZndZakFJOENKOVR0WFd2YnBJai12UkVqWWVwVXY2Vm9ucjNLaFpCZENDVm1GRFFKOU9TQ1hQNExmSXhnRzdobDZBTVRDd01fUGVKdTlvenFvVVhCZXFzRDhLN1NvYl9WZGFveWR1U0FxdlpXdTk1WXdYT0JDZXRIOTBOazJUT2wyMzFiQkZjQzZhV190dlpfdXpqblJBNk9iWVNpS0dLblowcHlOUUdHaTI5emIxRQ?oc=5",
+            "source": "Moomoo",
+            "date": "12/02 06:00"
           }
         ]
       }
