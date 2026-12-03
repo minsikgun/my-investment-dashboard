@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03 16:04",
+  "updated": "2026-12-04 08:32",
   "companies": [
     {
       "symbol": "TSLA",
@@ -125,12 +125,6 @@
             "date": "11/30 17:00"
           },
           {
-            "title": "StoneX, SPCX 거래설 속 테슬라 목표주가 $475 유지",
-            "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE0zcHdnNHZfcXZfaFdsbmFDa01Sbm1KSVdLT3I0NUhaUk9pUUNiOU95VTJnQ2VhQTdEdmItd3g3cUZjZWJnOHp1S2g0TGhuMjcteVhaOUd3MlJXMlpGT1ZSYXZpX09RSlE3WVhtQjVjYXVqTFdf?oc=5",
-            "source": "Investing.com 한국어",
-            "date": "12/02 22:20"
-          },
-          {
             "title": "CLSA, 테슬라 목표주가 520달러로 상향…스페이스X 합병 기대 반영",
             "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNX25VSEpuSkdvNDBEMVdrQl83U3ZwRmwzV0pqQmZDLWwwU3lQVmY3U1NnQzhYTWlBUFhUdUJXYVN4UXhMa2FabW10eWM4XzNuT1g3bnRWSm5pY0xDTDhaTHZ0ZHhUSUd0Mndod2lsS0d4MlNTeGx5MmdHSldncWRNOEVOVkR5dXRj?oc=5",
             "source": "글로벌이코노믹",
@@ -141,32 +135,38 @@
             "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1aWXhZc1c0RmhYUXZScVJ0bmtsZkFqajBqN1RoUFJ6V3RPOXpfVGVJb2gtVVJNeko0N1ZCWEtTaVVMd3hXVGJCLUFYNnhFSHN3LTB5N3kzeFZMUQ?oc=5",
             "source": "한국경제",
             "date": "11/30 23:05"
+          },
+          {
+            "title": "[미국 특징주] CLSA, 테슬라 목표주가 520달러로 상향…\"스페이스X 합병 시 35% 프리미엄\"",
+            "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5rXzNsNV9yU1VrbkU0VDRJUkh4blFtSktGdzR5VGVIMmItUW5OenBraHYzWDY5aHVnZlJlU01QMDdmejhWSGppREJwX05rME44SmtLSzZyeEhYdVBr?oc=5",
+            "source": "뉴스핌",
+            "date": "11/30 22:51"
           }
         ],
         "en": [
           {
-            "title": "Why SpaceX Just Triggered HSBC Analysts to More Than Double Their Tesla Stock Price Target",
-            "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPeHY5cmJDZERtaXNPbmpUek5aV1F1cjY4U0E1cmpYYnlHRWJHQ1NvRVliVDRFcUYwdzhpNGZuRDRrU3FQZjRvYjR1aTg4T3I2NF9NYW5jRmpTcDEtaThiRlJPZ2RBSW10cmgzbHVWVEZwY09xQTI5VTY0cXV2Sm1OY3ZVeVJkdXpFYnVzRUNsSWJ4TjJ3b3EyT2tRLTB0aXlOLWdFWEpRQ21GVGY3NzAzYy1sMTVTTkY5V3E1RmFFZ0hWVjIyNXFwWGNhcjRQNWs?oc=5",
-            "source": "Barchart.com",
-            "date": "12/01 00:10"
+            "title": "Tesla’s Expensive Stock Means SpaceX Risks Overpaying in Merger",
+            "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQeDlwVTVpbmtaZ2RTZzYzamtLQmptQ0RwVmZ5YUdCRnpIeW8yRVJYRjl3UmRaS1g0TG4wX2tUVUJHZVlUYndPY1JBZV9YSGVicE1peFBsTHFiRE0wWHYxRWQ1Z0NTLThiSm0yXy1PNlZIdDJ2UWhGUndHeXpEWGFieWxTd2ROM2tGVXJob3JuYWNaYXJqb3M2N09rZGYwM0tDWWpVVHBOalFhYkxlTG50cXhDQVc?oc=5",
+            "source": "Bloomberg.com",
+            "date": "12/04 03:03"
           },
           {
-            "title": "StoneX Reaffirms Bullish Thesis for Tesla Stock Price Prediction 2027 Amid SpaceX Merger Deal",
-            "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQRE9DOFJVTHhZUl9QVVp5aGRBQ3J6b2puQ1Y1NUdLR0FKTDFBUWlJNjBSYU5jUmtnVUFoRTlTQ1FmSk1KOThGcUVMN0tOUlE1Nm1tZ01XVW5IalNtd0ZIUDZGdlhGcEQ0MFhyUEZoamxvZktPYk9mX0FrMWU0TkR3RFI0SHBaeWtWUGl5Y1lRR0ItM2VocEpIeURrZ2ZZeFVGcUFpWDhHR0hlQ0tiQUc5M2xvZzVZZ3NXZVdvZjZLSEItQ2RzX3FtQUNxdw?oc=5",
-            "source": "CryptoRank",
-            "date": "12/03 15:04"
+            "title": "Will Tesla Stock Hit $500 in December? Here Are the Odds.",
+            "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9UVlM4RVFvaGVCZFIyLVNEUUx1NS1vV0JwZktnZTM3a0FHMWRBeUN6eVR3V0NQVnhQWjJUMV9QV01tUTJVZG10Um1PdENpNWVVbHNHemJIQnhCM2JRSlhJU3pKcTZyc2J4VDQxclgxS1JnazFaZmNydURuX0xmZw?oc=5",
+            "source": "Barron's",
+            "date": "12/02 06:09"
           },
           {
-            "title": "StoneX Reaffirms Bullish Thesis for Tesla Stock Price Prediction 2027 Amid SpaceX Merger Deal",
-            "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPc19TTW1FM3VxZnNoZ1lUU1dhS2xsYm8wQkxKOTM5cmJCV29felVpNFA5QWxnYVo1UHp3c3FseEpaa01FNGhYSVJiVUJOVDZxTnZOT1lpT2xvTTBCUDJMeTAtN3pIbWtZS3JMMnZHZHRXZ0FINmRyODBMTmNyZ1lKZGJjY2dNc2dtS01wb0JsU3loRm9SZ2M0YmpiUGRESzNYOWxvcE5SZTVfUktDQUc5VzExbjFzMFlPTjkwQXZn0gHDAUFVX3lxTE9JTGljTm92SW1mSGVlVkdhQzJzUC1WYXQ0U2Q5VjBxa0VMS2FWZHZydWMzeUxlRm8yQ2tzUTdfdEZ2cFNJb3ZqSGRJMGNnaW5nNnBuelRSX1VqaTVBRWtycEQxRmR3ZGw5QjFkRklzS1hDOWlrX3I5aUQzR01ZRm0zM1lOTUlGSWpGOXhOX1pLUlR5NThhRmpjV2t5MUUyRHFpYVF1NzMyQnZ4RGRnS1UwY1NWQ3VEOGVQOFFfSFh2dzk5SQ?oc=5",
-            "source": "Coinpedia",
-            "date": "12/03 10:13"
+            "title": "If You Invest $1,000 in Tesla Each Month Starting Now, This is What You’d Have in 5 Years",
+            "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNTm1HdDlqNlAzbVAzbTgzQTdOTDM2YXdIZTRtRFVLb0Q0eFpPV3R5RzROWHhYWF9fSXlaRHdzMHVOUjVvT2xQa3F3M3UwYnNQTm4zOHNkcTZlWGRJdmxLbHk5cFlkRlNMOGFyeTl0LTVzR1FzcEozYTYyZlNXOXNmUFFTbE5UTFhyeDdrRnF6eXZEeFNrWDVBdlZZMGVRZlZWbktaUUtjQ1M1OVlETFFJVXQ4bThyNmN3alJmLTRrRnMtTTl1UnhBWA?oc=5",
+            "source": "24/7 Wall St.",
+            "date": "12/03 23:33"
           },
           {
-            "title": "Tesla To Rally 30%? Here Are 10 Top Analyst Forecasts For Monday",
-            "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNTzdoSnZoMkhpU3FKZThkZDdwS0w2QUJXZnNIb3RpbXNCSFVxU2wtRnliUXVaVkQ0ZU9wTlBmNHRFcFV5VlY1T0NHNzhYSjVtR0dPNTM2Z3RVUmVOMW9LRFYxRlVfU2tvOVZKaDhJMFo1NmlhX1JRREpTNGswNFpuSDFEa19hT2dyc3h3ZWRRTE5OWm96dzFXbU5pdURuYVpZR3FpcTVXbm9oeVlaLWVSa0NtekdDNDFpNzRRTkhCb2wxNVdUZ1ZMSVRIcGhMdWZGNnR3?oc=5",
-            "source": "Benzinga",
-            "date": "11/30 22:45"
+            "title": "Tesla Stock Gets $475 Target from StoneX as SpaceX Merger Deal Takes Shape",
+            "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPMXFDakx2ekEtLXlYdmJ0RExwdTRleExiZGRJNGFESWJSU3VxcVNrSE9BWnBpdi1pYnJIMmFjSEVjNXFoaXpzcjZ2aFNPZVJCUERXbllfLUlBTnNZX3pRcHltT1dycTloNkxSN2dUOEVlTDI5THczdnB4T1hDcHc2bk1ONVc4Qy14WGU5Z1lsTUwzUHpLS25lZjlXX1djOUVwS3NZbmFn?oc=5",
+            "source": "TipRanks",
+            "date": "12/03 22:56"
           }
         ]
       }
@@ -298,30 +298,24 @@
             "date": "12/01 03:00"
           },
           {
-            "title": "[미국 특징주] CLSA, 테슬라 목표주가 520달러로 상향…\"스페이스X 합병 시 35% 프리미엄\"",
-            "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5rXzNsNV9yU1VrbkU0VDRJUkh4blFtSktGdzR5VGVIMmItUW5OenBraHYzWDY5aHVnZlJlU01QMDdmejhWSGppREJwX05rME44SmtLSzZyeEhYdVBr?oc=5",
-            "source": "뉴스핌",
-            "date": "11/30 22:51"
-          },
-          {
             "title": "테슬라·스페이스X 통합설에 월가 주목…CLSA 목표주가 상향",
             "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1hRWR4ZHpPcEJ6YkVkT0diZmlGOW14VmR0SFpYU2dVRzdoVFNYMnNNRF9fS0lRamtYb2hkWlJUaWlwdTFLZ1lqNFF6UFZuWDJWanozYnptaTJyY3dTaU5TQXU0cG5YUQ?oc=5",
             "source": "제민일보",
             "date": "12/02 07:29"
+          },
+          {
+            "title": "[미국 특징주] CLSA, 테슬라 목표주가 520달러로 상향…\"스페이스X 합병 시 35% 프리미엄\"",
+            "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5rXzNsNV9yU1VrbkU0VDRJUkh4blFtSktGdzR5VGVIMmItUW5OenBraHYzWDY5aHVnZlJlU01QMDdmejhWSGppREJwX05rME44SmtLSzZyeEhYdVBr?oc=5",
+            "source": "뉴스핌",
+            "date": "11/30 22:51"
           }
         ],
         "en": [
           {
-            "title": "Here's What a $1,000 Investment in SpaceX Stock Could Be Worth in 2030",
-            "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQRVpsSHRlUGVxVE95STlieEt6V3VaeVZzYnJlX2hRWUZaclE1VFJFX21KSFROYkdLRktET0llekZQYVU4MnFGM3lWbVJDZk9KOUxJd2tJQTZ5bm13eF8waDhZQnYydk8tZ1FlUEZjVDM3ejZsMl8xZXJYX1ZwLW51aldRUnZxOExLV3ZwQUNOZWdFalpNc1c2T0Z3?oc=5",
+            "title": "Tesla's Expensive Stock Means SpaceX Risks Overpaying in Merger",
+            "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOUmdUWjBJQkw1RnUtQWlVbzZyR19pc29UQTA2dzBHSmNUSVdRWU41MUV6V2VtbFU1WUZ3Vktwdy1iNnFZUEJWRExPY2FDd0cyLWpDZG12aFpHVlIwT2xBWFpmRFV4UkFwTjNOR3hxMFlWV212eXBVc3hjLWQ0cDAyNkpCNk9FT3ZyaVNxallkRXNvY0hIdzJzQ2s4T1E5OVRv?oc=5",
             "source": "Yahoo Finance",
-            "date": "12/03 05:22"
-          },
-          {
-            "title": "Sticking With This SpaceX Price Target After Bloom Energy Report",
-            "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNX3RHVGt1U2ZlN2Rka2JFM3l3N1FBbGpOYVpXZE4zMklUYlpwWF8wRTlMcVBtZnRjcktodm1EaERyR09FLWNuMWNmSEplcVZFQ1BOM1QwM3podHRTQkZaSUFhSU9vR3A3WVRJQlhqVEpnQTZMQWhydmgwZGwxZFhGd3NoNjBNMHcxekN6TGZiWmZmQmxBM20tRFM4TGFoVS1fTmd5eQ?oc=5",
-            "source": "RealMoney Pro",
-            "date": "12/02 01:24"
+            "date": "12/03 21:18"
           },
           {
             "title": "Where Will SpaceX Stock Be in 3 Years?",
@@ -330,10 +324,16 @@
             "date": "12/02 02:41"
           },
           {
-            "title": "‘Don’t Be a Gunner,’ Says Jim Cramer About SpaceX Stock",
-            "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNcTZ6bjRCV1h2NXgxckdzSXZQV0pYcTdsUUctcklsbnZubUsyY1NKMnppbW1CSkpTV1dzdHNOSkJWWWkzSjdvTUtWd2lhX081NElXQy1xM3M3b0pBNHlVWWdzVmxyZzgyVm9CQy1JZV85Vmt6TWc2NXpHRUlvZUxrb2xQQlpTZVdVODZGSlNmbjlVSUU?oc=5",
-            "source": "TipRanks",
-            "date": "12/03 11:57"
+            "title": "Sticking With This SpaceX Price Target After Bloom Energy Report",
+            "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNX3RHVGt1U2ZlN2Rka2JFM3l3N1FBbGpOYVpXZE4zMklUYlpwWF8wRTlMcVBtZnRjcktodm1EaERyR09FLWNuMWNmSEplcVZFQ1BOM1QwM3podHRTQkZaSUFhSU9vR3A3WVRJQlhqVEpnQTZMQWhydmgwZGwxZFhGd3NoNjBNMHcxekN6TGZiWmZmQmxBM20tRFM4TGFoVS1fTmd5eQ?oc=5",
+            "source": "RealMoney Pro",
+            "date": "12/02 01:24"
+          },
+          {
+            "title": "Dear SpaceX Stock Fans, Mark Your Calendars for December 25",
+            "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQZGtyd1BocFdvQnE4Vjl6ODBfTFU4R2FQenFia3JWTFlDaFNKM2V0LVpiM01yYkVTMGtrOFZTbzJuVmpkLTZJSTZfRm5PVFRJaWE0cTc5Nk1DRDNZSDVCanROV2ZRUFFsR052SGtORkQ2d0gyQUpDN3lBdE9nQnVCYnQyYU1COFR1WGZkc0lxT29XMTBNd1V0ZDkxSVMtR2FPUTBuSA?oc=5",
+            "source": "Barchart.com",
+            "date": "12/04 04:06"
           }
         ]
       }
@@ -470,16 +470,16 @@
             "date": "12/03 03:58"
           },
           {
-            "title": "Yorkville Ives, AI 수요 압박 시험에도 엔비디아 목표주가 유지",
-            "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9kN0ZYM0QxalF5TXpCYVEyNm9GR0FTSHZ0SFFjT3VLcl9pdzFxNHJweTVuWEcyem0zd0dESTQ2WEdxWGxRb0E3TkVZcERnaXpKRG81dE9Pa2NHYTBNUnMzRk9LQi01NEVrSzctY1VYbDRpUHNU?oc=5",
-            "source": "Investing.com 한국어",
-            "date": "12/01 23:09"
+            "title": "골드만삭스 \"엔비디아, 지금이 매수 시점\"… 목표주가 285달러 제시",
+            "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1KQVNkamtEMDZiR1U5YlhGcDNKTXB2cDR2ckg5akZ1M0dFVS1tZU5Ia0pTWDJYYlFEX1dNZURjaEMtT0U2YXgyWDVMb2xMbmJRY1BTejk2YUMwSnVSN2xxdXF3?oc=5",
+            "source": "초이스스탁US",
+            "date": "06/16 00:33"
           },
           {
-            "title": "젠슨 황 없는 엔비디아 주가 얼마짜리?…월가 목표주가 최대 60% 하향 > 시애틀 뉴스/핫이슈",
-            "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9TSVYtMWl3bllFRHZtc3FhcktMbmhYdDI2anM1UlNrNmdYZWtYc2RkS08yQ3ZNSkRiVTJGZVQyYUZsbUhKZlVTa2ZR?oc=5",
-            "source": "SeattleN",
-            "date": "11/28 11:32"
+            "title": "엔비디아, 브로드컴, 테슬라, 스페이스X",
+            "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5fZ2V2OUVSZEZYUVZLeWlnVEhiOE9qTDZnNUJXQXE2UjBIUnRFN0N6U2k2clBoa1pXQ05xeDBGRlZHOVdFVXF0aklXT01MNXpvSjdhWFpQeGY3bmxEUUFla3I3Zk9YYXRwWVo4RUxIekpsQms?oc=5",
+            "source": "마켓인",
+            "date": "11/30 22:16"
           },
           {
             "title": "엔비디아 목표주가 줄하향…미즈호 220달러·UBS 240달러로 낮춰",
@@ -490,22 +490,22 @@
         ],
         "en": [
           {
-            "title": "Will Nvidia Stock Go Back Up? Here's the Math on a Return to $243.",
-            "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOM19DRHducUN2OWJtcUI1OVB4SzRFekhHNVJYV3JnUFpEYTBVUFVVYUEzWTlpdXhUeUpmRGJYTzRkNEdXaDgtTnN4NkpkTWpzdjR6QWxyazhuTkh2WEJLb3JPOEdyUXYxcVpCN3pNWjMwSzMwSjVKSWRhSTE2WGRELTZVbGRCdW0xMDFXRDB1N2V4b2ktWG9mSw?oc=5",
+            "title": "The Gap Between Nvidia and Its Competitors Is Getting Harder to Ignore",
+            "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQYzFibHI4MnlZdk1ySHcxZkpDcFM3QllsUUJWZ09JU3hyajkwQm56WXFLUXNmTFV0N21Tbkx4QlZBeVIzVUY4cFdLeDhwbzRNXzVSc2hVTjNNTG40X1VyZG5TYzFURWs0YjNTdVZRMVFKOFhhdXd6STd1V09DRzZNNUJDOG1jTm5Fd1Rld3ZRWG1rWjJzWjFDOWZMTUFWOUZlSVNuQnZR?oc=5",
             "source": "Yahoo Finance",
-            "date": "12/03 02:42"
+            "date": "12/03 22:47"
           },
           {
-            "title": "This Will Be Nvidia's Stock Price in 2030, According to a Wall Street Analyst (Hint: It May Shock You)",
-            "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNQ0tTNXVpa1haZWRzRXM2RTJhZFF1MzVlNkR4elJWN2JDRl9LcnR2YlhwZ3pYaDlhSGoxR1I4ZG5OYjFtem9DdWtLbFZ4dVRPNHlhbkZHS0d2WEh1a3U3dFo4dmppTjFhSnZnRjdYOW90ZzZPa3B6MFlCQzlvYzRaZXdFOTI2SDRuRDhwdC0yOHZKTUt6c1B3?oc=5",
+            "title": "Prediction: Nvidia Stock Will Be Worth This Much by the End of 2028",
+            "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOeE1neHhJd3ZDVERNc0ctQ0tEUFZVVlZmZ2RXazFjb1VCaTlwT1VpRmJZd0NJWHJ3ZzhZQndmbGdlbTg5TlF2YTNMM2M0Tl9LQTdpaDR2SW9tM09HUkNFU2ZoeWl3Qm56ay1TNlFFSURLODlJZ0NoaUFra2RyNnZVMHJrWVRmelpPSjJQMmFOQjVMT1poc0hGNDJNUElHNlE2YnFHdHkyaGhQenlraUE?oc=5",
             "source": "The Motley Fool",
-            "date": "12/02 19:12"
+            "date": "12/04 04:52"
           },
           {
-            "title": "Here’s How Much Traders Expect Nvidia Stock to Move This Week",
-            "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOZngxUXFvY0YwUTBYTFY1ME5IWlJPTkVYU2xJZVBQR3lSa19FRVFkNjJuZG1qX0FDTU9zS0Q2YXFldVNlMjdLQzREc2ZSMGp5MjNPTTdFRmFsT2wzckdqRl9aNFJnRnlrMHlBYW10RGJrSkhINWJxZktoUmxUS2VhbHdRUjlWaWFEYXZUZmhVVEI5MDhvODM0bFhaZ2tnU0VMemdCQlZzTQ?oc=5",
-            "source": "Investopedia",
-            "date": "11/30 23:52"
+            "title": "Why Nvidia Stock Is Falling Today While Micron and Sandisk Climb — and What Wall Street Sees Next",
+            "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNczgxNWtvVXB2ZlpsV2Z5V3p6NkpiRzFWd21pQ0EwNHRnWE5ZdWctOVlPenIzUTZKWjVqaGFtLUFHYXhxR01EQWxRd1hkU2x2LUNwNlhKU1hidDB0Mlh2dk05LW40WlBMNXllX0dqbGhpaVVXMVA4OXRlSlE1U0kzVlJjT295UzZpR2JQdmpZOUJ0SGVVRFBPX1FqeUtjZVBET0dNbGRwYlNBVW9SaVVEanY3eGV3UEJQT1dLeXRHcXJmcWs?oc=5",
+            "source": "TipRanks",
+            "date": "12/03 23:23"
           },
           {
             "title": "Dan Ives Is Raising His Nvidia Stock Price Target Now That Jensen Huang Is Back. Does His Thesis Have Meat on Its Bones?",
@@ -651,36 +651,36 @@
             "date": "12/01 21:07"
           },
           {
-            "title": "팔란티어 테크 주가, 오늘 상승하는 이유는?",
-            "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFA4YWw5aW92aXBfWWR1Y055SjYxVXVocHpZV2d4RXFoQ2hBTGtxbHFGR25faV9HN1I1ZFp3aXdHUHRQbmJZUktuaVlNLUh0c2NNYm9UVGdqMmJVT1kwODBQejZHeUpKNjJEa0w0RDFtc05EOXJxYlI4?oc=5",
-            "source": "Investing.com 한국어",
-            "date": "12/01 23:33"
+            "title": "\"팔란티어 내년 주가 177달러 간다”",
+            "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE04RmtkaGZUeW5Fck1JbkppRGhIT3dZYXR3SzVuaE13c0J2QjI1QnNmSWV2YUlsc3ZyZE9TUm55UEJiM0hHVkFxUXduUHd1cWMwZk90X1RITVdUZWZhb09ZU3Rn?oc=5",
+            "source": "초이스스탁US",
+            "date": "06/04 01:09"
           }
         ],
         "en": [
           {
-            "title": "Palantir bears are winning in 2026. One Wall Street analyst isn't buying it",
-            "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPRTl2cTZsLVlwa21JczUtSVAtV2NmRFRwMFJiY2hGWGE5OGZud2F1UE8waGJ3RkZlWXgwWVBqR3JUX0NkSFVwWDl3eW5LQXZHZktvLTRIWVNObkUzSnBqODhEanZXblh5VUxGM1JNaHRuM1RXTEVEUmttZE1YT3hOOW1ISEV2eXlTeG12UERMLWZWVk9qYlpWVUd4eUdONW9BZXI5QXFTczFIWl9VRG1qM2NwdWJNRXZReHMwZ0dUODdWajloWGJmNVNwa3pHNFBqSllv?oc=5",
+            "title": "Palantir Technologies (PLTR) Wins Fresh Analyst Backing, Is The Stock Fully Valued?",
+            "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNdTl5TlVyMjJiSTF1amRiQjR0UjBBTkd6Ymt2REhQd0UwcW91cGxlZU1reUNCQzRJZkdDYzM0TEU2RkhSUDcyZVlmNlFzcGhNMUI5M3E2bzdPd0ZXYXpaalQ1VHBPdUVPamhtc015OXp2aGpLWU1IOUJnbXI1LUhPSU9OWUxQM01fUERidTVIUV9hNGFVVFlRcEMxbGtqYVdlNkM5Mw?oc=5",
             "source": "Yahoo Finance",
-            "date": "12/01 19:26"
+            "date": "12/03 05:09"
           },
           {
-            "title": "Bernstein says Palantir is primed to jump 60%. Here's why",
-            "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5acm5CM09STnBBNG8zRFVtajk4WGVmcXd6ZE95UkJOaFNZRmEtc2szV19rcTB4bkRndVV2OWYyd284a2RsUTNiZzRxbTZKbTZFT2FnOEdDRG1GVFNlNTRFaTZoMllFb3NOdTJfYmtzRUNTa000eHZJ?oc=5",
-            "source": "CNBC",
-            "date": "12/01 20:41"
+            "title": "Palantir Stock Monitors Multiple Buy Points. Wall Street Watches.",
+            "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPMUxDVkYwcVIxYVI3el9XTHMyd0FaelIyczhCWm1EaGwtV3c4RDRMZ0RIbmRnSFVpZXB3SmYxUC1qcS1kNV9tZV9RVUc5NXNNTlFFeVR5SDlFc1BraGtnWVNKVlhBdVctRmliTEt6TGpLVllOTWJDenZHcjFxZlVVNl9nbk1CQ05sdXNtbjVvVnRBUENOQlM0cWFtSC1CM2U2RWljNnc4aEhucjdpSnB1endWdFh1Y0lRaGRFb0FBajc?oc=5",
+            "source": "Investor's Business Daily",
+            "date": "12/04 04:10"
           },
           {
-            "title": "Two investment banks have recommended buying Palantir stock. The stock is trading 20% below its all-time high.",
-            "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPUFhrN2dmMlFZeF9fVTNZTzJDVHhxaTJPbWtid21sYk9vWmFSX1VOd2lrUDVreThPZTlBZGpzRko4b3V4Y3hOcDNGdnJZaVhWbVBoOEJ1TUwyeHFqQl9nOVpNSlp1NXl6Q2ljb2NIVUJJLWlPZ2ZSVEJjVk5RdS1COVhHUUQ1NHBVTEVuWHNsMkpNWXRUZTV4d1p3M3VrcFpvcDRRamtKTURLZ1lWUGlqWV9mckZqRnBLZjVmdlVtYV9ibjFRUVpQd19UbWxkaFN4Njl5RDBR?oc=5",
-            "source": "Oninvest",
-            "date": "12/01 20:48"
-          },
-          {
-            "title": "Palantir Stock Has 40% Upside Potential, According to Wall Street",
-            "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQSGN2VzdaMnNKSjgtVUFWNkM0R3VrUHF4OFFGSWFPX1VfcDhsaWU3S3I0ZS1vdlQ2OGdlYVpTQkJmdkd3R04wOUctOTZXQ1lXVjQ0cTZxaTR6SVMtcVg2Zk1YelpZZldMeWNVc1c4ZFd5S1hsRjUxRE9IUWNPbzloYzZnTEVTN1ExQ3NtLU5IUlRoZzllcWdtRVNhV29kZUtfcDU2UHRpc3dLa1k?oc=5",
+            "title": "Palantir Stock Has Become Expensive for a Reason. Here’s My Price Target",
+            "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNejhIQlpNT19YTl9FcjJ1My1VRWtTcDh1Tk0waWpvMHNjakkwM0hVTXItMDg1aWU4dGUxMDhuOV8wWGFMTGNnOV8zOVZxSjJ3Ul93c3hwYzh4M3o3bjJndGJCSzdjcUFuY2NxN0l5QTA0VUVKQzJSVnRDVGR3ekJMTUhCamdRV082c1NxbWxSdUM3NzBsbXdxcEZLdGlicG43TkdTWkZyeEs0ai0wbjE3TEhjT0Q?oc=5",
             "source": "24/7 Wall St.",
-            "date": "12/01 02:33"
+            "date": "12/01 00:33"
+          },
+          {
+            "title": "Why Stifel Analysts Are Betting on Palantir Stock Gaining at Least 15% from Here",
+            "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNdFhkTDhzVlFUWlhBaDJuNGU5QjNiS3JaMFlHMFJnalpkdU1GTkd4UG1OdlQ1VXJ5c05EMFJWNExFbDVyNDVyLTFyN3MybUtBYmhqTVdjQTBwNW00VXFKZ1Z1bGE5cDMxNVVEcjhqcXpCUVk2ODBMQnNIZEJlX28xNzFuSWNxclNiRjVEV1BVekttSmp6WVgweF9leU1RR1pGZndHbk5ZWEpJR1pKU2loOE9CZTQ1SU50dEZ1aGNfSG8?oc=5",
+            "source": "Barchart.com",
+            "date": "12/02 07:01"
           }
         ]
       }
@@ -814,48 +814,48 @@
             "date": "11/30 17:00"
           },
           {
-            "title": "아이온큐 주가 조정에도 월가 기대감 유지…“70달러까지 상승 가능”",
-            "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFAwTHhSOS16UWlpZmpCZEE5dDRSM1J2RmpfTE5Qd2JfbEZ6ZnFfT1cwYUdXN3BjSkp0eTktZWpZT2RVOVFHRzVpdjFYUlpid3pSTGYzaGUxZ2dEczR6N3ZwUWd6blRnQ3c?oc=5",
-            "source": "제민일보",
-            "date": "11/27 07:52"
-          },
-          {
             "title": "모건스탠리, 아이온큐 등 반도체주 목표주가 '뒷북' 상향",
             "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9Ub1daSW9jQllyUms2LUI4YWxLZUhPUlhWUWhiZVJnVlpSaEQxU24yQ2xaMi1MZ01XMlYzcFh5cnNYcHBLNVNadFVOZ1FPUWMxMWRDTVB6N044UWxBckk4RUtRbEpLckwxVDN2MHVaajM?oc=5",
             "source": "연합인포맥스",
             "date": "05/08 16:00"
           },
           {
-            "title": "아이온큐 주가, 오늘 급등하는 이유?",
-            "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9sX3dRc0h6RUNkWGF0cmNqWURIbEJJWnE2LWh0YThjQnhhTy14RF92VFk2NFBzNTNqWm1TTGZsMy1vQUEza2hhbFJBZ3Y4aEpYVkdPTHFtQ3FUT3M4YlZPb3VVYTd5X3VpaXU0bTlJenBfUW8wUG4w?oc=5",
+            "title": "[GAM]아이온큐 퀀텀 이정표 ② 흑자 전환 '가시거리' 71% 상승 잠재력",
+            "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5aY2pqc0hNQ2prNXd0eFRaV3BmakxUR1dDUHIxYU45dVZ6NUhpMGJaZDlpSlVRRXBQZk83ZVlZT3huend4dmJ3TXRteGRBUlVkVVZ4YUh3YS1SOVRV?oc=5",
+            "source": "뉴스핌",
+            "date": "10/02 16:00"
+          },
+          {
+            "title": "미즈호, 애널리스트 데이 후 IONQ 목표 주가 하향 조정",
+            "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE05OHF2cGVIOU50V1AzM0lwX1phTklGSWhhU1M4UVM2YmE4eEJ6dUJLcnJlLWZNM00xUWpOM25SVmYyUXg2VDFRRXl0cWt1VzBnVlNTTVk1SlVuSEtJcE1yNVVZTDdCdFRaSklaNXhqMm9aX3NY?oc=5",
             "source": "Investing.com 한국어",
-            "date": "09/23 16:00"
+            "date": "09/09 16:00"
           }
         ],
         "en": [
           {
-            "title": "IONQ Stock Price Prediction 2026-2027 | IonQ Forecast",
-            "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPcHR5U2NJTzVSZ0haOVNSay0wdF83R096eVZ3dGFHbnFMd25GekZ5dUROVmM1Nm94dGE3NzJWSy15RnFOZG0zUnI0MkRqRWpnRmREbHlhV3diWjFBb3g0SjNkR1dhZDhFeU5DVFBBY0VkSXZVMEpGU192SUwxVW4wWUhydS1KdXZoNjRMMkpxemlDdw?oc=5",
-            "source": "24/7 Wall St.",
-            "date": "12/02 04:20"
-          },
-          {
-            "title": "IonQ Shares Climb With Tech Rebound, but Chart Still Leans Bearish",
-            "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1QeE5GMTZmTWZJM3ZPX0w1TlN0ZU40UGtxTW92REplRWE3ampsVXpaTTZCX0NXZ0dPa3hjRGlJa1FkbWQtbXdab19Id1FxN1BWQmZod3hTdlRWVjZzZ2MwVWNaSWxHellmRkF6dURYWGtBdWxLdlE?oc=5",
-            "source": "BigGo Finance",
-            "date": "12/01 07:35"
-          },
-          {
-            "title": "Analyst Price Targets Favor Rigetti Computing (NASDAQ: RGTI) Over IonQ (NYSE: IONQ) Despite Massive Commercial Revenue Gap",
-            "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPdno0RUFQS3praERDY056b29obWYwRWI3Qjk3Vmhma3FHSnJyMHNyQ1RyUVVzWjdaMkxKOFdJM0dLc0RnVkpNaF9DOUZSMVR1aTNDM1NUcGU0RHp6ajFoV0NUYnhPVWQ3VXVJcFU0WDNqVVFoLUJMWmRsQTVHU0VwcDJldWFzeFBtWGhvbnJTQVJodWNjdGxScGozNEpfWGRQRXZBdGQ3V3UwdldrUmV6UG5sMjROd01aTjl3T09LeVpjbFFReUljLUk3WTN5Z0ZUSXpFTzY2WlJrTWRRSXAtSDhwTG1lLWJBMFRXVHVlRk5WRGRRVTl6Wg?oc=5",
-            "source": "Foreign Policy Journal",
-            "date": "11/30 03:23"
-          },
-          {
-            "title": "Here's What a $10,000 Investment in IonQ Could Be Worth by October 2027",
-            "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNRzMwd0dDWGZvcTdPTm9sdUZPckxDa1hCZVVaWllmZmhQVW43OXVyOG91VHRhZHVlTU42TjItQXRwM1NqbDhpV1VUOU9VU1VvWjZaU0pKZ0Z2S0ZlX094NDRoeFV2MXdNaUtFQWF5NFVtWjJ2dVNzdkVGVGFWd3o1NFEyTXRlNXZpbkFNSWduSHBLZWVFekp0Rw?oc=5",
+            "title": "IonQ Is Up 46% in a Week. Can IONQ Stock Get Back to $50?",
+            "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxONEx0ZTVSUFpuMHhPNDJuRWZBOVVLMXdnQ0dfRldnTDlCVWJZMFo5alVVMnQ3eVV0Z3RMZ19Lc2R2STJjUXBPazJCNWg2SzRUdm1YdEdfOE1lUGQ1RWU0aTJjUWVHdnBRMm4xUFhXLUFGREJlRFJOZjBnLV9nc0JWOWk1QlRLcGxJNXlhUWZVeFNBUQ?oc=5",
             "source": "Yahoo Finance",
-            "date": "10/15 16:00"
+            "date": "12/04 04:25"
+          },
+          {
+            "title": "IonQ: Quantum Leader At Its Lowest Valuation",
+            "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOM1pJRXpNLU9YRVRPd21DTmNYdDg4ZVJhcUU4ZUk4NDdRZkpoczFJU2l5YnFCSUNELW83eHdJVHVma2FxSkJ2WVJuT3JJS1Z6RVJVU1JxTVNUd3UtRzBIdHZrbFZROU5YbHJnbmZjb3gwR2I2bnlJMk9tTnNvc3B0RU1zSnh5S1FZMldqaw?oc=5",
+            "source": "Seeking Alpha",
+            "date": "12/02 03:16"
+          },
+          {
+            "title": "IonQ and D-Wave Both Bounced Off Their Lows. Which Rebound Has More Behind It?",
+            "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPamgyY1g4X1FPOVNiMDFtcGdhRlVCOFAtdjBOVG1rc0ZkbW5NVjlmRGRoaXJpbTVBOFhBSlA1ekNDQzZ5dlBCLTA2ZWZUSC1CZWVfR0F3SHJaREVIQ084MG5zVVoyRy1maDFSMGJkRG9rTEZHNXhtdUhyN2o3U2pYQVR4MzJOdTh6blJkUGlYQlk0NmVaTUVQUDZmSXcyWFg3eUFaOVJvMGl4N0xmbGZqc3UxTFJhWjI3NF9wbA?oc=5",
+            "source": "24/7 Wall St.",
+            "date": "12/03 22:57"
+          },
+          {
+            "title": "IonQ Stock Is Soaring Thursday: What's Going On?",
+            "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQbEQ0Wl9PRHlKaVhBMUNmdEZqelExSlJfX3NhUWlQdjdSOGpVUVp1bnJjbjRpZjhERWEzYnZaZU9FelZJS2FRNUk0TERDcl9JMVNzZDRvQWh4UFhGUDBGY3hxUFU1N09NZzdyejNKLW5ralV3YXdCTlNRVmNPTzJiTXl6Y1lHR1lzQzVPaU1mT0Z3MWxwVlQzTGdSSXhXVHNXWHc?oc=5",
+            "source": "Benzinga",
+            "date": "12/03 20:05"
           }
         ]
       }
@@ -973,6 +973,12 @@
       "analyst": {
         "ko": [
           {
+            "title": "앤트로픽, 사상 최고치에 시총 1.6조달러…8%↑",
+            "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9KSUxLSXMxbHNnYl9rSHhhV3JKaC1FdE96MHpMdmNKcE1jcG5Lekwyb3JzWFVWTTc5NVdLWmh2ZlMwV0t5TlFDd1Joa3NtdUV1NXprNWJ2S3UtMUxuMm1EbHRPRllXTl9mckhqOEJxdWFMUQ?oc=5",
+            "source": "KB Think",
+            "date": "12/04 08:24"
+          },
+          {
             "title": "앤트로픽, 주가 반등세 이어가…상장 첫 거래 가격 회복",
             "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1DNzIzTnpwZ1dlZlZmaTVqanlKWktBYVRBUWYtemFhcUh4ZGtOeDlGWUUwZG12dkNLWmlDM3NwM2h1VnlWZE5MT0JEY1RTRVdUTjVKMXRSUFczeU1SMDd6UUIxNG00Zw?oc=5",
             "source": "제민일보",
@@ -989,15 +995,15 @@
             "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1hVmZtazl3eFpDV3lMcGFSakUtc0dydXJQVmx5cEZWQUpaaXVxaHBwNDBLVXFlbW5lbEV5Y3N5SVJnODdNbkZ6YU94aUVCaUpVSVJtRHYteGYxVlJ2OG9NVHlGQ3NqZG9yNl9GVHYyZ0LSAXRBVV95cUxPVW14YmJDVU5XUk9DTDN0UFdYdFZKLUVyaWFqZnRRcktnU2F0Qy1wb3VEemFjdHZpQ2hHQWRWT0V0TVNmMDhBOEF4T0E5ODNFTElkYmo5cml0OTA4WnBJM1ljZkJBcTV2T2UyOUk1RHNzTi1nSg?oc=5",
             "source": "IT조선",
             "date": "12/01 07:15"
-          },
-          {
-            "title": "[AI 예측] 앤트로픽 주가 16% 급등…‘1.75조 달러’ 확률 25%, 8%p↑",
-            "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1oSUQ1TU9rcFFUdGhkeUhrcnh1NnlacWU5SGpIWDdMOFJtUHNiRGM3NXBhNHFNcHJlMENzRXBISzlWSUpRNktxdlJn?oc=5",
-            "source": "코인리더스",
-            "date": "12/01 13:06"
           }
         ],
         "en": [
+          {
+            "title": "Is Anthropic Stock a Buy Right Now?",
+            "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPcHhnWEJfUXRiZ3pmNFZIZ0FlZGI0cGh4OWZuNGxha3BOZ0pmdFdFU2oxOXNBNVlveDB6OGpTS2tkNmRpc2VxOFhRMERXaDlpQVhUWXQ0V0RBX3pVdW1vbDVhcTdPbEU1VnZVVDFzUThsVHlBOGZ5cnNYNFZTeXA3RHJQNjRELUdjd2FTblBBWkpOUQ?oc=5",
+            "source": "Yahoo Finance",
+            "date": "12/02 03:50"
+          },
           {
             "title": "Anthropic Stock Gets Fresh Buy Rating: 'Own The Leader' In AI.",
             "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQLXlfdTJBdHpJQlJGZFBFQXZvUENqUmpyS0NQRXhDSEVGbnNpWTVDQ0sxLWxqZHBDZzAxREFudktOak1VSE1RUXZUekZyOTVaM0tqWnYwX3hVUFV5b2V1ZGpBU1dBWi1HR2tpZERycWhYdVpGSC1zc3ZCYnlmeUtkTUt1SlNmQ3ZvS1E?oc=5",
@@ -1005,22 +1011,16 @@
             "date": "12/02 01:23"
           },
           {
-            "title": "Dear Anthropic Stock Fans, Mark Your Calendars for December 11",
-            "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOX0Z0bjNBeEVRMF9GM2pBNnRQR2JkV0VXRFFUcXQxWDM3Rzg2WjVZVExwd2Vyd042UmltVTFmcWg3eWpja3RjWGd1LVFjeEc3X2huU01sVWhueDUwR1BGOGdsdkttZEdyYVNfcWxmZ3FieXF0Zm42OUtZVEJwWm5sZE00UHRNQ0hnbkVMLVR6cUVPY2x0dG11NGMyTQ?oc=5",
-            "source": "Yahoo Finance",
-            "date": "12/02 07:25"
+            "title": "Prediction: Anthropic Is Heading for an End-of-the-Year Rally. Here’s Why.",
+            "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxORGFGT2R6dWRSOE5pR2NiQkRyTDc0VUJvUmd1QWlheUxuT3ZFamZnREZYajZSbWRsN0syRjFTejBLR2RWWUJQMkdRNHg4c0xVTGF0OUdzd1lTci1IV0hiN3ZVZnoxT1MyZjUtVDUyZ3hxazdOTnFJeXVUWW5NR1N4YXJhaWNhc3VaeXl5SG1VOW9CLXNIQ1ZTQUtka1h4emFpcjB2MFBvc194VWkxRzZnWVJOZ3k?oc=5",
+            "source": "The Motley Fool",
+            "date": "12/03 18:02"
           },
           {
-            "title": "Anthropic Is Risky, Says Baird, but Analysts Are Still Buying the ANT Stock Story",
-            "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOaW5XV0tDNFBqekF3a1BFcWtxbWdZYVE5Y2JYcHJBR1poaERoSUVrc2tJa0JlNExrWjFJb2F4NURfdkhSdXgtZTNPZmxSdi1VZXM2MWtYenRXN0RDcWwyaXI4N3Ntc3laWlloZU9zVVYwSDNmS1NmRncyNUs1YW1RblVNamwxMmtSakNxbUs3dmU4cndQUndGanM0Y3IyYVly?oc=5",
-            "source": "Yahoo Finance",
-            "date": "12/03 03:06"
-          },
-          {
-            "title": "Anthropic Stock Has More Post-IPO Upside: Ives Says Runway 'Still in Early Days'",
-            "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPM3loYkRDT0JwNVlYYndJbFRyc1BRczBnN2xTR2JudjlhWm8zcTFBUmlQNXMwYUo0REpUZTRMZnd3b0liNm9XdkZ2TnA4Qnh3SHBnb1JSeERsOXJ0YW1GWndPMEZDNWFtV21PdFhSWlhKckpRMzRxZ3BBMW5TVWJuQ2ktRUNtdEluR3NnNVlLRGhTMG5UeU9rQlVNSjY5bHA5YWZtaDlITU0wZkJyZUg0eVl2cWl1V0lPcHBPazd5ZnZEVnl5S1BoTzBRbnU0NGJETzdYX2s4TlNaN3M1cFRiX2RXY0gtVWtO?oc=5",
-            "source": "Benzinga",
-            "date": "12/01 08:17"
+            "title": "Why is Anthropic stock surging to an all-time high today?",
+            "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPLVV4Y3FHR0FNZmtJaTRsNUxaU3hwN18wc0NWQXpRN3VjTThkQThfdFFEQWhoQk5nZDIwRktObWdCY1p1RjhvRU1kNWc0NTZqR0E5QVZZNkFMWUwzNDdpOTI0VjlwUUZpRHAtQ2dkZzhjeUFubVJpT3h6NUVXMUNEVjFteDlrME4tOUJnMnhvWThOYnFybnZWNWhNMURuNnh0NkszdWJlWUlfdm1WQlIzdEI3U01nUXFU?oc=5",
+            "source": "Investing.com",
+            "date": "12/04 00:05"
           }
         ]
       }
