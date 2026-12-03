@@ -198,6 +198,102 @@ def fetch_filings(stocks, limit):
     return result
 
 
+# ---------- 4단계: 실적·재무 (SEC XBRL 재무 데이터) ----------
+# 항목마다 회사별로 쓰는 이름이 달라서, 앞에 있는 이름부터 우선 사용합니다.
+METRICS = {
+    "revenue": (["RevenueFromContractWithCustomerExcludingAssessedTax", "Revenues",
+                 "RevenueFromContractWithCustomerIncludingAssessedTax", "SalesRevenueNet"], "USD", True),
+    "operating_income": (["OperatingIncomeLoss"], "USD", True),
+    "net_income": (["NetIncomeLoss", "NetIncomeLossAttributableToParent", "ProfitLoss"], "USD", True),
+    "eps": (["EarningsPerShareDiluted", "EarningsPerShareBasicAndDiluted", "EarningsPerShareBasic"],
+            "USD/shares", False),
+}
+
+
+def _days(a, b):
+    return (datetime.strptime(b, "%Y-%m-%d") - datetime.strptime(a, "%Y-%m-%d")).days
+
+
+def quarterly_values(gaap, concepts, unit, derive_q4):
+    """분기(약 3개월) 값을 {종료일: (시작일, 값)}으로 모읍니다.
+    4분기는 따로 보고되지 않는 경우가 많아, 연간 값 − 1~3분기 합으로 계산합니다(금액 항목만)."""
+    quarters, annual = {}, {}
+    for rank, concept in enumerate(concepts):
+        for e in gaap.get(concept, {}).get("units", {}).get(unit, []):
+            if "start" not in e or e.get("val") is None:
+                continue
+            span = _days(e["start"], e["end"])
+            box = quarters if 80 <= span <= 100 else annual if 350 <= span <= 380 else None
+            if box is None:
+                continue
+            key = (e["start"], e["end"])
+            old = box.get(key)
+            # 우선순위가 높은 이름 → 같은 이름이면 가장 최근에 제출된 값(정정 반영)
+            if old is None or rank < old[2] or (rank == old[2] and e.get("filed", "") > old[3]):
+                box[key] = (e["val"], e["start"], rank, e.get("filed", ""))
+    q = {end: (start, v[0]) for (start, end), v in quarters.items()}
+    if derive_q4:
+        for (a_start, a_end), v in annual.items():
+            if a_end in q:
+                continue
+            inside = sorted([(s, e, val) for e, (s, val) in q.items() if s >= a_start and e <= a_end],
+                            key=lambda x: x[1])
+            if len(inside) == 3:
+                q_start = (datetime.strptime(inside[-1][1], "%Y-%m-%d") + timedelta(days=1)).strftime("%Y-%m-%d")
+                q[a_end] = (q_start, v[0] - sum(x[2] for x in inside))
+    return q
+
+
+def fetch_financials(cik):
+    facts = sec_get(f"https://data.sec.gov/api/xbrl/companyfacts/CIK{cik:010d}.json")
+    gaap = facts.get("facts", {}).get("us-gaap", {})
+    series = {k: quarterly_values(gaap, c, u, d) for k, (c, u, d) in METRICS.items()}
+    ends = sorted(set(series["revenue"]) | set(series["net_income"]))[-12:]  # 최근 12분기(전년 대비 계산용 포함)
+    rows = []
+    for end in ends:
+        start = next((series[k][end][0] for k in series if end in series[k]), None)
+        row = {"start": start, "end": end}
+        for k in METRICS:
+            v = series[k].get(end)
+            row[k] = round(v[1], 4) if v else None
+        rows.append(row)
+    return rows
+
+
+def build_financials(cfg):
+    """data/financials.json 저장. 실패한 종목은 예전 값을 유지합니다."""
+    if not SEC_UA["User-Agent"]:
+        print("[재무] SEC_USER_AGENT 비밀값이 없어 건너뜁니다.")
+        return
+    path = ROOT / "data" / "financials.json"
+    try:
+        prev = {c["symbol"]: c for c in json.loads(path.read_text(encoding="utf-8"))["companies"]}
+    except Exception:
+        prev = {}
+    companies = []
+    for s in cfg["stocks"]:
+        item = {"symbol": s["symbol"], "name": s["name"], "quarters": []}
+        if s.get("cik"):
+            try:
+                item["quarters"] = fetch_financials(int(s["cik"]))
+            except Exception as e:
+                print(f"[재무 실패] {s['symbol']}: {e}")
+                if "HTTP 403" in str(e):
+                    break
+            time.sleep(0.2)
+        if not item["quarters"] and prev.get(s["symbol"], {}).get("quarters"):
+            item["quarters"] = prev[s["symbol"]]["quarters"]
+        companies.append(item)
+        print(f"재무 완료: {s['name']} ({len(item['quarters'])}분기)")
+    if not companies:
+        return
+    names = {c["symbol"] for c in companies}
+    companies += [c for sym, c in prev.items() if sym not in names and sym in {s["symbol"] for s in cfg["stocks"]}]
+    out = {"updated": datetime.now(KST).strftime("%Y-%m-%d %H:%M"), "companies": companies}
+    path.write_text(json.dumps(out, ensure_ascii=False, indent=1), encoding="utf-8")
+    print("저장:", path)
+
+
 def build_research(cfg):
     """3단계 결과를 data/research.json으로 저장합니다."""
     filings = {}
@@ -301,6 +397,7 @@ def main():
     print("저장:", path)
     save_archive(out)
     build_research(cfg)
+    build_financials(cfg)
 
 
 def save_archive(out):
