@@ -11,7 +11,12 @@
         "테슬라 목표주가",
         "Tesla stock price target analyst"
       ],
-      "cik": 1318605
+      "cik": 1318605,
+      "name_en": "Tesla",
+      "keywords": [
+        "Tesla",
+        "TSLA"
+      ]
     },
     {
       "symbol": "SPCX",
@@ -24,7 +29,12 @@
         "스페이스X 목표주가",
         "SpaceX SPCX price target analyst"
       ],
-      "cik": 1181412
+      "cik": 1181412,
+      "name_en": "SpaceX",
+      "keywords": [
+        "SpaceX",
+        "SPCX"
+      ]
     },
     {
       "symbol": "NVDA",
@@ -37,7 +47,12 @@
         "엔비디아 목표주가",
         "Nvidia stock price target analyst"
       ],
-      "cik": 1045810
+      "cik": 1045810,
+      "name_en": "Nvidia",
+      "keywords": [
+        "Nvidia",
+        "NVDA"
+      ]
     },
     {
       "symbol": "PLTR",
@@ -50,7 +65,12 @@
         "팔란티어 목표주가",
         "Palantir stock price target analyst"
       ],
-      "cik": 1321655
+      "cik": 1321655,
+      "name_en": "Palantir",
+      "keywords": [
+        "Palantir",
+        "PLTR"
+      ]
     },
     {
       "symbol": "IONQ",
@@ -63,7 +83,12 @@
         "아이온큐 목표주가",
         "IonQ stock price target analyst"
       ],
-      "cik": 1824920
+      "cik": 1824920,
+      "name_en": "IonQ",
+      "keywords": [
+        "IonQ",
+        "IONQ"
+      ]
     },
     {
       "symbol": "ANT",
@@ -76,7 +101,11 @@
         "앤트로픽 목표주가",
         "Anthropic ANT stock price target analyst"
       ],
-      "cik": 2130357
+      "cik": 2130357,
+      "name_en": "Anthropic",
+      "keywords": [
+        "Anthropic"
+      ]
     }
   ],
   "market_news": [

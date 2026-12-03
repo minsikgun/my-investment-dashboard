@@ -134,6 +134,31 @@ table.filings td:last-child, table.filings th:last-child { text-align: right; wh
 h3.sub { margin-top: 18px; color: #93c5fd; font-size: 15px; }
 .guide { margin: 8px 0 0; padding-left: 18px; line-height: 1.8; font-size: 14px; color: #cbd5e1; }
 
+/* 애널리스트 동향 출처 버튼 · 컨센서스 */
+.src-picker { margin: 12px 0 8px; }
+.src-picker button { padding: 6px 10px; font-size: 13px; }
+.bank { display: inline-block; background: #263b58; color: #bfdbfe; border-radius: 6px;
+  padding: 1px 6px; font-size: 11px; font-weight: bold; margin-right: 6px; }
+.rating { color: #fbbf24; font-size: 11px; font-weight: bold; margin-left: 4px; }
+.con-legend { flex-wrap: wrap; margin: 12px 0 6px; }
+.rec-row { display: grid; grid-template-columns: 64px 1fr 44px; align-items: center; gap: 10px; margin: 9px 0; font-size: 13px; }
+.rec-row .p { color: #94a3b8; font-variant-numeric: tabular-nums; }
+.rec-row .n { color: #94a3b8; text-align: right; font-variant-numeric: tabular-nums; }
+.rec-bar { display: flex; gap: 2px; height: 22px; }
+.rec-bar span { display: flex; align-items: center; justify-content: center; font-size: 11px; color: #0b1120;
+  font-weight: bold; min-width: 0; overflow: hidden; }
+.rec-bar span:first-child { border-radius: 4px 0 0 4px; }
+.rec-bar span:last-child { border-radius: 0 4px 4px 0; }
+.rec-sum { margin-top: 12px; font-size: 14px; color: #cbd5e1; }
+.pt-wrap { position: relative; height: 92px; margin: 26px 8px 6px; }
+.pt-track { position: absolute; top: 38px; left: 0; right: 0; height: 8px; border-radius: 4px; background: #22324b; }
+.pt-range { position: absolute; top: 38px; height: 8px; border-radius: 4px; background: #338ced; opacity: 0.55; }
+.pt-mark { position: absolute; top: 28px; width: 2px; height: 28px; transform: translateX(-1px); }
+.pt-label { position: absolute; transform: translateX(-50%); font-size: 12px; white-space: nowrap; text-align: center;
+  font-variant-numeric: tabular-nums; line-height: 1.35; }
+.pt-stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(120px, 1fr)); gap: 12px; margin-top: 10px; }
+.act-up { color: #f87171; } .act-down { color: #60a5fa; } .act-other { color: #cbd5e1; }
+
 /* 4단계: 실적 · 재무 */
 .tiles { display: grid; grid-template-columns: repeat(auto-fit, minmax(170px, 1fr)); gap: 14px; margin-top: 14px; }
 .tile { background: #111b2e; border: 1px solid #22324b; border-radius: 12px; padding: 14px 16px; }
@@ -172,6 +197,7 @@ footer {
     <button class="tab" data-tab="chart">종목별 주가 차트</button>
     <button class="tab" data-tab="filings">기업 공시 · 투자은행 분석</button>
     <button class="tab" data-tab="financials">실적 · 재무 분석</button>
+    <button class="tab" data-tab="consensus">애널리스트 컨센서스</button>
   </nav>
 
   <!-- 1단계: 날짜별 투자 브리핑 -->
@@ -267,14 +293,53 @@ footer {
 
       <div class="box">
         <h2>투자은행 · 애널리스트 동향</h2>
-        <span class="meta">목표주가 · 투자의견 관련 뉴스 (Google 뉴스 검색 결과)</span>
-        <h3 class="sub">국내 기사</h3>
-        <div id="analyst-ko"></div>
-        <h3 class="sub">해외 기사 (영문)</h3>
-        <div id="analyst-en"></div>
+        <div class="seg src-picker" id="src-picker" role="group" aria-label="출처 선택">
+          <button data-src="ib">대형 투자은행</button>
+          <button data-src="seeking_alpha">Seeking Alpha</button>
+          <button data-src="investing">Investing.com</button>
+          <button data-src="ko">국내 기사</button>
+          <button data-src="en">해외 기사</button>
+        </div>
+        <span class="meta" id="src-desc"></span>
+        <div id="src-list"></div>
       </div>
     </div>
   </section>
+  <!-- 애널리스트 컨센서스 (Finnhub) -->
+  <section class="panel" id="panel-consensus">
+    <div class="controls">
+      <div class="seg" id="con-picker" role="group" aria-label="종목 선택"></div>
+      <span class="meta" id="con-updated"></span>
+    </div>
+    <div id="con-empty" class="box" style="display:none"></div>
+    <div id="con-body">
+      <div class="two-col">
+        <div class="box">
+          <h2>투자의견 분포</h2>
+          <span class="meta">월별 애널리스트 수 · 최근 6개월</span>
+          <div class="legend con-legend">
+            <span><i style="background:#eb6263"></i>강력매수</span><span><i style="background:#f4a3a3"></i>매수</span>
+            <span><i style="background:#7c8aa0"></i>보유</span><span><i style="background:#8fbcf2"></i>매도</span>
+            <span><i style="background:#338ced"></i>강력매도</span>
+          </div>
+          <div id="con-rec"></div>
+        </div>
+        <div class="box">
+          <h2>목표주가</h2>
+          <span class="meta" id="con-pt-sub"></span>
+          <div id="con-pt"></div>
+        </div>
+      </div>
+      <div class="box">
+        <h2>최근 등급 변경</h2>
+        <span class="meta">최근 6개월 · 증권사별 투자의견 변경 기록</span>
+        <div class="table-wrap"><table class="filings" id="con-changes"></table></div>
+      </div>
+      <p class="meta" style="padding: 0 4px; line-height: 1.7;">자료: Finnhub (애널리스트 집계 데이터). 무료 플랜에서 제공되지 않는 항목은 표시되지 않습니다.
+        투자 판단의 참고 자료이며, 투자 권유가 아닙니다.</p>
+    </div>
+  </section>
+
   <!-- 4단계: 실적 · 재무 분석 -->
   <section class="panel" id="panel-financials">
     <div class="controls">
@@ -599,9 +664,32 @@ function renderFilings() {
       <td><a class="open" href="${esc(f.link)}" target="_blank" rel="noopener">열기 ↗</a></td></tr>`;
   }).join("") : `<tr><td colspan="4"><span class="status">공시 목록을 아직 받지 못했습니다.</span><br>
       ${c.cik ? `<a class="open" href="https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=${encodeURIComponent(c.cik)}&type=&dateb=&owner=exclude&count=40" target="_blank" rel="noopener">SEC 사이트에서 ${esc(c.name)} 공시 직접 보기 ↗</a>` : ""}</td></tr>`;
-  $("analyst-ko").innerHTML = newsList(c.analyst.ko);
-  $("analyst-en").innerHTML = newsList(c.analyst.en);
+  renderSource();
 }
+
+const SRC_DESC = {
+  ib: "골드만삭스 · 모건스탠리 · JP모건 등 대형 투자은행의 목표주가 관련 영문 기사",
+  seeking_alpha: "Seeking Alpha 종목 페이지의 최신 분석 · 뉴스 (일부 글은 유료 구독 필요)",
+  investing: "Investing.com 애널리스트 투자의견 · 기업 뉴스 중 이 종목 기사",
+  ko: "목표주가 · 투자의견 관련 국내 기사 (Google 뉴스)",
+  en: "목표주가 · 애널리스트 관련 해외 기사 (Google 뉴스)",
+};
+let currentSrc = "ib";
+function renderSource() {
+  const c = (filing.data.companies || []).find((x) => x.symbol === filing.symbol);
+  if (!c) return;
+  document.querySelectorAll("#src-picker button").forEach((b) => b.classList.toggle("on", b.dataset.src === currentSrc));
+  $("src-desc").textContent = SRC_DESC[currentSrc];
+  const items = (c.analyst || {})[currentSrc] || [];
+  if (!items.length) { $("src-list").innerHTML = `<p class="status">이 출처의 최근 기사가 없습니다.</p>`; return; }
+  $("src-list").innerHTML = `<ul class="news-list">${items.map((n) => `
+    <li>${n.bank ? `<span class="bank">${esc(n.bank)}</span>` : ""}<a href="${esc(n.link)}" target="_blank" rel="noopener">${esc(n.title)}</a>${n.rating ? '<span class="rating">투자의견</span>' : ""}
+      <span class="meta">${esc(n.source)}${n.date ? " · " + esc(n.date) : ""}</span></li>`).join("")}</ul>`;
+}
+$("src-picker").addEventListener("click", (e) => {
+  const b = e.target.closest("button"); if (!b) return;
+  currentSrc = b.dataset.src; renderSource();
+});
 
 async function initFilings() {
   try {
@@ -788,6 +876,102 @@ async function initFin() {
   let t; window.addEventListener("resize", () => { clearTimeout(t); t = setTimeout(renderFin, 150); });
 }
 initFin();
+
+/* ---------- 애널리스트 컨센서스 ---------- */
+const con = { research: null, market: null, symbol: null };
+const REC = [["strongBuy", "강력매수", "#eb6263"], ["buy", "매수", "#f4a3a3"], ["hold", "보유", "#7c8aa0"],
+             ["sell", "매도", "#8fbcf2"], ["strongSell", "강력매도", "#338ced"]];
+const ACTION_KO = { up: ["상향", "act-up"], down: ["하향", "act-down"], init: ["신규", "act-other"],
+                    main: ["유지", "act-other"], reit: ["재확인", "act-other"] };
+
+function renderCon() {
+  document.querySelectorAll("#con-picker button").forEach((b) => b.classList.toggle("on", b.dataset.s === con.symbol));
+  const c = con.research.companies.find((x) => x.symbol === con.symbol) || {};
+  const k = c.consensus;
+  const hasAny = k && (k.recommendation.length || k.price_target || k.changes.length);
+  $("con-empty").style.display = hasAny ? "none" : "block";
+  $("con-body").style.display = hasAny ? "block" : "none";
+  if (!hasAny) {
+    $("con-empty").innerHTML = k
+      ? `<p class="status">${esc(c.name)}의 애널리스트 집계 데이터가 아직 없습니다${c.symbol === "ANT" || c.symbol === "SPCX" ? " (상장한 지 얼마 안 되어 커버리지가 적을 수 있습니다)" : ""}.</p>`
+      : `<p class="status">애널리스트 컨센서스는 Finnhub API 키를 등록하면 표시됩니다.</p>
+         <p class="meta">저장소 Settings → Secrets and variables → Actions에 <b>FINNHUB_API_KEY</b>를 등록한 뒤, 다음 자동 업데이트부터 채워집니다.</p>`;
+    return;
+  }
+
+  // 투자의견 분포: 월별 가로 막대 (오래된 달 → 최근 달)
+  const rows = [...k.recommendation].reverse();
+  $("con-rec").innerHTML = rows.length ? rows.map((r) => {
+    const total = REC.reduce((a, [key]) => a + (r[key] || 0), 0) || 1;
+    return `<div class="rec-row"><span class="p">${esc((r.period || "").slice(0, 7))}</span>
+      <div class="rec-bar">${REC.map(([key, label, color]) => r[key] ? `<span style="flex:${r[key]};background:${color}" title="${label} ${r[key]}명">${r[key] / total >= 0.08 ? r[key] : ""}</span>` : "").join("")}</div>
+      <span class="n">${total}명</span></div>`;
+  }).join("") + (() => {
+    const r = k.recommendation[0], total = REC.reduce((a, [key]) => a + (r[key] || 0), 0);
+    const buy = (r.strongBuy || 0) + (r.buy || 0);
+    return total ? `<p class="rec-sum">최근(${esc(r.period.slice(0, 7))}) ${total}명 중 매수 의견 <b>${buy}명 (${Math.round(buy / total * 100)}%)</b> ·
+      보유 ${r.hold || 0}명 · 매도 ${(r.sell || 0) + (r.strongSell || 0)}명</p>` : "";
+  })() : `<p class="status">무료 플랜에서 제공되지 않거나 데이터가 없습니다.</p>`;
+
+  // 목표주가 범위 + 현재가
+  const pt = k.price_target;
+  const stock = (con.market?.stocks || []).find((x) => x.symbol === con.symbol);
+  const price = stock?.price;
+  if (pt) {
+    $("con-pt-sub").textContent = `애널리스트 목표주가 · 기준일 ${(pt.lastUpdated || "").slice(0, 10)}`;
+    const lo = Math.min(pt.targetLow, price ?? pt.targetLow), hi = Math.max(pt.targetHigh, price ?? pt.targetHigh);
+    const pad = (hi - lo) * 0.06 || 1, a = lo - pad, b = hi + pad;
+    const X = (v) => ((v - a) / (b - a) * 100).toFixed(2) + "%";
+    const up = price ? (pt.targetMean / price - 1) * 100 : null;
+    $("con-pt").innerHTML = `
+      <div class="pt-wrap">
+        <div class="pt-track"></div>
+        <div class="pt-range" style="left:${X(pt.targetLow)};width:calc(${X(pt.targetHigh)} - ${X(pt.targetLow)})"></div>
+        <div class="pt-mark" style="left:${X(pt.targetMean)};background:#e5e7eb"></div>
+        <div class="pt-label" style="left:${X(pt.targetMean)};top:0">평균 $${pt.targetMean.toFixed(2)}</div>
+        ${price ? `<div class="pt-mark" style="left:${X(price)};background:#fbbf24"></div>
+        <div class="pt-label" style="left:${X(price)};top:62px;color:#fbbf24">현재가 $${price.toFixed(2)}</div>` : ""}
+      </div>
+      <div class="pt-stats">
+        <div class="stat"><span class="k">최저 목표가</span><span class="v">$${pt.targetLow.toFixed(2)}</span></div>
+        <div class="stat"><span class="k">평균 목표가</span><span class="v">$${pt.targetMean.toFixed(2)}</span></div>
+        <div class="stat"><span class="k">최고 목표가</span><span class="v">$${pt.targetHigh.toFixed(2)}</span></div>
+        <div class="stat"><span class="k">평균 대비 상승여력</span><span class="v ${up == null ? "flat" : dirClass(up)}">${up == null ? "–" : pct(up)}</span></div>
+      </div>`;
+  } else {
+    $("con-pt-sub").textContent = "";
+    $("con-pt").innerHTML = `<p class="status">목표주가 데이터는 Finnhub 무료 플랜에서 제공되지 않거나 아직 없습니다.</p>`;
+  }
+
+  // 최근 등급 변경
+  $("con-changes").innerHTML = k.changes.length ? `<thead><tr><th>날짜</th><th>증권사</th><th>변경</th><th>투자의견</th></tr></thead><tbody>` +
+    k.changes.map((x) => {
+      const [ko, cls] = ACTION_KO[x.action] || [x.action || "–", "act-other"];
+      return `<tr><td>${esc(x.date)}</td><td>${esc(x.firm)}</td><td class="${cls}">${esc(ko)}</td>
+        <td>${x.from && x.from !== x.to ? esc(x.from) + " → " : ""}${esc(x.to)}</td></tr>`;
+    }).join("") + "</tbody>"
+    : `<tbody><tr><td class="status">등급 변경 기록은 Finnhub 무료 플랜에서 제공되지 않거나 최근 6개월간 없습니다.</td></tr></tbody>`;
+}
+
+async function initCon() {
+  try {
+    con.research = await fetch("data/research.json?t=" + Date.now()).then((r) => r.json());
+    con.market = await fetch("data/market.json?t=" + Date.now()).then((r) => r.json()).catch(() => null);
+  } catch (e) { $("con-empty").style.display = "block"; $("con-body").style.display = "none";
+    $("con-empty").innerHTML = `<p class="status">데이터를 불러오지 못했습니다.</p>`; return; }
+  $("con-updated").textContent = "업데이트 " + con.research.updated + " (한국시간)";
+  $("con-picker").innerHTML = con.research.companies.map((c) => `<button data-s="${esc(c.symbol)}">${esc(c.name)}</button>`).join("");
+  $("con-picker").addEventListener("click", (e) => {
+    const b = e.target.closest("button"); if (!b) return;
+    con.symbol = b.dataset.s;
+    const url = new URL(location.href); url.searchParams.set("s", b.dataset.s); history.replaceState(null, "", url);
+    renderCon();
+  });
+  const want = new URLSearchParams(location.search).get("s");
+  con.symbol = con.research.companies.some((c) => c.symbol === want) ? want : con.research.companies[0].symbol;
+  renderCon();
+}
+initCon();
 </script>
 </body>
 </html>

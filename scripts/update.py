@@ -294,6 +294,131 @@ def build_financials(cfg):
     print("저장:", path)
 
 
+# ---------- 애널리스트 자료 확장: Seeking Alpha · Investing.com · 대형 투자은행 · Finnhub ----------
+# 피드는 개인·비상업 용도로 제공되므로 제목·링크만 저장합니다(본문 저장 X).
+INVESTING_FEEDS = {
+    "analyst": "https://www.investing.com/rss/news_1061.rss",   # 애널리스트 투자의견
+    "company": "https://www.investing.com/rss/news_356.rss",    # 기업 뉴스
+    "stock": "https://www.investing.com/rss/news_25.rss",       # 주식시장 뉴스
+}
+IB_NAMES = ["Goldman Sachs", "Morgan Stanley", "JPMorgan", "Bank of America", "Citi",
+            "UBS", "Wells Fargo", "Barclays", "Deutsche Bank", "Jefferies"]
+
+
+def fetch_rss(url, limit=None):
+    """일반 RSS 피드에서 제목·링크·날짜를 읽습니다."""
+    root = ET.fromstring(get(url))
+    items = []
+    for it in root.iter("item"):
+        title = (it.findtext("title") or "").strip()
+        link = (it.findtext("link") or "").strip()
+        try:
+            date = parsedate_to_datetime(it.findtext("pubDate")).astimezone(KST).strftime("%m/%d %H:%M")
+        except Exception:
+            date = ""
+        if title and link:
+            items.append({"title": title, "link": link, "date": date})
+        if limit and len(items) >= limit:
+            break
+    return items
+
+
+def fetch_seeking_alpha(symbol, limit):
+    items = fetch_rss(f"https://seekingalpha.com/api/sa/combined/{urllib.parse.quote(symbol)}.xml", limit)
+    for i in items:
+        i["source"] = "Seeking Alpha"
+    return items
+
+
+def fetch_investing_all():
+    """Investing.com 피드를 한 번씩만 받아 둡니다(종목별로 걸러 씀)."""
+    pool = []
+    for kind, url in INVESTING_FEEDS.items():
+        try:
+            for i in fetch_rss(url):
+                i["source"] = "Investing.com"
+                i["kind"] = kind
+                pool.append(i)
+        except Exception as e:
+            print(f"[Investing.com 실패] {kind}: {e}")
+    return pool
+
+
+def pick_investing(pool, keywords, limit):
+    """제목에 종목 이름·기호가 들어간 기사만 고릅니다(애널리스트 피드 우선, 중복 제거)."""
+    pats = [re.compile(r"\b" + re.escape(k) + r"\b", re.I) for k in keywords]
+    seen, out = set(), []
+    for i in sorted(pool, key=lambda x: x["kind"] != "analyst"):
+        if i["link"] in seen or not any(p.search(i["title"]) for p in pats):
+            continue
+        seen.add(i["link"])
+        out.append({k: i[k] for k in ("title", "link", "date", "source")} | {"rating": i["kind"] == "analyst"})
+        if len(out) >= limit:
+            break
+    return out
+
+
+def fetch_ib_news(name_en, limit):
+    """대형 투자은행 이름 + 종목 + 목표주가로 영문 뉴스를 찾고, 은행 이름을 표시합니다."""
+    banks = " OR ".join(f'"{b}"' for b in IB_NAMES)
+    items = fetch_news(f"({banks}) {name_en} price target", limit * 2, "en")
+    out = []
+    for i in items:
+        hit = next((b for b in IB_NAMES if b.lower() in i["title"].lower()), None)
+        if hit:
+            out.append(i | {"bank": hit})
+        if len(out) >= limit:
+            break
+    return out
+
+
+# Finnhub (무료 API 키, GitHub 비밀값 FINNHUB_API_KEY)
+FINNHUB_KEY = os.environ.get("FINNHUB_API_KEY", "").strip()
+
+
+def finnhub(path, **params):
+    params["token"] = FINNHUB_KEY
+    url = "https://finnhub.io/api/v1/" + path + "?" + urllib.parse.urlencode(params)
+    try:
+        return json.loads(get(url))
+    except urllib.error.HTTPError as e:
+        # 403 = 무료 플랜에서 막힌 기능, 401 = 키 오류, 429 = 호출 한도 초과
+        raise RuntimeError(f"HTTP {e.code}")
+
+
+def fetch_consensus(symbol):
+    """추천 의견 추이 · 목표주가 · 등급 변경 기록. 무료 플랜에서 막힌 항목은 비워 둡니다."""
+    out = {"recommendation": [], "price_target": None, "changes": [], "unavailable": []}
+    try:
+        rec = finnhub("stock/recommendation", symbol=symbol)
+        out["recommendation"] = [
+            {k: r.get(k) for k in ("period", "strongBuy", "buy", "hold", "sell", "strongSell")}
+            for r in (rec if isinstance(rec, list) else [])[:6]]
+    except Exception as e:
+        out["unavailable"].append(f"recommendation {e}")
+    time.sleep(1.1)  # 무료 플랜 호출 한도(분당 60회) 여유 있게
+    try:
+        pt = finnhub("stock/price-target", symbol=symbol)
+        if pt and pt.get("targetMean"):
+            out["price_target"] = {k: pt.get(k) for k in
+                                   ("targetHigh", "targetLow", "targetMean", "targetMedian", "lastUpdated")}
+    except Exception as e:
+        out["unavailable"].append(f"price-target {e}")
+    time.sleep(1.1)
+    try:
+        since = (datetime.now(KST) - timedelta(days=180)).strftime("%Y-%m-%d")
+        ch = finnhub("stock/upgrade-downgrade", symbol=symbol, **{"from": since})
+        out["changes"] = [
+            {"date": datetime.fromtimestamp(c["gradeTime"], KST).strftime("%Y-%m-%d") if c.get("gradeTime") else "",
+             "firm": c.get("company", ""), "from": c.get("fromGrade", ""),
+             "to": c.get("toGrade", ""), "action": c.get("action", "")}
+            for c in (ch if isinstance(ch, list) else [])[:10]]
+    except Exception as e:
+        out["unavailable"].append(f"upgrade-downgrade {e}")
+    time.sleep(1.1)
+    return out
+
+
 def build_research(cfg):
     """3단계 결과를 data/research.json으로 저장합니다."""
     filings = {}
@@ -305,31 +430,63 @@ def build_research(cfg):
         except Exception as e:
             print(f"[공시 실패] {e}")
     per_q = cfg.get("analyst_news_per_query", 4)
+    investing_pool = fetch_investing_all()
+    if not FINNHUB_KEY:
+        print("[Finnhub] FINNHUB_API_KEY 비밀값이 없어 컨센서스 수집을 건너뜁니다.")
     companies = []
     for s in cfg["stocks"]:
         f = filings.get(s["symbol"], {})
         queries = s.get("analyst", [])
-        analyst = {"ko": [], "en": []}
+        analyst = {"ko": [], "en": [], "ib": [], "seeking_alpha": [], "investing": []}
         for q, lang in zip(queries, ["ko", "en"]):
             try:
                 analyst[lang] = fetch_news(q, per_q, lang)
             except Exception as e:
                 print(f"[애널리스트 뉴스 실패] {q}: {e}")
+        try:
+            analyst["ib"] = fetch_ib_news(s.get("name_en", s["name"]), 6)
+        except Exception as e:
+            print(f"[투자은행 뉴스 실패] {s['symbol']}: {e}")
+        try:
+            analyst["seeking_alpha"] = fetch_seeking_alpha(s["symbol"], 6)
+        except Exception as e:
+            print(f"[Seeking Alpha 실패] {s['symbol']}: {e}")
+        analyst["investing"] = pick_investing(
+            investing_pool, s.get("keywords", [s["name"], s["symbol"]]), 6)
+
+        consensus = None
+        if FINNHUB_KEY:
+            try:
+                consensus = fetch_consensus(s["symbol"])
+                if consensus["unavailable"]:
+                    print(f"[Finnhub] {s['symbol']} 일부 항목 사용 불가: {consensus['unavailable']}")
+            except Exception as e:
+                print(f"[Finnhub 실패] {s['symbol']}: {e}")
         companies.append({
             "symbol": s["symbol"], "name": s["name"],
             "cik": f.get("cik") or s.get("cik"), "company": f.get("company", ""),
-            "filings": f.get("filings", []), "analyst": analyst,
+            "filings": f.get("filings", []), "analyst": analyst, "consensus": consensus,
         })
-        print(f"리서치 완료: {s['name']} (공시 {len(f.get('filings', []))}건)")
+        print(f"리서치 완료: {s['name']} (공시 {len(f.get('filings', []))}건, "
+              f"IB {len(analyst['ib'])} · SA {len(analyst['seeking_alpha'])} · "
+              f"Investing {len(analyst['investing'])}"
+              f"{' · 컨센서스 O' if consensus and (consensus['recommendation'] or consensus['price_target']) else ''})")
     path = ROOT / "data" / "research.json"
     # 이번에 공시를 못 받았으면, 예전에 받아 둔 공시 목록은 그대로 살려 둡니다.
     if path.exists():
         try:
             prev = {c["symbol"]: c for c in json.loads(path.read_text(encoding="utf-8"))["companies"]}
             for c in companies:
-                if not c["filings"] and prev.get(c["symbol"], {}).get("filings"):
-                    c["filings"] = prev[c["symbol"]]["filings"]
-                    c["company"] = c["company"] or prev[c["symbol"]].get("company", "")
+                old = prev.get(c["symbol"], {})
+                if not c["filings"] and old.get("filings"):
+                    c["filings"] = old["filings"]
+                    c["company"] = c["company"] or old.get("company", "")
+                # 이번에 못 받은 출처는 예전 목록을 유지
+                for k, v in (old.get("analyst") or {}).items():
+                    if not c["analyst"].get(k) and v:
+                        c["analyst"][k] = v
+                if not c["consensus"] and old.get("consensus"):
+                    c["consensus"] = old["consensus"]
         except Exception:
             pass
     out = {"updated": datetime.now(KST).strftime("%Y-%m-%d %H:%M"), "companies": companies}
