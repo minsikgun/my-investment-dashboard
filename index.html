@@ -86,6 +86,8 @@ section { margin-bottom: 35px; }
   gap: 18px;
 }
 .news-grid h3 { margin: 0 0 4px; color: #bfdbfe; font-size: 16px; }
+.chart-link { color: #60a5fa; font-size: 13px; margin-top: 12px; align-self: flex-start; }
+.chart-link:hover { text-decoration: underline; }
 .research-grid {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
@@ -142,8 +144,8 @@ footer {
     <div class="research-grid">
       <a class="research-link" href="research.html#financials">
         <span>📊 기업별 실적 및 재무 분석</span><span class="status">준비 중</span></a>
-      <a class="research-link" href="research.html#chart">
-        <span>📈 종목별 주가 차트</span><span class="status">준비 중</span></a>
+      <a class="research-link ready" href="research.html#chart">
+        <span>📈 종목별 주가 차트</span><span class="go">보기 →</span></a>
       <a class="research-link" href="research.html#filings">
         <span>📑 기업 공시 및 투자은행 분석</span><span class="status">준비 중</span></a>
       <a class="research-link ready" href="research.html#briefing">
@@ -220,6 +222,7 @@ function card(s) {
       ${priceHtml}
       <p class="desc">${esc(s.desc)}</p>
       <span class="tag">${esc(s.tag)}</span>
+      <a class="chart-link" href="research.html?s=${encodeURIComponent(s.symbol)}#chart">차트 크게 보기 →</a>
       ${news}
     </div>`;
 }

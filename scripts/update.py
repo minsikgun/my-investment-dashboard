@@ -25,12 +25,18 @@ def get(url):
 
 
 def fetch_price(symbol):
-    """최근 1개월 일별 종가와 전일 대비 등락률을 가져옵니다."""
+    """최근 1년 일별 종가를 받아, 현재가·전일 대비 등락률과 차트용 데이터를 만듭니다."""
     url = ("https://query1.finance.yahoo.com/v8/finance/chart/"
-           + urllib.parse.quote(symbol) + "?range=1mo&interval=1d")
+           + urllib.parse.quote(symbol) + "?range=1y&interval=1d")
     data = json.loads(get(url))
     res = data["chart"]["result"][0]
-    closes = [c for c in res["indicators"]["quote"][0]["close"] if c is not None]
+    raw = res["indicators"]["quote"][0]["close"]
+    stamps = res.get("timestamp", [])
+    # [날짜, 종가] 쌍 (값이 비어 있는 날은 제외). 날짜는 미국 동부 시간 기준 거래일.
+    tz = timedelta(seconds=res["meta"].get("gmtoffset", -18000))
+    points = [[datetime.fromtimestamp(t, timezone(tz)).strftime("%Y-%m-%d"), round(c, 2)]
+              for t, c in zip(stamps, raw) if c is not None]
+    closes = [p[1] for p in points]
     meta = res["meta"]
     price = meta.get("regularMarketPrice", closes[-1])
     prev = closes[-2] if len(closes) >= 2 else price
@@ -40,8 +46,22 @@ def fetch_price(symbol):
         "change": round(change, 2),
         "change_pct": round(change / prev * 100, 2) if prev else 0,
         "currency": meta.get("currency", ""),
-        "history": [round(c, 2) for c in closes],
+        "history": closes[-22:],   # 홈 카드의 작은 그래프용 (약 1개월)
+        "_points": points,         # 2단계 차트용 1년 치 (market.json에는 저장하지 않음)
     }
+
+
+def save_history(item):
+    """2단계 – 종목별 1년 주가를 data/history/<기호>.json으로 저장합니다."""
+    points = item.pop("_points", None)
+    if not points:
+        return
+    folder = ROOT / "data" / "history"
+    folder.mkdir(parents=True, exist_ok=True)
+    out = {"symbol": item["symbol"], "name": item["name"],
+           "currency": item.get("currency", ""), "points": points}
+    (folder / f"{item['symbol']}.json").write_text(
+        json.dumps(out, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
 
 
 def fetch_news(query, limit):
@@ -97,8 +117,10 @@ def main():
         item.update({"price": None, "news": []})
         try:
             item.update(fetch_price(s["symbol"]))
+            save_history(item)
         except Exception as e:
             print(f"[주가 실패] {s['symbol']}: {e}")
+            item.pop("_points", None)
         try:
             item["news"] = fetch_news(s.get("news", s["name"]), limit)
         except Exception as e:

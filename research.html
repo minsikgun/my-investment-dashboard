@@ -77,6 +77,38 @@ td .sym { color: #60a5fa; font-size: 13px; margin-left: 6px; }
 .date-bar .meta { display: inline; font-size: 13px; }
 .status { color: #fbbf24; font-size: 14px; }
 .box .news-grid { margin-top: 0; }
+/* 2단계: 주가 차트 */
+.controls { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px; margin-bottom: 18px; }
+.seg { display: flex; flex-wrap: wrap; gap: 6px; }
+.seg button {
+  background: #17243a; color: #cbd5e1; border: 1px solid #293b55;
+  border-radius: 10px; padding: 8px 13px; font-size: 14px; cursor: pointer;
+}
+.seg button:hover { border-color: #60a5fa; }
+.seg button.on { background: #1e3a5f; border-color: #60a5fa; color: #fff; }
+.chart-head { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 16px; margin-bottom: 8px; }
+.chart-head h2 { margin-bottom: 4px; }
+.stats { display: flex; flex-wrap: wrap; gap: 26px; }
+.stat .k { display: block; color: #94a3b8; font-size: 12px; margin-bottom: 3px; }
+.stat .v { font-size: 20px; font-weight: bold; font-variant-numeric: tabular-nums; }
+.chart { position: relative; width: 100%; height: 380px; margin-top: 10px; }
+.chart svg { display: block; width: 100%; height: 100%; }
+.chart .grid { stroke: #22324b; stroke-width: 1; }
+.chart .axis { fill: #7c8aa0; font-size: 12px; font-variant-numeric: tabular-nums; }
+.chart .cross { stroke: #94a3b8; stroke-width: 1; stroke-dasharray: 3 3; }
+.tip {
+  position: absolute; pointer-events: none; background: #0b1120; border: 1px solid #334766;
+  border-radius: 8px; padding: 8px 10px; font-size: 13px; line-height: 1.5;
+  white-space: nowrap; display: none; font-variant-numeric: tabular-nums;
+}
+.tip b { font-size: 15px; }
+.table-view { margin-top: 14px; }
+.table-view summary { cursor: pointer; color: #93c5fd; font-size: 14px; }
+.table-view table { margin-top: 8px; }
+.table-view tbody { display: block; max-height: 320px; overflow-y: auto; }
+.table-view thead, .table-view tbody tr { display: table; width: 100%; table-layout: fixed; }
+@media (max-width: 600px) { .chart { height: 280px; } .stats { gap: 16px; } .stat .v { font-size: 17px; } }
+
 footer {
   text-align: center; color: #64748b; padding: 30px; border-top: 1px solid #263449;
 }
@@ -93,7 +125,7 @@ footer {
 <main>
   <nav class="tabs" id="tabs">
     <button class="tab" data-tab="briefing">날짜별 투자 브리핑</button>
-    <button class="tab" data-tab="chart">종목별 주가 차트<span class="soon">준비 중</span></button>
+    <button class="tab" data-tab="chart">종목별 주가 차트</button>
     <button class="tab" data-tab="filings">기업 공시 · 투자은행 분석<span class="soon">준비 중</span></button>
     <button class="tab" data-tab="financials">실적 · 재무 분석<span class="soon">준비 중</span></button>
   </nav>
@@ -134,10 +166,33 @@ footer {
   </section>
 
   <!-- 2~4단계: 준비 중 -->
+  <!-- 2단계: 종목별 주가 차트 -->
   <section class="panel" id="panel-chart">
-    <div class="box"><h2>종목별 주가 차트</h2>
-      <p>1개월 · 3개월 · 1년 기간을 바꿔 가며 보는 큰 차트가 들어갈 자리입니다.</p>
-      <p class="status">2단계에서 추가 예정</p></div>
+    <div class="controls">
+      <div class="seg" id="stock-picker" role="group" aria-label="종목 선택"></div>
+      <div class="seg" id="range-picker" role="group" aria-label="기간 선택">
+        <button data-m="1">1개월</button><button data-m="3">3개월</button>
+        <button data-m="6">6개월</button><button data-m="12" class="on">1년</button>
+      </div>
+    </div>
+
+    <div class="box">
+      <div class="chart-head">
+        <div>
+          <h2 id="chart-title">불러오는 중…</h2>
+          <span class="meta" id="chart-sub"></span>
+        </div>
+        <div class="stats" id="chart-stats"></div>
+      </div>
+      <div class="chart" id="chart"></div>
+      <details class="table-view">
+        <summary>데이터 표로 보기</summary>
+        <div class="table-wrap"><table>
+          <thead><tr><th>날짜</th><th>종가</th><th>전일 대비</th></tr></thead>
+          <tbody id="chart-rows"></tbody>
+        </table></div>
+      </details>
+    </div>
   </section>
   <section class="panel" id="panel-filings">
     <div class="box"><h2>기업 공시 · 투자은행 분석</h2>
@@ -241,6 +296,178 @@ async function init() {
   openDate(dates[0]);
 }
 init();
+
+/* ---------- 2단계: 종목별 주가 차트 ---------- */
+const chart = { stocks: [], symbol: null, months: 12, data: null, cache: {} };
+const UP = "#f87171", DOWN = "#60a5fa", FLAT = "#94a3b8";
+
+function money(v, cur) {
+  const s = Number(v).toLocaleString("en-US", { minimumFractionDigits: 2, maximumFractionDigits: 2 });
+  return cur === "USD" ? "$" + s : s;
+}
+function pct(v) { return (v > 0 ? "+" : "") + v.toFixed(2) + "%"; }
+function dirClass(v) { return v > 0 ? "up" : v < 0 ? "down" : "flat"; }
+
+// 보기 좋은 눈금 간격 (1, 2, 2.5, 5 × 10^n)
+function niceTicks(min, max, count) {
+  const raw = (max - min) / count || 1;
+  const mag = Math.pow(10, Math.floor(Math.log10(raw)));
+  const step = [1, 2, 2.5, 5, 10].map((m) => m * mag).find((s) => s >= raw);
+  const lo = Math.floor(min / step) * step, hi = Math.ceil(max / step) * step;
+  const ticks = [];
+  for (let v = lo; v <= hi + step / 2; v += step) ticks.push(+v.toFixed(6));
+  return ticks;
+}
+
+function rangeStart(points, months) {
+  const [y, mo, dd] = points[points.length - 1][0].split("-").map(Number);
+  const t = new Date(y, mo - 1 - months, dd);
+  return `${t.getFullYear()}-${String(t.getMonth() + 1).padStart(2, "0")}-${String(t.getDate()).padStart(2, "0")}`;
+}
+function sliceRange(points, months) {
+  if (months >= 12) return points;
+  const [y, mo, dd] = points[points.length - 1][0].split("-").map(Number);
+  const t = new Date(y, mo - 1 - months, dd);
+  const from = `${t.getFullYear()}-${String(t.getMonth() + 1).padStart(2, "0")}-${String(t.getDate()).padStart(2, "0")}`;
+  return points.filter((p) => p[0] >= from);
+}
+
+function drawChart() {
+  const box = $("chart"), d = chart.data;
+  if (!d || !box.clientWidth) return;   // 탭이 숨겨져 있으면 나중에 그림
+  const pts = sliceRange(d.points, chart.months);
+  if (pts.length < 2) { box.innerHTML = `<p class="status">표시할 데이터가 부족합니다.</p>`; return; }
+
+  const first = pts[0][1], last = pts[pts.length - 1][1];
+  const chg = (last - first) / first * 100;
+  const color = chg > 0 ? UP : chg < 0 ? DOWN : FLAT;
+  const closes = pts.map((p) => p[1]);
+  const hi = Math.max(...closes), lo = Math.min(...closes);
+  const hiDay = pts[closes.indexOf(hi)][0], loDay = pts[closes.indexOf(lo)][0];
+
+  // 상단 요약 수치
+  const label = { 1: "1개월", 3: "3개월", 6: "6개월", 12: "1년" }[chart.months];
+  // 요청한 기간보다 상장 기간이 짧으면 '상장 이후'로 표시 (예: Anthropic)
+  const gapDays = (new Date(d.points[0][0]) - new Date(rangeStart(d.points, chart.months))) / 864e5;
+  const shortRange = gapDays > 20;
+  $("chart-title").textContent = `${d.name} (${d.symbol})`;
+  $("chart-sub").textContent = `${pts[0][0]} ~ ${pts[pts.length - 1][0]} · 일별 종가`
+    + (shortRange ? " · 상장 이후 전체 기간" : "");
+  $("chart-stats").innerHTML = `
+    <div class="stat"><span class="k">최근 종가</span><span class="v">${money(last, d.currency)}</span></div>
+    <div class="stat"><span class="k">${shortRange ? "상장 이후" : label} 등락률</span><span class="v ${dirClass(chg)}">${pct(chg)}</span></div>
+    <div class="stat"><span class="k">기간 최고 (${hiDay.slice(5)})</span><span class="v">${money(hi, d.currency)}</span></div>
+    <div class="stat"><span class="k">기간 최저 (${loDay.slice(5)})</span><span class="v">${money(lo, d.currency)}</span></div>`;
+
+  // 차트 크기와 좌표 변환
+  const W = box.clientWidth, H = box.clientHeight;
+  const m = { t: 12, r: 14, b: 28, l: 58 };
+  const yt = niceTicks(lo, hi, 5);
+  const y0 = yt[0], y1 = yt[yt.length - 1];
+  const X = (i) => m.l + i * (W - m.l - m.r) / (pts.length - 1);
+  const Y = (v) => m.t + (y1 - v) / (y1 - y0 || 1) * (H - m.t - m.b);
+
+  // x축 눈금: 짧은 기간은 주 단위, 긴 기간은 월 단위
+  const xt = [];
+  pts.forEach((p, i) => {
+    const prev = pts[i - 1];
+    if (chart.months <= 1) { if (i % 5 === 0) xt.push(i); }
+    else if (prev && p[0].slice(0, 7) !== prev[0].slice(0, 7)) xt.push(i);
+  });
+  const step = Math.ceil(xt.length / Math.max(1, Math.floor((W - m.l) / 80)));
+  const xLabels = xt.filter((_, k) => k % step === 0);
+
+  const line = pts.map((p, i) => `${X(i).toFixed(1)},${Y(p[1]).toFixed(1)}`).join(" ");
+  const area = `M${X(0)},${Y(y0)} L` + line.replace(/ /g, " L") + ` L${X(pts.length - 1)},${Y(y0)} Z`;
+
+  box.innerHTML = `
+    <svg viewBox="0 0 ${W} ${H}" role="img" aria-label="${esc(d.name)} ${label} 주가 차트">
+      <defs><linearGradient id="fill" x1="0" y1="0" x2="0" y2="1">
+        <stop offset="0" stop-color="${color}" stop-opacity="0.22"/>
+        <stop offset="1" stop-color="${color}" stop-opacity="0"/></linearGradient></defs>
+      ${yt.map((v) => `<line class="grid" x1="${m.l}" x2="${W - m.r}" y1="${Y(v)}" y2="${Y(v)}"/>
+        <text class="axis" x="${m.l - 8}" y="${Y(v) + 4}" text-anchor="end">${d.currency === "USD" ? "$" : ""}${v.toLocaleString("en-US")}</text>`).join("")}
+      ${xLabels.map((i) => `<text class="axis" x="${X(i)}" y="${H - 8}" text-anchor="middle">${
+        chart.months <= 1 ? pts[i][0].slice(5).replace("-", "/") : (pts[i][0].slice(5, 7) === "01" ? pts[i][0].slice(0, 4) + "/" : "") + +pts[i][0].slice(5, 7) + "월"}</text>`).join("")}
+      <path d="${area}" fill="url(#fill)"/>
+      <polyline points="${line}" fill="none" stroke="${color}" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+      <line class="cross" id="cross" y1="${m.t}" y2="${H - m.b}" visibility="hidden"/>
+      <circle id="dot" r="5" fill="${color}" stroke="#17243a" stroke-width="2" visibility="hidden"/>
+      <rect x="${m.l}" y="0" width="${W - m.l - m.r}" height="${H}" fill="transparent" id="hit"/>
+    </svg>
+    <div class="tip" id="tip"></div>`;
+
+  // 마우스/터치: 가장 가까운 날짜의 가격 표시
+  const svg = box.querySelector("svg"), tip = $("tip"), cross = $("cross"), dot = $("dot");
+  function show(ev) {
+    const rect = svg.getBoundingClientRect();
+    const cx = (ev.touches ? ev.touches[0].clientX : ev.clientX) - rect.left;
+    const i = Math.max(0, Math.min(pts.length - 1, Math.round((cx - m.l) / (W - m.l - m.r) * (pts.length - 1))));
+    const [day, v] = pts[i];
+    const fromStart = (v - first) / first * 100;
+    cross.setAttribute("x1", X(i)); cross.setAttribute("x2", X(i));
+    dot.setAttribute("cx", X(i)); dot.setAttribute("cy", Y(v));
+    cross.setAttribute("visibility", "visible"); dot.setAttribute("visibility", "visible");
+    tip.innerHTML = `${day} (${WEEK[new Date(day + "T00:00:00").getDay()]})<br><b>${money(v, d.currency)}</b><br>
+      <span class="${dirClass(fromStart)}">기간 시작 대비 ${pct(fromStart)}</span>`;
+    tip.style.display = "block";
+    const left = X(i) + 14 + tip.offsetWidth > W ? X(i) - tip.offsetWidth - 14 : X(i) + 14;
+    tip.style.left = left + "px";
+    tip.style.top = Math.max(0, Math.min(H - tip.offsetHeight, Y(v) - tip.offsetHeight / 2)) + "px";
+  }
+  function hide() { tip.style.display = "none"; cross.setAttribute("visibility", "hidden"); dot.setAttribute("visibility", "hidden"); }
+  const hit = $("hit");
+  hit.addEventListener("mousemove", show); hit.addEventListener("mouseleave", hide);
+  hit.addEventListener("touchstart", show, { passive: true }); hit.addEventListener("touchmove", show, { passive: true });
+
+  // 표 보기 (최신 날짜부터)
+  $("chart-rows").innerHTML = pts.map((p, i) => {
+    const c = i ? p[1] - pts[i - 1][1] : 0;
+    return `<tr><td>${p[0]}</td><td>${money(p[1], d.currency)}</td>
+      <td class="${dirClass(c)}">${i ? (c > 0 ? "+" : "") + c.toFixed(2) : "–"}</td></tr>`;
+  }).reverse().join("");
+}
+
+async function selectStock(sym) {
+  chart.symbol = sym;
+  document.querySelectorAll("#stock-picker button").forEach((b) => b.classList.toggle("on", b.dataset.s === sym));
+  const url = new URL(location.href); url.searchParams.set("s", sym); history.replaceState(null, "", url);
+  try {
+    if (!chart.cache[sym]) {
+      const r = await fetch(`data/history/${encodeURIComponent(sym)}.json?t=${Date.now()}`);
+      if (!r.ok) throw new Error(r.status);
+      chart.cache[sym] = await r.json();
+    }
+    chart.data = chart.cache[sym];
+    drawChart();
+  } catch (e) {
+    chart.data = null;
+    $("chart-title").textContent = sym;
+    $("chart-sub").textContent = ""; $("chart-stats").innerHTML = ""; $("chart-rows").innerHTML = "";
+    $("chart").innerHTML = `<p class="status">차트 데이터가 아직 없습니다. 다음 자동 업데이트 후에 표시됩니다.</p>`;
+  }
+}
+
+async function initChart() {
+  const w = await fetch("watchlist.json").then((r) => r.json()).catch(() => ({ stocks: [] }));
+  chart.stocks = w.stocks;
+  $("stock-picker").innerHTML = w.stocks.map((s) =>
+    `<button data-s="${esc(s.symbol)}">${esc(s.name)}</button>`).join("");
+  $("stock-picker").addEventListener("click", (e) => { const b = e.target.closest("button"); if (b) selectStock(b.dataset.s); });
+  $("range-picker").addEventListener("click", (e) => {
+    const b = e.target.closest("button"); if (!b) return;
+    chart.months = +b.dataset.m;
+    document.querySelectorAll("#range-picker button").forEach((x) => x.classList.toggle("on", x === b));
+    drawChart();
+  });
+  let t; window.addEventListener("resize", () => { clearTimeout(t); t = setTimeout(drawChart, 150); });
+  // 탭이 처음 열릴 때 크기가 0일 수 있으므로 탭 전환 시 다시 그림
+  document.querySelector('[data-tab="chart"]').addEventListener("click", () => setTimeout(drawChart, 0));
+  window.addEventListener("hashchange", () => setTimeout(drawChart, 0));
+  const want = new URLSearchParams(location.search).get("s");
+  selectStock(w.stocks.some((s) => s.symbol === want) ? want : (w.stocks[0] || {}).symbol);
+}
+initChart();
 </script>
 </body>
 </html>
