@@ -10,7 +10,8 @@
       "analyst": [
         "테슬라 목표주가",
         "Tesla stock price target analyst"
-      ]
+      ],
+      "cik": 1318605
     },
     {
       "symbol": "SPCX",
@@ -22,7 +23,8 @@
       "analyst": [
         "스페이스X 목표주가",
         "SpaceX SPCX price target analyst"
-      ]
+      ],
+      "cik": 1181412
     },
     {
       "symbol": "NVDA",
@@ -34,7 +36,8 @@
       "analyst": [
         "엔비디아 목표주가",
         "Nvidia stock price target analyst"
-      ]
+      ],
+      "cik": 1045810
     },
     {
       "symbol": "PLTR",
@@ -46,7 +49,8 @@
       "analyst": [
         "팔란티어 목표주가",
         "Palantir stock price target analyst"
-      ]
+      ],
+      "cik": 1321655
     },
     {
       "symbol": "IONQ",
@@ -58,7 +62,8 @@
       "analyst": [
         "아이온큐 목표주가",
         "IonQ stock price target analyst"
-      ]
+      ],
+      "cik": 1824920
     },
     {
       "symbol": "ANT",
@@ -70,7 +75,8 @@
       "analyst": [
         "앤트로픽 목표주가",
         "Anthropic ANT stock price target analyst"
-      ]
+      ],
+      "cik": 2130357
     }
   ],
   "market_news": [

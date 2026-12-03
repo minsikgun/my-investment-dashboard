@@ -5,8 +5,10 @@
 - 파이썬 기본 라이브러리만 사용하므로 별도 설치(pip)가 필요 없습니다.
 - API 키도 필요 없습니다.
 """
+import gzip
 import json
 import time
+import urllib.error
 import urllib.parse
 import urllib.request
 import xml.etree.ElementTree as ET
@@ -114,17 +116,38 @@ SKIP_FORMS = {"3", "4", "5", "3/A", "4/A", "5/A"}
 
 
 def sec_get(url):
-    req = urllib.request.Request(url, headers=SEC_UA)
-    with urllib.request.urlopen(req, timeout=20) as r:
-        return json.loads(r.read())
+    """SEC 권장 형식(연락처 User-Agent, gzip 압축)으로 요청합니다."""
+    host = urllib.parse.urlparse(url).netloc
+    headers = dict(SEC_UA, **{"Accept-Encoding": "gzip, deflate", "Host": host})
+    req = urllib.request.Request(url, headers=headers)
+    try:
+        with urllib.request.urlopen(req, timeout=20) as r:
+            body = r.read()
+            if r.headers.get("Content-Encoding") == "gzip":
+                body = gzip.decompress(body)
+            return json.loads(body)
+    except urllib.error.HTTPError as e:
+        snippet = e.read()[:300]
+        try:
+            snippet = gzip.decompress(snippet)
+        except Exception:
+            pass
+        raise RuntimeError(f"HTTP {e.code} {url} :: {snippet[:200]!r}")
 
 
-def fetch_filings(symbols, limit):
-    """종목 기호 → SEC 고유번호(CIK)를 찾고, 종목별 최근 공시 목록을 만듭니다."""
-    tickers = sec_get("https://www.sec.gov/files/company_tickers.json")
-    cik_of = {v["ticker"].upper(): int(v["cik_str"]) for v in tickers.values()}
+def fetch_filings(stocks, limit):
+    """종목별 SEC 고유번호(CIK)로 최근 공시 목록을 만듭니다.
+    CIK는 watchlist.json의 값을 쓰고, 없으면 SEC 종목 목록에서 찾습니다."""
+    cik_of = {s["symbol"].upper(): s["cik"] for s in stocks if s.get("cik")}
+    if len(cik_of) < len(stocks):
+        try:
+            tickers = sec_get("https://www.sec.gov/files/company_tickers.json")
+            for v in tickers.values():
+                cik_of.setdefault(v["ticker"].upper(), int(v["cik_str"]))
+        except Exception as e:
+            print(f"[공시] SEC 종목 목록 실패: {e}")
     result = {}
-    for sym in symbols:
+    for sym in [s["symbol"] for s in stocks]:
         cik = cik_of.get(sym.upper())
         if not cik:
             print(f"[공시] {sym}: SEC 고유번호를 찾지 못했습니다.")
@@ -160,9 +183,8 @@ def fetch_filings(symbols, limit):
 
 def build_research(cfg):
     """3단계 결과를 data/research.json으로 저장합니다."""
-    symbols = [s["symbol"] for s in cfg["stocks"]]
     try:
-        filings = fetch_filings(symbols, cfg.get("filings_per_company", 12))
+        filings = fetch_filings(cfg["stocks"], cfg.get("filings_per_company", 12))
     except Exception as e:
         print(f"[공시 실패] 종목 목록: {e}")
         filings = {}
