@@ -1,0 +1,456 @@
+{
+ "updated": "2026-12-03 16:04",
+ "companies": [
+  {
+   "symbol": "TSLA",
+   "name": "Tesla",
+   "quarters": [
+    {
+     "start": "2023-10-01",
+     "end": "2023-12-31",
+     "revenue": 25167000000,
+     "operating_income": 2064000000,
+     "net_income": 7905000000,
+     "eps": null
+    },
+    {
+     "start": "2024-01-01",
+     "end": "2024-03-31",
+     "revenue": 21301000000,
+     "operating_income": 1171000000,
+     "net_income": 1390000000,
+     "eps": 0.41
+    },
+    {
+     "start": "2024-04-01",
+     "end": "2024-06-30",
+     "revenue": 25500000000,
+     "operating_income": 1605000000,
+     "net_income": 1400000000,
+     "eps": 0.4
+    },
+    {
+     "start": "2024-07-01",
+     "end": "2024-09-30",
+     "revenue": 25182000000,
+     "operating_income": 2717000000,
+     "net_income": 2173000000,
+     "eps": 0.62
+    },
+    {
+     "start": "2024-10-01",
+     "end": "2024-12-31",
+     "revenue": 25707000000,
+     "operating_income": 1583000000,
+     "net_income": 2190000000,
+     "eps": null
+    },
+    {
+     "start": "2025-01-01",
+     "end": "2025-03-31",
+     "revenue": 19335000000,
+     "operating_income": 399000000,
+     "net_income": 409000000,
+     "eps": 0.12
+    },
+    {
+     "start": "2025-04-01",
+     "end": "2025-06-30",
+     "revenue": 22496000000,
+     "operating_income": 923000000,
+     "net_income": 1172000000,
+     "eps": 0.33
+    },
+    {
+     "start": "2025-07-01",
+     "end": "2025-09-30",
+     "revenue": 28095000000,
+     "operating_income": 1624000000,
+     "net_income": 1373000000,
+     "eps": 0.39
+    },
+    {
+     "start": "2025-10-01",
+     "end": "2025-12-31",
+     "revenue": 24901000000,
+     "operating_income": 1409000000,
+     "net_income": 901000000,
+     "eps": null
+    },
+    {
+     "start": "2026-01-01",
+     "end": "2026-03-31",
+     "revenue": 22387000000,
+     "operating_income": 941000000,
+     "net_income": 477000000,
+     "eps": 0.13
+    },
+    {
+     "start": "2026-04-01",
+     "end": "2026-06-30",
+     "revenue": 28236000000,
+     "operating_income": 398000000,
+     "net_income": 1114000000,
+     "eps": 0.32
+    },
+    {
+     "start": "2026-07-01",
+     "end": "2026-09-30",
+     "revenue": 28046000000,
+     "operating_income": 718000000,
+     "net_income": 787000000,
+     "eps": 0.22
+    }
+   ]
+  },
+  {
+   "symbol": "SPCX",
+   "name": "SpaceX",
+   "quarters": [
+    {
+     "start": "2025-04-01",
+     "end": "2025-06-30",
+     "revenue": 4071000000,
+     "operating_income": -970000000,
+     "net_income": -1008000000,
+     "eps": -0.34
+    },
+    {
+     "start": "2025-07-01",
+     "end": "2025-09-30",
+     "revenue": 5576000000,
+     "operating_income": -273000000,
+     "net_income": -1054000000,
+     "eps": -0.36
+    },
+    {
+     "start": "2026-04-01",
+     "end": "2026-06-30",
+     "revenue": 7814000000,
+     "operating_income": -143000000,
+     "net_income": -541000000,
+     "eps": -0.09
+    },
+    {
+     "start": "2026-07-01",
+     "end": "2026-09-30",
+     "revenue": 14575000000,
+     "operating_income": 2791000000,
+     "net_income": 4404000000,
+     "eps": 0.35
+    }
+   ]
+  },
+  {
+   "symbol": "NVDA",
+   "name": "NVIDIA",
+   "quarters": [
+    {
+     "start": "2023-07-31",
+     "end": "2023-10-29",
+     "revenue": 18120000000,
+     "operating_income": 10417000000,
+     "net_income": 9243000000,
+     "eps": 0.37
+    },
+    {
+     "start": "2023-10-30",
+     "end": "2024-01-28",
+     "revenue": 22103000000,
+     "operating_income": 13615000000,
+     "net_income": 12286000000,
+     "eps": null
+    },
+    {
+     "start": "2024-01-29",
+     "end": "2024-04-28",
+     "revenue": 26044000000,
+     "operating_income": 16909000000,
+     "net_income": 14881000000,
+     "eps": 0.6
+    },
+    {
+     "start": "2024-04-29",
+     "end": "2024-07-28",
+     "revenue": 30040000000,
+     "operating_income": 18642000000,
+     "net_income": 16599000000,
+     "eps": 0.67
+    },
+    {
+     "start": "2024-07-29",
+     "end": "2024-10-27",
+     "revenue": 35082000000,
+     "operating_income": 21869000000,
+     "net_income": 19309000000,
+     "eps": 0.78
+    },
+    {
+     "start": "2024-10-28",
+     "end": "2025-01-26",
+     "revenue": 39331000000,
+     "operating_income": 24033000000,
+     "net_income": 22091000000,
+     "eps": null
+    },
+    {
+     "start": "2025-01-27",
+     "end": "2025-04-27",
+     "revenue": 44062000000,
+     "operating_income": 21638000000,
+     "net_income": 18775000000,
+     "eps": 0.76
+    },
+    {
+     "start": "2025-04-28",
+     "end": "2025-07-27",
+     "revenue": 46743000000,
+     "operating_income": 28440000000,
+     "net_income": 26422000000,
+     "eps": 1.08
+    },
+    {
+     "start": "2025-07-28",
+     "end": "2025-10-26",
+     "revenue": 57006000000,
+     "operating_income": 36010000000,
+     "net_income": 31910000000,
+     "eps": 1.3
+    },
+    {
+     "start": "2025-10-27",
+     "end": "2026-01-25",
+     "revenue": 68127000000,
+     "operating_income": 44299000000,
+     "net_income": 42960000000,
+     "eps": null
+    },
+    {
+     "start": "2026-01-26",
+     "end": "2026-04-26",
+     "revenue": 81615000000,
+     "operating_income": 53536000000,
+     "net_income": 58321000000,
+     "eps": 2.39
+    },
+    {
+     "start": "2026-04-27",
+     "end": "2026-07-26",
+     "revenue": 96221000000,
+     "operating_income": 63734000000,
+     "net_income": 59688000000,
+     "eps": 2.46
+    }
+   ]
+  },
+  {
+   "symbol": "PLTR",
+   "name": "Palantir",
+   "quarters": [
+    {
+     "start": "2023-10-01",
+     "end": "2023-12-31",
+     "revenue": 608350000,
+     "operating_income": 65794000,
+     "net_income": 93391000,
+     "eps": null
+    },
+    {
+     "start": "2024-01-01",
+     "end": "2024-03-31",
+     "revenue": 634338000,
+     "operating_income": 80881000,
+     "net_income": 105530000,
+     "eps": 0.04
+    },
+    {
+     "start": "2024-04-01",
+     "end": "2024-06-30",
+     "revenue": 678134000,
+     "operating_income": 105339000,
+     "net_income": 134126000,
+     "eps": 0.06
+    },
+    {
+     "start": "2024-07-01",
+     "end": "2024-09-30",
+     "revenue": 725516000,
+     "operating_income": 113140000,
+     "net_income": 143525000,
+     "eps": 0.06
+    },
+    {
+     "start": "2024-10-01",
+     "end": "2024-12-31",
+     "revenue": 827519000,
+     "operating_income": 11043000,
+     "net_income": 79009000,
+     "eps": null
+    },
+    {
+     "start": "2025-01-01",
+     "end": "2025-03-31",
+     "revenue": 883855000,
+     "operating_income": 176048000,
+     "net_income": 214031000,
+     "eps": 0.08
+    },
+    {
+     "start": "2025-04-01",
+     "end": "2025-06-30",
+     "revenue": 1003697000,
+     "operating_income": 269317000,
+     "net_income": 326727000,
+     "eps": 0.13
+    },
+    {
+     "start": "2025-07-01",
+     "end": "2025-09-30",
+     "revenue": 1181092000,
+     "operating_income": 393256000,
+     "net_income": 475599000,
+     "eps": 0.18
+    },
+    {
+     "start": "2025-10-01",
+     "end": "2025-12-31",
+     "revenue": 1406802000,
+     "operating_income": 575394000,
+     "net_income": 608676000,
+     "eps": null
+    },
+    {
+     "start": "2026-01-01",
+     "end": "2026-03-31",
+     "revenue": 1632583000,
+     "operating_income": 753998000,
+     "net_income": 870527000,
+     "eps": 0.34
+    },
+    {
+     "start": "2026-04-01",
+     "end": "2026-06-30",
+     "revenue": 1935464000,
+     "operating_income": 912004000,
+     "net_income": 1061890000,
+     "eps": 0.41
+    },
+    {
+     "start": "2026-07-01",
+     "end": "2026-09-30",
+     "revenue": 2313411000,
+     "operating_income": 1084845000,
+     "net_income": 1128012000,
+     "eps": 0.44
+    }
+   ]
+  },
+  {
+   "symbol": "IONQ",
+   "name": "IonQ",
+   "quarters": [
+    {
+     "start": "2023-10-01",
+     "end": "2023-12-31",
+     "revenue": 6106000,
+     "operating_income": -54448000,
+     "net_income": -42133000,
+     "eps": null
+    },
+    {
+     "start": "2024-01-01",
+     "end": "2024-03-31",
+     "revenue": 7582000,
+     "operating_income": -52876000,
+     "net_income": -39592000,
+     "eps": -0.19
+    },
+    {
+     "start": "2024-04-01",
+     "end": "2024-06-30",
+     "revenue": 11381000,
+     "operating_income": -48941000,
+     "net_income": -37561000,
+     "eps": -0.18
+    },
+    {
+     "start": "2024-07-01",
+     "end": "2024-09-30",
+     "revenue": 12400000,
+     "operating_income": -53135000,
+     "net_income": -52496000,
+     "eps": -0.24
+    },
+    {
+     "start": "2024-10-01",
+     "end": "2024-12-31",
+     "revenue": 11710000,
+     "operating_income": -77503000,
+     "net_income": -202351000,
+     "eps": null
+    },
+    {
+     "start": "2025-01-01",
+     "end": "2025-03-31",
+     "revenue": 7566000,
+     "operating_income": -75679000,
+     "net_income": -32252000,
+     "eps": -0.14
+    },
+    {
+     "start": "2025-04-01",
+     "end": "2025-06-30",
+     "revenue": 20694000,
+     "operating_income": -160592000,
+     "net_income": -176838000,
+     "eps": -0.7
+    },
+    {
+     "start": "2025-07-01",
+     "end": "2025-09-30",
+     "revenue": 39866000,
+     "operating_income": -168813000,
+     "net_income": -1054955000,
+     "eps": -3.58
+    },
+    {
+     "start": "2025-10-01",
+     "end": "2025-12-31",
+     "revenue": 61890000,
+     "operating_income": -228631000,
+     "net_income": 754045000,
+     "eps": null
+    },
+    {
+     "start": "2026-01-01",
+     "end": "2026-03-31",
+     "revenue": 64668000,
+     "operating_income": -271507000,
+     "net_income": 805360000,
+     "eps": 2.07
+    },
+    {
+     "start": "2026-04-01",
+     "end": "2026-06-30",
+     "revenue": 80050000,
+     "operating_income": -337243000,
+     "net_income": -1867742000,
+     "eps": -5.08
+    },
+    {
+     "start": "2026-07-01",
+     "end": "2026-09-30",
+     "revenue": 173831000,
+     "operating_income": -433075000,
+     "net_income": 563957000,
+     "eps": 1.35
+    }
+   ]
+  },
+  {
+   "symbol": "ANT",
+   "name": "Anthropic",
+   "quarters": []
+  }
+ ]
+}
