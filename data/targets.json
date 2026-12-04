@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04 13:06",
+ "updated": "2026-12-04 14:26",
  "companies": [
   {
    "symbol": "TSLA",
@@ -13,7 +13,9 @@
    },
    "consensus_err": "",
    "analysts": [],
-   "analysts_err": "HTTP 402: Restricted Endpoint: This endpoint is not available under your current subscription. You can subscribe to the TipRanks data boost on via your Dashboard: https://site.financialmodelingprep.com/developer/docs/dashboard?tab=addOns"
+   "analysts_err": "HTTP 402: Restricted Endpoint: This endpoint is not available under your current subscription. You can subscribe to the TipRanks data boost on via your Dashboard: https://site.financialmodelingprep.com/developer/docs/dashboard?tab=addOns",
+   "av_target": null,
+   "top": null
   },
   {
    "symbol": "SPCX",
@@ -21,7 +23,9 @@
    "consensus": null,
    "consensus_err": "HTTP 402: Premium Query Parameter: 'Special Endpoint : This value set for 'symbol' is not available under your current subscription please visit our subscription page to upgrade your plan at https://financialmodelingprep.com/",
    "analysts": [],
-   "analysts_err": "HTTP 402: Restricted Endpoint: This endpoint is not available under your current subscription. You can subscribe to the TipRanks data boost on via your Dashboard: https://site.financialmodelingprep.com/developer/docs/dashboard?tab=addOns"
+   "analysts_err": "HTTP 402: Restricted Endpoint: This endpoint is not available under your current subscription. You can subscribe to the TipRanks data boost on via your Dashboard: https://site.financialmodelingprep.com/developer/docs/dashboard?tab=addOns",
+   "av_target": null,
+   "top": null
   },
   {
    "symbol": "NVDA",
@@ -35,7 +39,9 @@
    },
    "consensus_err": "",
    "analysts": [],
-   "analysts_err": "HTTP 402: Restricted Endpoint: This endpoint is not available under your current subscription. You can subscribe to the TipRanks data boost on via your Dashboard: https://site.financialmodelingprep.com/developer/docs/dashboard?tab=addOns"
+   "analysts_err": "HTTP 402: Restricted Endpoint: This endpoint is not available under your current subscription. You can subscribe to the TipRanks data boost on via your Dashboard: https://site.financialmodelingprep.com/developer/docs/dashboard?tab=addOns",
+   "av_target": null,
+   "top": null
   },
   {
    "symbol": "PLTR",
@@ -49,7 +55,9 @@
    },
    "consensus_err": "",
    "analysts": [],
-   "analysts_err": "HTTP 402: Restricted Endpoint: This endpoint is not available under your current subscription. You can subscribe to the TipRanks data boost on via your Dashboard: https://site.financialmodelingprep.com/developer/docs/dashboard?tab=addOns"
+   "analysts_err": "HTTP 402: Restricted Endpoint: This endpoint is not available under your current subscription. You can subscribe to the TipRanks data boost on via your Dashboard: https://site.financialmodelingprep.com/developer/docs/dashboard?tab=addOns",
+   "av_target": null,
+   "top": null
   },
   {
    "symbol": "IONQ",
@@ -57,7 +65,9 @@
    "consensus": null,
    "consensus_err": "HTTP 402: Premium Query Parameter: 'Special Endpoint : This value set for 'symbol' is not available under your current subscription please visit our subscription page to upgrade your plan at https://financialmodelingprep.com/",
    "analysts": [],
-   "analysts_err": "HTTP 402: Restricted Endpoint: This endpoint is not available under your current subscription. You can subscribe to the TipRanks data boost on via your Dashboard: https://site.financialmodelingprep.com/developer/docs/dashboard?tab=addOns"
+   "analysts_err": "HTTP 402: Restricted Endpoint: This endpoint is not available under your current subscription. You can subscribe to the TipRanks data boost on via your Dashboard: https://site.financialmodelingprep.com/developer/docs/dashboard?tab=addOns",
+   "av_target": null,
+   "top": null
   },
   {
    "symbol": "ANT",
@@ -65,7 +75,9 @@
    "consensus": null,
    "consensus_err": "HTTP 402: Premium Query Parameter: 'Special Endpoint : This value set for 'symbol' is not available under your current subscription please visit our subscription page to upgrade your plan at https://financialmodelingprep.com/",
    "analysts": [],
-   "analysts_err": "HTTP 402: Restricted Endpoint: This endpoint is not available under your current subscription. You can subscribe to the TipRanks data boost on via your Dashboard: https://site.financialmodelingprep.com/developer/docs/dashboard?tab=addOns"
+   "analysts_err": "HTTP 402: Restricted Endpoint: This endpoint is not available under your current subscription. You can subscribe to the TipRanks data boost on via your Dashboard: https://site.financialmodelingprep.com/developer/docs/dashboard?tab=addOns",
+   "av_target": null,
+   "top": null
   }
  ]
 }

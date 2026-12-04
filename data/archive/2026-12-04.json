@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04 13:06",
+  "updated": "2026-12-04 14:25",
   "briefing": [
     "관심종목 6개 중 상승 3개, 하락 3개입니다.",
     "가장 많이 오른 종목은 IonQ(+20.32%)입니다.",
@@ -16,6 +16,12 @@
       "price": 424.76,
       "news": [
         {
+          "title": "테슬라·스페이스X 합병 추진에 기업가치 논쟁…주식 교환 비율 최대 변수",
+          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5zTlE5d3ZrcHkyUXVHOUpELVQyX1dEMk1Nak9meXpoNlBJNFBzdXpjcFkwbjBqU2gyUllJT2xUUEgwTE5mSzI2MmJaMmp4b0ZobzRad0taVkloNU1ZQkhJU3J3d0pxVGc?oc=5",
+          "source": "제민일보",
+          "date": "12/04 13:32"
+        },
+        {
           "title": "테슬라 스페이스X 합병, 서학개미 전략은?",
           "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPTk9OMmtaV05GQmtjWktkQ25NUlZWaVVnaDh4SFliWjhZa3NxNElvZ19CUk9uQ0I1UWJWWnRVNXJRY09OVF95cW4yNldaaEJUekRUTk9qUlRERkJ5Vjg4Rm1zN08tNmtkMVVrYnM3U3VCei1oallQM0hCYVFYN0JrX29WaTNNVkgzb3R3?oc=5",
           "source": "조선일보",
@@ -26,12 +32,6 @@
           "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNTGlxWFYtQ3F3ZXJsYXFUeFdoMEl0SHJ1TlZMa1Z3NV9NTmZHVmpMRFZZY0hPc2ljMEsyNU00SVh0eDZhN0wtWWpyWVJObllQX3ZFNUUzOWhZaXZ3aDJOMWR3TTFhd1oxRnROV0tRWTlhRGhzX1BpQ1dPTGtIV0tBRmdfTno?oc=5",
           "source": "Mitrade",
           "date": "11/30 17:00"
-        },
-        {
-          "title": "\"테슬라·스페이스X, 성탄절 합병 발표 목표\"…테슬라 \"합의 안 돼\"",
-          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1JXzBON0lyd1d1UU55dzRXQTVQak9qenhNNEFEU3NNNmJCaHQwa1dnTklMWFJqcWVzMDh4UXltWjZpU1pPb1B2NVFZOC1TZ1E1aHhIZVdLM1ZnbVBJTWZxNQ?oc=5",
-          "source": "뉴시스",
-          "date": "12/04 10:06"
         }
       ],
       "change": 0.17,
@@ -71,22 +71,22 @@
       "price": 138.74,
       "news": [
         {
-          "title": "테슬라 스페이스X 합병, 서학개미 전략은?",
-          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPTk9OMmtaV05GQmtjWktkQ25NUlZWaVVnaDh4SFliWjhZa3NxNElvZ19CUk9uQ0I1UWJWWnRVNXJRY09OVF95cW4yNldaaEJUekRUTk9qUlRERkJ5Vjg4Rm1zN08tNmtkMVVrYnM3U3VCei1oallQM0hCYVFYN0JrX29WaTNNVkgzb3R3?oc=5",
-          "source": "조선일보",
-          "date": "12/02 08:52"
-        },
-        {
           "title": "테슬라·스페이스X 합병 가시화…투자자가 주목할 세 가지는",
           "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5ENkxOQWNkTzM4OURSWHhFUWVUZXlnOWZtaW1ueHd4N1MyLVdtTG9rVHZFRThoRnp4OG9USExUSVkyNEZuTFhHN1VpZGxvdVB3SDlTLXdNRWNLUm4zU0RTaTEzeTJ3eWV6TnpmVElwNWg?oc=5",
           "source": "연합인포맥스",
           "date": "12/01 07:46"
         },
         {
-          "title": "테슬라·스페이스X, 주가 동반상승…'합병설' 호재로",
-          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5KVERUV1h2Tl91ZG5qbVk0d3FLbGdLQmstT1o3RDQtVU9WUkI1RENlUjk0ODVCSGFVaHplLVNoZ1Y5cEVFVHQ1YlVrLVJ2STVSVjRyQzZB?oc=5",
-          "source": "지디넷코리아",
-          "date": "12/01 08:58"
+          "title": "테슬라 스페이스X 합병, 서학개미 전략은?",
+          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPTk9OMmtaV05GQmtjWktkQ25NUlZWaVVnaDh4SFliWjhZa3NxNElvZ19CUk9uQ0I1UWJWWnRVNXJRY09OVF95cW4yNldaaEJUekRUTk9qUlRERkJ5Vjg4Rm1zN08tNmtkMVVrYnM3U3VCei1oallQM0hCYVFYN0JrX29WaTNNVkgzb3R3?oc=5",
+          "source": "조선일보",
+          "date": "12/02 08:52"
+        },
+        {
+          "title": "테슬라·스페이스X 합병 추진에 기업가치 논쟁…주식 교환 비율 최대 변수",
+          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5zTlE5d3ZrcHkyUXVHOUpELVQyX1dEMk1Nak9meXpoNlBJNFBzdXpjcFkwbjBqU2gyUllJT2xUUEgwTE5mSzI2MmJaMmp4b0ZobzRad0taVkloNU1ZQkhJU3J3d0pxVGc?oc=5",
+          "source": "제민일보",
+          "date": "12/04 13:32"
         }
       ],
       "change": -1.13,
@@ -132,16 +132,16 @@
           "date": "12/04 07:59"
         },
         {
-          "title": "엔비디아, ‘인력 유출’ 우려에 주식 보상 시기 앞당겨",
-          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBpN2xSdDFTVkFxMFRHVWVERmZ0S2pENGlVOHVCTE13eGhvZFRWMkhjWXFZblExYWo5MDh4Q09iT2lpUWxxbmNqd2o2b3NpV0YzV0UtT3lSMkxoWWs?oc=5",
-          "source": "KBS 뉴스",
-          "date": "12/04 10:36"
+          "title": "'인재이탈 막아라' 엔비디아, 주가 급락에 직원 특별주식 지급",
+          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1ROENoa1k2aVdzbWtWa0lCVC1RYzZCb1dJX1VGZW1mdUFoZUs3RUdCdU5xYU85Qml3UnNnX0ZHbGZUZ1hsaTR3TVNGUlRnMGRucExGWVgzNzNpZHd4RWlvdjMycXNRdnB00gFuQVVfeXFMTkNncEpwcy1QTGdISWRZckY0aTM5V3p5cXJZOVhfMWdWOElVV3U0RFpnYkVic1pvcjhUMDRUNjkwTVdSNmtHTVRtOFNtNmhCU0RidVlack1VMVZ1by1OTE9tS1BSLXd0YUY1QmpxOHc?oc=5",
+          "source": "머니투데이",
+          "date": "12/04 14:20"
         },
         {
-          "title": "엔비디아 주가, 오늘 개장 전 하락하는 이유는?",
-          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1ualpqY0VoNXlZbnZvcmQxS2ZUQk94TlVkaDZxT01sOHVsNzNTOFh0LUxnRnZ5MUl3SGlxZUVUd1BNS2lHWjdnbXBFMTlwanNvN21vQlpFcWxqbnQwaXczcjU3enJmSXlUZE95UnhnVDI5OC1HMUpZ?oc=5",
-          "source": "Investing.com 한국어",
-          "date": "12/03 20:07"
+          "title": "청문회로 변죽 울린 엔비디아 주가…무슨 말에 투자자 반응했나",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBhM3ZVeU9xRDNNc2pINmVHeFprRG1jN3RYUHJ0VkNHR3NkdlU1Q2tQb1pXVWcxRzBfckp2QVp2LVpxN1VLQ18tUFVzWUpUY1VBMEhmWjIwNDVZTzNjZmZ0SHJFQTdjM2RrTGNXc3otZXg?oc=5",
+          "source": "연합인포맥스",
+          "date": "12/04 04:48"
         }
       ],
       "change": -1.15,
@@ -349,10 +349,10 @@
           "date": "12/04 09:08"
         },
         {
-          "title": "잠들지 않는 미국 증시…국내서도 24시간 거래 열린다",
-          "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE0xUkF5SFIzV21ka0kwUi1GQ1k3aVBFS0w3bU94WW5zNDBUVjRmYlk4dXdCUllyeGNIOEZhaXhRVGlaNHVNa044MC0zUDlqdGFzdVB0dWxHWW93OUZacDE2dnRR?oc=5",
-          "source": "이코노미스트",
-          "date": "12/03 16:38"
+          "title": "미국증시 장중..마이크론·AMD·앤트로픽·사이버보안주 '껑충'",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE93Zk9iMlVBUE1XYzlGOEhaelFkZThyeVB5NktmZnFXN095RzRJeGY1ZWd6ZlBVQ1ZLQk9hbEctd3FVVXBGTWVGdzIwdHZBY0tORU1CcENIcGxKWXdBNjVLT0NXSlVueHQ3ancxSWVlbjDSAXNBVV95cUxNcHRUb2lMVkhnaUM0MnVPRGJJa3pnZGx3SDUwamlQdHZnc29pS0JuX1ZmQkF4LXlObGN5MG10REQyWkh4bU9JTzZJWWlUVVQ4MU9MVlh1QmJtQmJxbVVxVkZ6QXQ0Y2FnOHMxall4LWV2R1hV?oc=5",
+          "source": "초이스경제",
+          "date": "12/04 05:40"
         }
       ]
     },
