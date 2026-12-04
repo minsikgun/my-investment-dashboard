@@ -441,6 +441,51 @@ def fetch_consensus(symbol):
     return out
 
 
+# ---------- 향후 예상치 (Alpha Vantage, 무료 키: GitHub 비밀값 ALPHAVANTAGE_API_KEY) ----------
+AV_KEY = os.environ.get("ALPHAVANTAGE_API_KEY", "").strip()
+
+
+def fetch_estimates(symbol):
+    """분기·연간 예상 EPS·매출(애널리스트 컨센서스). 무료 플랜은 하루 호출 수가 적어 종목당 1회만 호출합니다."""
+    url = ("https://www.alphavantage.co/query?function=EARNINGS_ESTIMATES&symbol="
+           + urllib.parse.quote(symbol) + "&apikey=" + AV_KEY)
+    data = json.loads(get(url))
+    if "estimates" not in data:
+        # 한도 초과·오류 시 {"Information": "..."} 형태로 옵니다(키 값은 기록하지 않음)
+        msg = data.get("Information") or data.get("Note") or data.get("Error Message") or str(list(data))[:120]
+        raise RuntimeError(msg[:200])
+    return data["estimates"]
+
+
+def build_estimates(cfg):
+    """data/estimates.json 저장. 실패한 종목은 예전 값을 유지합니다."""
+    if not AV_KEY:
+        print("[예상치] ALPHAVANTAGE_API_KEY 비밀값이 없어 건너뜁니다.")
+        return
+    path = ROOT / "data" / "estimates.json"
+    try:
+        prev = {c["symbol"]: c for c in json.loads(path.read_text(encoding="utf-8"))["companies"]}
+    except Exception:
+        prev = {}
+    companies = []
+    for s in cfg["stocks"]:
+        item = {"symbol": s["symbol"], "name": s["name"], "estimates": [], "error": ""}
+        try:
+            item["estimates"] = fetch_estimates(s["symbol"])
+        except Exception as e:
+            item["error"] = str(e)
+            print(f"[예상치 실패] {s['symbol']}: {e}")
+            old = prev.get(s["symbol"], {})
+            if old.get("estimates"):
+                item["estimates"], item["stale"] = old["estimates"], True
+        companies.append(item)
+        print(f"예상치: {s['name']} ({len(item['estimates'])}개 기간)")
+        time.sleep(2)   # 무료 플랜 초당 호출 제한 여유
+    out = {"updated": datetime.now(KST).strftime("%Y-%m-%d %H:%M"), "companies": companies}
+    path.write_text(json.dumps(out, ensure_ascii=False, indent=1), encoding="utf-8")
+    print("저장:", path)
+
+
 def build_research(cfg):
     """3단계 결과를 data/research.json으로 저장합니다."""
     filings = {}
@@ -587,6 +632,7 @@ def main():
     save_archive(out)
     build_research(cfg)
     build_financials(cfg)
+    build_estimates(cfg)
 
 
 def save_archive(out):
