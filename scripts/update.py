@@ -576,7 +576,9 @@ def build_targets(cfg):
         old = prev.get(sym, {})
         # FMP 무료 목록에 없는 종목: Alpha Vantage 회사 개요의 평균 목표가(1개)로 대신
         item["av_target"] = None
-        if not item["consensus"] and AV_KEY:
+        # Alpha Vantage 회사 개요(OVERVIEW)는 무료 키에서 유료 기능으로 바뀌어 호출하지 않음 (2026-12-04 확인)
+        # 유료 키로 바꾸면 AV_OVERVIEW=1 환경 변수로 다시 켤 수 있음
+        if not item["consensus"] and AV_KEY and os.environ.get("AV_OVERVIEW") == "1":
             try:
                 ov = json.loads(get("https://www.alphavantage.co/query?function=OVERVIEW&symbol="
                                     + urllib.parse.quote(sym) + "&apikey=" + AV_KEY))
