@@ -151,7 +151,7 @@ h3.sub { margin-top: 18px; color: #93c5fd; font-size: 15px; }
 .rec-bar span:first-child { border-radius: 4px 0 0 4px; }
 .rec-bar span:last-child { border-radius: 0 4px 4px 0; }
 .rec-sum { margin-top: 12px; font-size: 14px; color: #cbd5e1; }
-.pt-wrap { position: relative; height: 92px; margin: 26px 8px 6px; }
+.pt-wrap { position: relative; height: 92px; margin: 14px 8px 6px; }
 .pt-track { position: absolute; top: 38px; left: 0; right: 0; height: 8px; border-radius: 4px; background: #22324b; }
 .pt-range { position: absolute; top: 38px; height: 8px; border-radius: 4px; background: #338ced; opacity: 0.55; }
 .pt-mark { position: absolute; top: 28px; width: 2px; height: 28px; transform: translateX(-1px); }
@@ -344,7 +344,10 @@ footer {
         <div class="box" id="con-pt-box">
           <h2>목표주가</h2>
           <span class="meta" id="con-pt-sub"></span>
+          <h3 class="sub">전체 애널리스트</h3>
           <div id="con-pt"></div>
+          <h3 class="sub">Top 애널리스트 (TipRanks 별 5개)</h3>
+          <div id="con-pt-top"></div>
         </div>
       </div>
       <div class="box" id="con-ch-box">
@@ -352,7 +355,8 @@ footer {
         <span class="meta">최근 6개월 · 증권사별 투자의견 변경 기록</span>
         <div class="table-wrap"><table class="filings" id="con-changes"></table></div>
       </div>
-      <p class="meta" style="padding: 0 4px; line-height: 1.7;">자료: Finnhub (애널리스트 집계 데이터). 현재 무료 플랜에서는 투자의견 분포만 제공되며, 목표주가 · 등급 변경 기록은 데이터가 생기면 자동으로 표시됩니다.
+      <p class="meta" style="padding: 0 4px; line-height: 1.7;">자료: 투자의견 분포 Finnhub · 목표주가 FMP(전체 애널리스트), FMP 무료 목록에 없는 종목은 Alpha Vantage 평균 목표가.
+        Top 애널리스트(별 5개) 목표주가는 FMP의 TipRanks 유료 데이터가 있으면 자동으로 표시됩니다. 등급 변경 기록은 데이터가 생기면 표시됩니다.
         투자 판단의 참고 자료이며, 투자 권유가 아닙니다.</p>
     </div>
   </section>
@@ -1101,12 +1105,14 @@ const ACTION_KO = { up: ["상향", "act-up"], down: ["하향", "act-down"], init
 function renderCon() {
   document.querySelectorAll("#con-picker button").forEach((b) => b.classList.toggle("on", b.dataset.s === con.symbol));
   const c = con.research.companies.find((x) => x.symbol === con.symbol) || {};
-  const k = c.consensus;
-  const hasAny = k && (k.recommendation.length || k.price_target || k.changes.length);
+  const k = c.consensus || { recommendation: [], price_target: null, changes: [] };
+  const tg = (con.targets?.companies || []).find((x) => x.symbol === con.symbol);
+  const hasTarget = !!(tg && (tg.consensus || tg.av_target));
+  const hasAny = c.consensus && (k.recommendation.length || k.changes.length) || hasTarget;
   $("con-empty").style.display = hasAny ? "none" : "block";
   $("con-body").style.display = hasAny ? "block" : "none";
   if (!hasAny) {
-    $("con-empty").innerHTML = k
+    $("con-empty").innerHTML = c.consensus
       ? `<p class="status">${esc(c.name)}의 애널리스트 집계 데이터가 아직 없습니다${c.symbol === "ANT" || c.symbol === "SPCX" ? " (상장한 지 얼마 안 되어 커버리지가 적을 수 있습니다)" : ""}.</p>`
       : `<p class="status">애널리스트 컨센서스는 Finnhub API 키를 등록하면 표시됩니다.</p>
          <p class="meta">저장소 Settings → Secrets and variables → Actions에 <b>FINNHUB_API_KEY</b>를 등록한 뒤, 다음 자동 업데이트부터 채워집니다.</p>`;
@@ -1114,8 +1120,8 @@ function renderCon() {
   }
 
   // 데이터가 없는 칸은 숨김 (생기면 자동 표시)
-  $("con-pt-box").style.display = k.price_target ? "" : "none";
-  $("con-top").classList.toggle("single", !k.price_target);
+  $("con-pt-box").style.display = hasTarget ? "" : "none";
+  $("con-top").classList.toggle("single", !hasTarget);
   $("con-ch-box").style.display = k.changes.length ? "" : "none";
   $("con-rec-sub").textContent = `월별 애널리스트 수 · 최근 ${k.recommendation.length}개월`;
 
@@ -1133,34 +1139,60 @@ function renderCon() {
       보유 ${r.hold || 0}명 · 매도 ${(r.sell || 0) + (r.strongSell || 0)}명</p>` : "";
   })() : `<p class="status">무료 플랜에서 제공되지 않거나 데이터가 없습니다.</p>`;
 
-  // 목표주가 범위 + 현재가
-  const pt = k.price_target;
+  // 목표주가: 전체 애널리스트(FMP 최저·중간·최고, 없으면 Alpha Vantage 평균) + Top 애널리스트(별 5개)
+  const t = (con.targets?.companies || []).find((x) => x.symbol === con.symbol);
   const stock = (con.market?.stocks || []).find((x) => x.symbol === con.symbol);
   const price = stock?.price;
-  if (pt) {
-    $("con-pt-sub").textContent = `애널리스트 목표주가 · 기준일 ${(pt.lastUpdated || "").slice(0, 10)}`;
-    const lo = Math.min(pt.targetLow, price ?? pt.targetLow), hi = Math.max(pt.targetHigh, price ?? pt.targetHigh);
-    const pad = (hi - lo) * 0.06 || 1, a = lo - pad, b = hi + pad;
+  const up = (v) => price && v ? (v / price - 1) * 100 : null;
+  const upTxt = (v) => { const u = up(v); return u == null ? "–" : `<span class="${dirClass(u)}">${pct(u)}</span>`; };
+  // 전체 · Top 두 막대를 같은 눈금으로 그려 바로 비교되게 함
+  const cs0 = t?.consensus, top0 = t?.top && t.top.count > 0 ? t.top : null;
+  const allV = [price, cs0?.targetLow, cs0?.targetHigh, top0?.low, top0?.high].filter((v) => v != null);
+  const rangeBlock = (lo, med, hi, mean, extra = "") => {
+    const a0 = Math.min(lo, ...allV), b0 = Math.max(hi, ...allV);
+    const pad = (b0 - a0) * 0.06 || 1, a = a0 - pad, b = b0 + pad;
     const X = (v) => ((v - a) / (b - a) * 100).toFixed(2) + "%";
-    const up = price ? (pt.targetMean / price - 1) * 100 : null;
-    $("con-pt").innerHTML = `
+    return `
       <div class="pt-wrap">
         <div class="pt-track"></div>
-        <div class="pt-range" style="left:${X(pt.targetLow)};width:calc(${X(pt.targetHigh)} - ${X(pt.targetLow)})"></div>
-        <div class="pt-mark" style="left:${X(pt.targetMean)};background:#e5e7eb"></div>
-        <div class="pt-label" style="left:${X(pt.targetMean)};top:0">평균 $${pt.targetMean.toFixed(2)}</div>
+        <div class="pt-range" style="left:${X(lo)};width:calc(${X(hi)} - ${X(lo)})"></div>
+        <div class="pt-mark" style="left:${X(med)};background:#e5e7eb"></div>
+        <div class="pt-label" style="left:${X(med)};top:0">중간 $${med.toFixed(2)}</div>
         ${price ? `<div class="pt-mark" style="left:${X(price)};background:#fbbf24"></div>
         <div class="pt-label" style="left:${X(price)};top:62px;color:#fbbf24">현재가 $${price.toFixed(2)}</div>` : ""}
       </div>
       <div class="pt-stats">
-        <div class="stat"><span class="k">최저 목표가</span><span class="v">$${pt.targetLow.toFixed(2)}</span></div>
-        <div class="stat"><span class="k">평균 목표가</span><span class="v">$${pt.targetMean.toFixed(2)}</span></div>
-        <div class="stat"><span class="k">최고 목표가</span><span class="v">$${pt.targetHigh.toFixed(2)}</span></div>
-        <div class="stat"><span class="k">평균 대비 상승여력</span><span class="v ${up == null ? "flat" : dirClass(up)}">${up == null ? "–" : pct(up)}</span></div>
-      </div>`;
+        <div class="stat"><span class="k">최저 목표가</span><span class="v">$${lo.toFixed(2)}</span></div>
+        <div class="stat"><span class="k">중간 목표가</span><span class="v">$${med.toFixed(2)}</span></div>
+        <div class="stat"><span class="k">최고 목표가</span><span class="v">$${hi.toFixed(2)}</span></div>
+        <div class="stat"><span class="k">중간 대비 상승여력</span><span class="v">${upTxt(med)}</span></div>
+      </div>
+      <p class="meta" style="margin-top:8px">평균 목표가 $${mean.toFixed(2)} (상승여력 ${upTxt(mean)})${extra}</p>`;
+  };
+  const cs = t?.consensus;
+  if (cs && cs.targetLow != null) {
+    $("con-pt-sub").textContent = `현재가 $${price ? price.toFixed(2) : "–"} 기준 상승여력` + (t.stale ? " · 오늘은 새로 받지 못해 이전 값" : "");
+    $("con-pt").innerHTML = rangeBlock(cs.targetLow, cs.targetMedian ?? cs.targetConsensus, cs.targetHigh, cs.targetConsensus);
+  } else if (t?.av_target) {
+    $("con-pt-sub").textContent = `현재가 $${price ? price.toFixed(2) : "–"} 기준 상승여력`;
+    $("con-pt").innerHTML = `
+      <div class="pt-stats" style="margin-top:12px">
+        <div class="stat"><span class="k">평균 목표가</span><span class="v">$${t.av_target.toFixed(2)}</span></div>
+        <div class="stat"><span class="k">평균 대비 상승여력</span><span class="v">${upTxt(t.av_target)}</span></div>
+      </div>
+      <p class="meta" style="margin-top:8px">이 종목은 무료 데이터에서 최저 · 중간 · 최고 목표가를 제공하지 않아 평균만 표시합니다 (Alpha Vantage).</p>`;
   } else {
     $("con-pt-sub").textContent = "";
-    $("con-pt").innerHTML = `<p class="status">목표주가 데이터는 Finnhub 무료 플랜에서 제공되지 않거나 아직 없습니다.</p>`;
+    $("con-pt").innerHTML = `<p class="status">목표주가 데이터가 아직 없습니다.</p>`;
+  }
+  const top = t?.top, tipLink = `https://www.tipranks.com/stocks/${encodeURIComponent(con.symbol.toLowerCase())}/forecast`;
+  if (top && top.count > 0) {
+    $("con-pt-top").innerHTML = rangeBlock(top.low, top.median, top.high, top.mean,
+      ` · 별 ${top.min_stars}개 애널리스트 ${top.count}명${top.count < 3 ? ' <span class="warn">※ 3명 미만이라 참고만</span>' : ""}`);
+  } else {
+    $("con-pt-top").innerHTML = `<p class="meta" style="line-height:1.7">
+      ${top && top.count === 0 ? "최근 의견을 낸 별 5개 애널리스트가 없습니다." : "별점 기준 목표주가는 FMP의 TipRanks 유료 데이터가 필요해 아직 표시되지 않습니다."}<br>
+      <a class="open" href="${tipLink}" target="_blank" rel="noopener">TipRanks에서 ${esc(con.symbol)} Top 애널리스트 의견 보기 ↗</a></p>`;
   }
 
   // 최근 등급 변경
@@ -1177,6 +1209,7 @@ async function initCon() {
   try {
     con.research = await fetch("data/research.json?t=" + Date.now()).then((r) => r.json());
     con.market = await fetch("data/market.json?t=" + Date.now()).then((r) => r.json()).catch(() => null);
+    con.targets = await fetch("data/targets.json?t=" + Date.now()).then((r) => r.ok ? r.json() : null).catch(() => null);
   } catch (e) { $("con-empty").style.display = "block"; $("con-body").style.display = "none";
     $("con-empty").innerHTML = `<p class="status">데이터를 불러오지 못했습니다.</p>`; return; }
   $("con-updated").textContent = "업데이트 " + con.research.updated + " (한국시간)";

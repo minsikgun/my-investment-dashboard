@@ -14,6 +14,7 @@ My AI Investment Dashboard
 | `data/market.json` | 자동으로 만들어지는 최신 데이터 파일 (직접 수정 X) |
 | `data/financials.json` | 종목별 최근 12분기 매출·영업이익·순이익·EPS (SEC XBRL) |
 | `data/estimates.json` | 종목별 분기·연간 애널리스트 예상치 (Alpha Vantage, '계획') |
+| `data/targets.json` | 목표주가: 전체 애널리스트(FMP) 최저·중간·최고, 없으면 Alpha Vantage 평균 / Top 애널리스트(TipRanks, 유료 시) |
 | `data/research.json` | 종목별 SEC 공시 목록 + 목표주가 관련 뉴스 |
 | `data/history/` | 종목별 1년 주가 (`TSLA.json` 등, 차트용) |
 | `data/archive/` | 날짜별로 보관되는 브리핑 (`YYYY-MM-DD.json`, 목록은 `index.json`) |
@@ -33,3 +34,6 @@ SEC는 자동 수집 시 "이름 이메일" 형식의 연락처를 요구합니�
 
 ## Alpha Vantage API 키 (계획 대비 실적용)
 `ALPHAVANTAGE_API_KEY` 비밀값에 무료 키를 넣으면 분기·연간 예상 매출·EPS를 받아 '계획 대비 실적 · 향후 계획'에 표시합니다. 무료 플랜은 하루 25회 제한이라 수동 실행은 하루 3~4번 이내로 하세요.
+
+## FMP API 키 (목표주가용)
+`FMP_API_KEY` 비밀값에 무료 키를 넣으면 전체 애널리스트 목표주가(최저·중간·최고)를 받습니다. 무료는 정해진 종목 목록만 지원하며, Top 애널리스트(TipRanks 별 5개) 기준은 FMP의 'TipRanks data boost' 유료 추가 기능이 있으면 자동으로 채워집니다.

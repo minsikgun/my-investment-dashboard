@@ -480,9 +480,16 @@ def build_estimates(cfg):
         return
     path = ROOT / "data" / "estimates.json"
     try:
-        prev = {c["symbol"]: c for c in json.loads(path.read_text(encoding="utf-8"))["companies"]}
+        prev_all = json.loads(path.read_text(encoding="utf-8"))
+        prev = {c["symbol"]: c for c in prev_all["companies"]}
     except Exception:
-        prev = {}
+        prev_all, prev = {}, {}
+    # 예상치는 자주 바뀌지 않으므로, 오늘 이미 모든 종목을 받았으면 다시 받지 않음 (무료 하루 25회 한도 절약)
+    today = datetime.now(KST).strftime("%Y-%m-%d")
+    if (prev_all.get("updated", "")[:10] == today and prev
+            and all(c.get("estimates") and not c.get("error") for c in prev.values())):
+        print("[예상치] 오늘 이미 받아서 건너뜁니다.")
+        return
     companies = []
     for s in cfg["stocks"]:
         item = {"symbol": s["symbol"], "name": s["name"], "estimates": [], "error": ""}
@@ -519,6 +526,31 @@ def fmp(path, **params):
         return None, str(e).replace(FMP_KEY, "***")[:200]
 
 
+def top_analyst_targets(rows, min_stars=5):
+    """TipRanks 애널리스트별 목표주가 중 별점 min_stars 이상만 모아 최저·중간·최고·평균 계산.
+    (FMP TipRanks 유료 추가 기능이 있을 때만 데이터가 옴. 별점 항목 이름은 받아 본 뒤 맞출 예정이라 여러 이름을 시도)"""
+    if not rows:
+        return None
+    star_keys = [k for k in rows[0] if "star" in k.lower()]
+    pt_keys = [k for k in rows[0] if k.lower() in ("pricetarget", "price_target", "target", "pt", "adjustedpricetarget")]
+    if not star_keys or not pt_keys:
+        return {"error": "fields", "fields": list(rows[0].keys())[:40]}
+    vals = []
+    for r in rows:
+        try:
+            if float(r.get(star_keys[0]) or 0) >= min_stars and r.get(pt_keys[0]) not in (None, ""):
+                vals.append(float(r[pt_keys[0]]))
+        except (TypeError, ValueError):
+            continue
+    if not vals:
+        return {"count": 0}
+    vals.sort()
+    n = len(vals)
+    median = vals[n // 2] if n % 2 else (vals[n // 2 - 1] + vals[n // 2]) / 2
+    return {"count": n, "low": vals[0], "median": round(median, 2), "high": vals[-1],
+            "mean": round(sum(vals) / n, 2), "min_stars": min_stars}
+
+
 def build_targets(cfg):
     """전체 애널리스트 목표주가(컨센서스)와 TipRanks 기반 애널리스트별 목표주가를 data/targets.json에 저장."""
     if not FMP_KEY:
@@ -542,12 +574,29 @@ def build_targets(cfg):
         item["analysts_err"] = err or ("" if item["analysts"] else f"빈 응답: {str(data)[:200]}")
         time.sleep(0.5)
         old = prev.get(sym, {})
+        # FMP 무료 목록에 없는 종목: Alpha Vantage 회사 개요의 평균 목표가(1개)로 대신
+        item["av_target"] = None
+        if not item["consensus"] and AV_KEY:
+            try:
+                ov = json.loads(get("https://www.alphavantage.co/query?function=OVERVIEW&symbol="
+                                    + urllib.parse.quote(sym) + "&apikey=" + AV_KEY))
+                t = ov.get("AnalystTargetPrice")
+                if t not in (None, "", "None", "-"):
+                    item["av_target"] = float(t)
+                elif "Information" in ov or "Note" in ov:
+                    print(f"[평균 목표가] {sym}: {(ov.get('Information') or ov.get('Note'))[:100]}")
+            except Exception as e:
+                print(f"[평균 목표가 실패] {sym}: {e}")
+            time.sleep(2)
+            if item["av_target"] is None and old.get("av_target"):
+                item["av_target"] = old["av_target"]
+        item["top"] = top_analyst_targets(item["analysts"])
         if not item["consensus"] and old.get("consensus"):
             item["consensus"], item["stale"] = old["consensus"], True
         if not item["analysts"] and old.get("analysts"):
             item["analysts"], item["stale"] = old["analysts"], True
         companies.append(item)
-        print(f"목표주가: {s['name']} (컨센서스 {'O' if item['consensus'] else 'X'}, "
+        print(f"목표주가: {s['name']} (컨센서스 {'O' if item['consensus'] else 'X'}, 평균만 {item['av_target']}, "
               f"애널리스트별 {len(item['analysts'])}명) {item['consensus_err'][:60]} {item['analysts_err'][:60]}")
     out = {"updated": datetime.now(KST).strftime("%Y-%m-%d %H:%M"), "companies": companies}
     path.write_text(json.dumps(out, ensure_ascii=False, indent=1), encoding="utf-8")
