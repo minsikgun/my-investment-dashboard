@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04 10:14",
+ "updated": "2026-12-04 10:26",
  "companies": [
   {
    "symbol": "TSLA",
@@ -101,6 +101,40 @@
      "net_income": 787000000,
      "eps": 0.22
     }
+   ],
+   "annual": [
+    {
+     "start": "2022-01-01",
+     "end": "2022-12-31",
+     "revenue": 81462000000,
+     "operating_income": 13656000000,
+     "net_income": 12587000000,
+     "eps": 3.62
+    },
+    {
+     "start": "2023-01-01",
+     "end": "2023-12-31",
+     "revenue": 96773000000,
+     "operating_income": 8891000000,
+     "net_income": 14974000000,
+     "eps": 4.3
+    },
+    {
+     "start": "2024-01-01",
+     "end": "2024-12-31",
+     "revenue": 97690000000,
+     "operating_income": 7076000000,
+     "net_income": 7153000000,
+     "eps": 2.04
+    },
+    {
+     "start": "2025-01-01",
+     "end": "2025-12-31",
+     "revenue": 94827000000,
+     "operating_income": 4355000000,
+     "net_income": 3855000000,
+     "eps": 1.08
+    }
    ]
   },
   {
@@ -139,7 +173,8 @@
      "net_income": 4404000000,
      "eps": 0.35
     }
-   ]
+   ],
+   "annual": []
   },
   {
    "symbol": "NVDA",
@@ -240,6 +275,40 @@
      "operating_income": 63734000000,
      "net_income": 59688000000,
      "eps": 2.46
+    }
+   ],
+   "annual": [
+    {
+     "start": "2022-01-31",
+     "end": "2023-01-29",
+     "revenue": 26974000000,
+     "operating_income": 4224000000,
+     "net_income": 4368000000,
+     "eps": 0.17
+    },
+    {
+     "start": "2023-01-30",
+     "end": "2024-01-28",
+     "revenue": 60922000000,
+     "operating_income": 32972000000,
+     "net_income": 29760000000,
+     "eps": 1.19
+    },
+    {
+     "start": "2024-01-29",
+     "end": "2025-01-26",
+     "revenue": 130497000000,
+     "operating_income": 81453000000,
+     "net_income": 72880000000,
+     "eps": 2.94
+    },
+    {
+     "start": "2025-01-27",
+     "end": "2026-01-25",
+     "revenue": 215938000000,
+     "operating_income": 130387000000,
+     "net_income": 120067000000,
+     "eps": 4.9
     }
    ]
   },
@@ -343,6 +412,40 @@
      "net_income": 1128012000,
      "eps": 0.44
     }
+   ],
+   "annual": [
+    {
+     "start": "2022-01-01",
+     "end": "2022-12-31",
+     "revenue": 1905871000,
+     "operating_income": -161201000,
+     "net_income": -373705000,
+     "eps": -0.18
+    },
+    {
+     "start": "2023-01-01",
+     "end": "2023-12-31",
+     "revenue": 2225012000,
+     "operating_income": 119966000,
+     "net_income": 209825000,
+     "eps": 0.09
+    },
+    {
+     "start": "2024-01-01",
+     "end": "2024-12-31",
+     "revenue": 2865507000,
+     "operating_income": 310403000,
+     "net_income": 462190000,
+     "eps": 0.19
+    },
+    {
+     "start": "2025-01-01",
+     "end": "2025-12-31",
+     "revenue": 4475446000,
+     "operating_income": 1414015000,
+     "net_income": 1625033000,
+     "eps": 0.63
+    }
    ]
   },
   {
@@ -445,12 +548,47 @@
      "net_income": 563957000,
      "eps": 1.35
     }
+   ],
+   "annual": [
+    {
+     "start": "2022-01-01",
+     "end": "2022-12-31",
+     "revenue": 11131000,
+     "operating_income": -85746000,
+     "net_income": -49000000,
+     "eps": -0.25
+    },
+    {
+     "start": "2023-01-01",
+     "end": "2023-12-31",
+     "revenue": 22042000,
+     "operating_income": -157754000,
+     "net_income": -158000000,
+     "eps": -0.78
+    },
+    {
+     "start": "2024-01-01",
+     "end": "2024-12-31",
+     "revenue": 43073000,
+     "operating_income": -232455000,
+     "net_income": -332000000,
+     "eps": -1.56
+    },
+    {
+     "start": "2025-01-01",
+     "end": "2025-12-31",
+     "revenue": 130016000,
+     "operating_income": -633715000,
+     "net_income": -510000000,
+     "eps": -1.82
+    }
    ]
   },
   {
    "symbol": "ANT",
    "name": "Anthropic",
-   "quarters": []
+   "quarters": [],
+   "annual": []
   }
  ]
 }
