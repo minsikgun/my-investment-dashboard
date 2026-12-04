@@ -1,0 +1,71 @@
+{
+ "updated": "2026-12-04 13:06",
+ "companies": [
+  {
+   "symbol": "TSLA",
+   "name": "Tesla",
+   "consensus": {
+    "symbol": "TSLA",
+    "targetHigh": 840,
+    "targetLow": 359,
+    "targetConsensus": 453.47,
+    "targetMedian": 442
+   },
+   "consensus_err": "",
+   "analysts": [],
+   "analysts_err": "HTTP 402: Restricted Endpoint: This endpoint is not available under your current subscription. You can subscribe to the TipRanks data boost on via your Dashboard: https://site.financialmodelingprep.com/developer/docs/dashboard?tab=addOns"
+  },
+  {
+   "symbol": "SPCX",
+   "name": "SpaceX",
+   "consensus": null,
+   "consensus_err": "HTTP 402: Premium Query Parameter: 'Special Endpoint : This value set for 'symbol' is not available under your current subscription please visit our subscription page to upgrade your plan at https://financialmodelingprep.com/",
+   "analysts": [],
+   "analysts_err": "HTTP 402: Restricted Endpoint: This endpoint is not available under your current subscription. You can subscribe to the TipRanks data boost on via your Dashboard: https://site.financialmodelingprep.com/developer/docs/dashboard?tab=addOns"
+  },
+  {
+   "symbol": "NVDA",
+   "name": "NVIDIA",
+   "consensus": {
+    "symbol": "NVDA",
+    "targetHigh": 465,
+    "targetLow": 78,
+    "targetConsensus": 255.81,
+    "targetMedian": 230
+   },
+   "consensus_err": "",
+   "analysts": [],
+   "analysts_err": "HTTP 402: Restricted Endpoint: This endpoint is not available under your current subscription. You can subscribe to the TipRanks data boost on via your Dashboard: https://site.financialmodelingprep.com/developer/docs/dashboard?tab=addOns"
+  },
+  {
+   "symbol": "PLTR",
+   "name": "Palantir",
+   "consensus": {
+    "symbol": "PLTR",
+    "targetHigh": 262,
+    "targetLow": 80,
+    "targetConsensus": 224.35,
+    "targetMedian": 246.5
+   },
+   "consensus_err": "",
+   "analysts": [],
+   "analysts_err": "HTTP 402: Restricted Endpoint: This endpoint is not available under your current subscription. You can subscribe to the TipRanks data boost on via your Dashboard: https://site.financialmodelingprep.com/developer/docs/dashboard?tab=addOns"
+  },
+  {
+   "symbol": "IONQ",
+   "name": "IonQ",
+   "consensus": null,
+   "consensus_err": "HTTP 402: Premium Query Parameter: 'Special Endpoint : This value set for 'symbol' is not available under your current subscription please visit our subscription page to upgrade your plan at https://financialmodelingprep.com/",
+   "analysts": [],
+   "analysts_err": "HTTP 402: Restricted Endpoint: This endpoint is not available under your current subscription. You can subscribe to the TipRanks data boost on via your Dashboard: https://site.financialmodelingprep.com/developer/docs/dashboard?tab=addOns"
+  },
+  {
+   "symbol": "ANT",
+   "name": "Anthropic",
+   "consensus": null,
+   "consensus_err": "HTTP 402: Premium Query Parameter: 'Special Endpoint : This value set for 'symbol' is not available under your current subscription please visit our subscription page to upgrade your plan at https://financialmodelingprep.com/",
+   "analysts": [],
+   "analysts_err": "HTTP 402: Restricted Endpoint: This endpoint is not available under your current subscription. You can subscribe to the TipRanks data boost on via your Dashboard: https://site.financialmodelingprep.com/developer/docs/dashboard?tab=addOns"
+  }
+ ]
+}
