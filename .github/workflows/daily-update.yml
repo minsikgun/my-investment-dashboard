@@ -24,6 +24,7 @@ jobs:
           SEC_USER_AGENT: ${{ secrets.SEC_USER_AGENT }}   # SEC 공시용 "이름 이메일" (Settings → Secrets)
           FINNHUB_API_KEY: ${{ secrets.FINNHUB_API_KEY }} # 애널리스트 컨센서스용 (없으면 건너뜀)
           ALPHAVANTAGE_API_KEY: ${{ secrets.ALPHAVANTAGE_API_KEY }} # 향후 예상 매출·EPS용 (없으면 건너뜀)
+          FMP_API_KEY: ${{ secrets.FMP_API_KEY }}         # 목표주가(전체·Top 애널리스트)용 (없으면 건너뜀)
         run: python scripts/update.py
 
       - name: 바뀐 내용 저장(커밋)

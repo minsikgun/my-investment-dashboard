@@ -502,6 +502,58 @@ def build_estimates(cfg):
     print("저장:", path)
 
 
+# ---------- 목표주가 (FMP 무료 키: GitHub 비밀값 FMP_API_KEY) ----------
+FMP_KEY = os.environ.get("FMP_API_KEY", "").strip()
+
+
+def fmp(path, **params):
+    """FMP stable API 호출. 실패하면 (None, '상태코드 + 응답 앞부분')을 돌려줍니다(키는 기록 안 함)."""
+    params["apikey"] = FMP_KEY
+    url = "https://financialmodelingprep.com/stable/" + path + "?" + urllib.parse.urlencode(params)
+    try:
+        return json.loads(get(url)), ""
+    except urllib.error.HTTPError as e:
+        body = e.read()[:300].decode("utf-8", "replace").replace(FMP_KEY, "***")
+        return None, f"HTTP {e.code}: {body}"
+    except Exception as e:
+        return None, str(e).replace(FMP_KEY, "***")[:200]
+
+
+def build_targets(cfg):
+    """전체 애널리스트 목표주가(컨센서스)와 TipRanks 기반 애널리스트별 목표주가를 data/targets.json에 저장."""
+    if not FMP_KEY:
+        print("[목표주가] FMP_API_KEY 비밀값이 없어 건너뜁니다.")
+        return
+    path = ROOT / "data" / "targets.json"
+    try:
+        prev = {c["symbol"]: c for c in json.loads(path.read_text(encoding="utf-8"))["companies"]}
+    except Exception:
+        prev = {}
+    companies = []
+    for s in cfg["stocks"]:
+        sym = s["symbol"]
+        item = {"symbol": sym, "name": s["name"]}
+        data, err = fmp("price-target-consensus", symbol=sym)
+        item["consensus"] = data[0] if isinstance(data, list) and data else None
+        item["consensus_err"] = err or ("" if item["consensus"] else f"빈 응답: {str(data)[:120]}")
+        time.sleep(0.5)
+        data, err = fmp("tipranks-pit-symbol", symbol=sym)
+        item["analysts"] = data if isinstance(data, list) else []
+        item["analysts_err"] = err or ("" if item["analysts"] else f"빈 응답: {str(data)[:200]}")
+        time.sleep(0.5)
+        old = prev.get(sym, {})
+        if not item["consensus"] and old.get("consensus"):
+            item["consensus"], item["stale"] = old["consensus"], True
+        if not item["analysts"] and old.get("analysts"):
+            item["analysts"], item["stale"] = old["analysts"], True
+        companies.append(item)
+        print(f"목표주가: {s['name']} (컨센서스 {'O' if item['consensus'] else 'X'}, "
+              f"애널리스트별 {len(item['analysts'])}명) {item['consensus_err'][:60]} {item['analysts_err'][:60]}")
+    out = {"updated": datetime.now(KST).strftime("%Y-%m-%d %H:%M"), "companies": companies}
+    path.write_text(json.dumps(out, ensure_ascii=False, indent=1), encoding="utf-8")
+    print("저장:", path)
+
+
 def build_research(cfg):
     """3단계 결과를 data/research.json으로 저장합니다."""
     filings = {}
@@ -649,6 +701,7 @@ def main():
     build_research(cfg)
     build_financials(cfg)
     build_estimates(cfg)
+    build_targets(cfg)
 
 
 def save_archive(out):
