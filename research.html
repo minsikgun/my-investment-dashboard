@@ -905,16 +905,23 @@ function planColumnsY(c, e, price) {
   };
   const planFromQuarters = (fyEnd) => {
     const pq = e.q.filter((r) => inFY(r.end, fyEnd));
-    return pq.length === 4 ? { rev: pq.every((r) => r.rev != null) ? pq.reduce((s, r) => s + r.rev, 0) : null,
-                               eps: pq.every((r) => r.eps != null) ? pq.reduce((s, r) => s + r.eps, 0) : null,
-                               n: Math.min(...pq.map((r) => r.revN || 0)) } : { rev: null, eps: null, n: null };
+    if (pq.length !== 4) return { rev: null, eps: null, n: null };
+    // 한 분기만 다른 분기들의 4배 넘게 크면 주식분할 전 기준 값이 섞인 것으로 봄
+    const ev = pq.map((r) => r.eps).filter((v) => v != null && v > 0).sort((a, b) => a - b);
+    const med = ev.length >= 3 ? ev[Math.floor(ev.length / 2) - (ev.length % 2 ? 0 : 1)] : null;
+    const split = med != null && ev[ev.length - 1] / med > 4;
+    return { rev: pq.every((r) => r.rev != null) ? pq.reduce((s, r) => s + r.rev, 0) : null,
+             eps: pq.every((r) => r.eps != null) ? pq.reduce((s, r) => s + r.eps, 0) : null,
+             split, n: Math.min(...pq.map((r) => r.revN || 0)) };
   };
   const cur = fys[0], cols = [];
   // 지난 2개 회계연도: 계획(분기 계획 합) 대비 실적
   [2, 1].forEach((k) => {
     const end = yearBack(cur.end, k), p = planFromQuarters(end), a = actualYear(end), prev = actualYear(yearBack(cur.end, k + 1));
-    cols.push({ kind: "past", label: fyLabel(end), planRev: p.rev, actRev: a.rev, planEps: p.eps, actEps: a.eps,
-                growth: growth(a.rev, prev.rev), n: p.n, per: null, sumPlan: true });
+    // 주식분할 전 기준 예상치가 섞이면 계획 EPS가 몇 배로 튐 → 3배 이상 차이 나면 비교 불가로 처리
+    const splitIssue = p.split || (p.eps != null && a.eps != null && a.eps > 0 && p.eps > 0 && (p.eps / a.eps > 3 || a.eps / p.eps > 3));
+    cols.push({ kind: "past", label: fyLabel(end), planRev: p.rev, actRev: a.rev, planEps: splitIssue ? null : p.eps,
+                actEps: a.eps, epsNA: splitIssue, growth: growth(a.rev, prev.rev), n: p.n, per: null, sumPlan: true });
   });
   // 올해(진행 중): 연간 계획 + 누적 실적 → 진행률
   const lastFY = actualYear(yearBack(cur.end, 1));
@@ -960,7 +967,8 @@ function renderPlan(c) {
   body += tr("달성률", (x) => rateCell(x, x.actRev, x.planRev), "minor");
   body += tr("성장률 (전년 대비)", (x) => x.growth, "minor");
   body += grp("EPS (주당순이익)");
-  body += tr("계획", (x) => x.planEps == null ? "–" : eps(x.planEps) + (x.range ? `<br><span class="meta">${x.range}</span>` : ""));
+  body += tr("계획", (x) => x.epsNA ? `<span class="flat" title="주식분할 전후 기준이 섞여 비교할 수 없습니다">비교 불가</span>`
+    : x.planEps == null ? "–" : eps(x.planEps) + (x.range ? `<br><span class="meta">${x.range}</span>` : ""));
   body += tr("실적 *", (x) => actLabel(x, x.actEps, eps));
   body += tr("달성률 *", (x) => rateCell(x, x.actEps, x.planEps), "minor");
   if (planMode === "y") body += grp("밸류에이션") + tr("예상 PER (현재가 기준)", (x) => x.per ?? "–");
@@ -974,6 +982,7 @@ function renderPlan(c) {
   if (cols.some((x) => x.jump)) notes.push("⚠ 내년 매출 계획이 올해의 2.5배를 넘습니다. 합병 등 일회성 요인이 반영됐을 수 있어 주의가 필요합니다.");
   if (cols.some((x) => x.n != null && x.n < 3)) notes.push("※ 애널리스트 수가 3명 미만이라 신뢰도가 낮은 값입니다.");
   if (cols.some((x) => x.pending)) notes.push("'집계 전'은 이미 끝난 분기지만 SEC 분기 보고서(10-Q) 수치가 아직 반영되지 않은 경우입니다.");
+  if (cols.some((x) => x.epsNA)) notes.push("'비교 불가'는 주식분할 이전 기준 예상치가 섞여 계획과 실적의 EPS 기준이 맞지 않는 경우입니다.");
   if (e.stale) notes.push("오늘은 계획 데이터를 새로 받지 못해 이전 값을 표시합니다.");
   $("plan-note").innerHTML = notes.map(esc).join("<br>");
 }
