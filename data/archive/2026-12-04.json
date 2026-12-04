@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04 08:58",
+  "updated": "2026-12-04 09:26",
   "briefing": [
     "관심종목 6개 중 상승 3개, 하락 3개입니다.",
     "가장 많이 오른 종목은 IonQ(+20.32%)입니다.",
@@ -16,10 +16,10 @@
       "price": 424.76,
       "news": [
         {
-          "title": "[美특징주]테슬라, 스페이스X와 합병 합의 아직…시간외 주가↓",
-          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQSV93TkNUbTFfOW96bzBkTG9OUXFKUDBtVVdSYkc5VkQ0QXlhdDBfVjZvWXlrbHZvU0NyRXBsNldlS3ZjRjl3TzYxbHFPUVlGcDkxZlJRMkFGdjhCanVEZVhBSHdOaW5COUN2dVNfQUsyaVRzdVNwdHRBdC0wLWNMRg?oc=5",
-          "source": "이데일리",
-          "date": "12/04 08:11"
+          "title": "테슬라, 크리스마스 전 스페이스X와 합병 합의 추진 소식에 주가 강세",
+          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFA0ajd1Q0dnUmc1YVk4b05CVXBYQUxXQldIeWtWdU0tQkYyWmlma3EybkwxLWRRQmQweEZHaGtTWnZadHVtOU9xQlBPUWJ4V3BHcm1GOUM4alFqSVRRSjlEaGgxbm55RG15Mi10MFdIdU5HNTQ?oc=5",
+          "source": "마켓인",
+          "date": "12/04 01:57"
         },
         {
           "title": "테슬라 스페이스X 합병, 서학개미 전략은?",
@@ -138,10 +138,10 @@
           "date": "12/04 07:59"
         },
         {
-          "title": "젠슨 황 청문회에 뉴욕 증시 혼조 마감...엔비디아 주가 -0.76% 하락",
-          "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFB2aWVxaW5NNkpldGhxdlBYRHoyYWxJMnNLd1g4ME5oa1lGczZrajNLY0RYNGdIRHlrM1F5TEwxQl85aFN6SVNpQUUxUnF5YmRFdFVmSkt0al9fQTF4LWc?oc=5",
-          "source": "YTN",
-          "date": "12/04 06:39"
+          "title": "젠슨 황, 해임 발표 예측이 17%?…엔비디아 주가 변수 되나",
+          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFA0dWVZN1l3UXNTOEJ6QU1meFAzOGZ1RjVVWTFVTW5ITmFlR19nQnBBZ0RvaURoa3ZUcEV6YUZ0SVR6elZ0OGp3TkVPMUlpUEdsbjY5bUxfalZIeGJwWWszSHJBS2RzMmcxU1dHaDZ6dWRmaDg?oc=5",
+          "source": "마켓인",
+          "date": "12/03 16:49"
         }
       ],
       "change": -1.15,
@@ -181,16 +181,16 @@
       "price": 181.77,
       "news": [
         {
-          "title": "팔란티어 184달러, 매출 +96%인데 몸값은 엔비디아의 4배… 지금 새로 산다면, 들고 있다면 제 판정",
-          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOMVI1Q3E3Z3lvYWRuTVdoeW1ybnktVGkxRFhrbmluVDJ6TUJQaVFUWFZxbFFxM2R1RDJiVjYtaW1RNUVXYTVUNGxnX0VrVWpCam5ZVE50N1ctMnhRcVJJUWxlU2paYlFWNkhRbzhqdWgtS3V3ZjR4VlYwOWxaT1VhU01ueHV6RXF6THlydFRiSU9seW9U?oc=5",
-          "source": "네이버 프리미엄콘텐츠",
-          "date": "12/03 23:19"
-        },
-        {
           "title": "팔란티어 테크 주가, 오늘 상승하는 이유는?",
           "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFA4YWw5aW92aXBfWWR1Y055SjYxVXVocHpZV2d4RXFoQ2hBTGtxbHFGR25faV9HN1I1ZFp3aXdHUHRQbmJZUktuaVlNLUh0c2NNYm9UVGdqMmJVT1kwODBQejZHeUpKNjJEa0w0RDFtc05EOXJxYlI4?oc=5",
           "source": "Investing.com 한국어",
           "date": "12/01 23:33"
+        },
+        {
+          "title": "팔란티어 184달러, 매출 +96%인데 몸값은 엔비디아의 4배… 지금 새로 산다면, 들고 있다면 제 판정",
+          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOMVI1Q3E3Z3lvYWRuTVdoeW1ybnktVGkxRFhrbmluVDJ6TUJQaVFUWFZxbFFxM2R1RDJiVjYtaW1RNUVXYTVUNGxnX0VrVWpCam5ZVE50N1ctMnhRcVJJUWxlU2paYlFWNkhRbzhqdWgtS3V3ZjR4VlYwOWxaT1VhU01ueHV6RXF6THlydFRiSU9seW9U?oc=5",
+          "source": "네이버 프리미엄콘텐츠",
+          "date": "12/03 23:19"
         },
         {
           "title": "\"초대형 기업 AI 표준 자리매김\"…번스타인, 팔란티어에 월가 최고 목표가 제시",
@@ -331,28 +331,28 @@
       "topic": "미국 증시",
       "items": [
         {
+          "title": "씽크풀, 미국 증시 '왜 움직이나' AI로 한눈에… 증권사 MTS 공급 확대",
+          "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5vVXo5RGRFOExRcWJqei1NX01jZ3AtYUo4WHN6NGh5ZUdtUmpQX2hTQ1cxSkF4Tl9DR3ZtbFZ2by1iVHpPU3Y4elItNnJlUQ?oc=5",
+          "source": "전자신문",
+          "date": "12/03 11:09"
+        },
+        {
+          "title": "AI 보안 경고에 엇갈린 뉴욕증시… 비트코인 2년 만에 최저",
+          "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBXbjJ5YXpvdG9HcXMwUGItWEpNdXVxYkNBNUdEcDR4d0c2UlY1dGhTRkVKMklYT18xR19wR2ZLMTk4S21OV2lpdC1VVmwtZjROZTBsMHg5U2c?oc=5",
+          "source": "네이버페이 머니스토리",
+          "date": "12/04 09:07"
+        },
+        {
           "title": "잠들지 않는 미국 증시…국내서도 24시간 거래 열린다",
           "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE0xUkF5SFIzV21ka0kwUi1GQ1k3aVBFS0w3bU94WW5zNDBUVjRmYlk4dXdCUllyeGNIOEZhaXhRVGlaNHVNa044MC0zUDlqdGFzdVB0dWxHWW93OUZacDE2dnRR?oc=5",
           "source": "이코노미스트",
           "date": "12/03 16:38"
         },
         {
-          "title": "미국 증시 개장 전: 스노우플레이크·Five Below 급등, C3.ai·American Eagle 급락",
-          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1FSTV5N2hKM2tIbFZidlF2Q1l3VmloMi1kQUd5dEJrNTk4dS1BOF96VUlWVTlzWTk1X0k0NWRZdW1BelZjdFYtOTNfYTlxSG1sbEtkSnc4ZmRfdmRYbTdSNWIyLXRLNWFOSjJJQ284cjg?oc=5",
-          "source": "Investing.com 한국어",
-          "date": "12/03 21:40"
-        },
-        {
-          "title": "[美증시 23시간] 잠들지 않는 월가…글로벌 자금 흡수 가속하나",
-          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9Ta0ZOT2dXS3FZLVU5SkZ5ZDZzZjAtU01LanRHTkJ6Y21CRFRGX1pfR016aUo4b1F6VWxCYmZKTHpkek5Fd29hMEhDVU9YSGxxSS1saGVTaUx6QzBrYU5rdnpBQ1I0U1NPYV9uYzVDUFc?oc=5",
-          "source": "연합인포맥스",
-          "date": "12/03 12:00"
-        },
-        {
-          "title": "[AI MY 증시전망] 반도체주 강세에 국내 증시 기대…美 고용지표는 변수",
-          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFAzSHFPM1ZXN1U4ZG1aQmFpa3M2X3hyNWJOaXpJU0ZfazBhSmJwUnBCYXp1cmhNSzR3cnA0MURnUnYxcGtfdnpOWTV1RUxMSVlPd1pMN2Y1QWFSYkVL?oc=5",
-          "source": "뉴스핌",
-          "date": "12/04 08:33"
+          "title": "미국증시 장중..마이크론·AMD·앤트로픽·사이버보안주 '껑충'",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE93Zk9iMlVBUE1XYzlGOEhaelFkZThyeVB5NktmZnFXN095RzRJeGY1ZWd6ZlBVQ1ZLQk9hbEctd3FVVXBGTWVGdzIwdHZBY0tORU1CcENIcGxKWXdBNjVLT0NXSlVueHQ3ancxSWVlbjDSAXNBVV95cUxNcHRUb2lMVkhnaUM0MnVPRGJJa3pnZGx3SDUwamlQdHZnc29pS0JuX1ZmQkF4LXlObGN5MG10REQyWkh4bU9JTzZJWWlUVVQ4MU9MVlh1QmJtQmJxbVVxVkZ6QXQ0Y2FnOHMxall4LWV2R1hV?oc=5",
+          "source": "초이스경제",
+          "date": "12/04 05:40"
         }
       ]
     },
@@ -361,7 +361,7 @@
       "items": [
         {
           "title": "뉴욕증시, AI 기술주 강세에 3일째 상승…나스닥 1.3%↑(종합)",
-          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5NUWhlT1ZwaVVRMnFPWjZReDR1cHZLMlJFOGVlaXNwUWZkeXpRSDlsV1RaWVhQMUxTRzBpYnIxVEhzSG9SQ01YZnYxYk9fZm1CWEtLNHdFc2VwRTDSAWBBVV95cUxNMTE0RGsxSTlrZHhTUFFiVnJlRGNLUE4zNnBpcHgwS3hnUml6RE1fYzJDNWNxdS1xcmI4c2l5UVRCSVpQZ2hUS1A1SkN2MFBGdFI4NmpxR1RrRHB2bXBJb0k?oc=5",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE0xMTREazFJOWtkeFNQUWJWcmVEY0tQTjM2cGlweDBLeGdSaXpETV9jMkM1Y3F1LXFyYjhzaXlRVEJJWlBnaFRLUDVKQ3YwUEZ0Ujg2anFHVGtEcHZtcElvSdIBYEFVX3lxTE0xMTREazFJOWtkeFNQUWJWcmVEY0tQTjM2cGlweDBLeGdSaXpETV9jMkM1Y3F1LXFyYjhzaXlRVEJJWlBnaFRLUDVKQ3YwUEZ0Ujg2anFHVGtEcHZtcElvSQ?oc=5",
           "source": "연합뉴스",
           "date": "12/02 07:04"
         },
