@@ -178,6 +178,22 @@ table.fin-table tr.sub td { color: #94a3b8; font-size: 12px; padding-top: 0; bor
 table.fin-table tr.main td { border-bottom: 0; padding-bottom: 3px; }
 table.fin-table td:first-child { color: #cbd5e1; position: sticky; left: 0; background: #17243a; }
 .fin-note { margin-top: 12px; line-height: 1.7; }
+/* 계획 대비 실적 · 향후 계획 */
+.legend i.hatch { background: repeating-linear-gradient(135deg, #338ced 0 3px, rgba(51,140,237,.25) 3px 6px); }
+table.plan-table { margin-top: 10px; font-variant-numeric: tabular-nums; }
+table.plan-table th, table.plan-table td { font-size: 14px; padding: 9px 10px; }
+table.plan-table th { color: #94a3b8; line-height: 1.35; }
+table.plan-table th .grp { display: block; font-size: 11px; font-weight: bold; letter-spacing: .02em; }
+table.plan-table th.past .grp { color: #94a3b8; }
+table.plan-table th.cur .grp { color: #fbbf24; }
+table.plan-table th.fut .grp { color: #93c5fd; }
+table.plan-table td.fut, table.plan-table th.fut { background: rgba(51,140,237,.08); }
+table.plan-table td.cur, table.plan-table th.cur { background: rgba(251,191,36,.06); }
+table.plan-table td.sep, table.plan-table th.sep { border-left: 1px solid #334766; }
+table.plan-table tr.grp-row td { color: #93c5fd; font-weight: bold; font-size: 13px; padding-top: 16px; border-bottom: 0; text-align: left; }
+table.plan-table tr.minor td { color: #94a3b8; font-size: 12px; padding-top: 2px; }
+table.plan-table td:first-child { color: #cbd5e1; position: sticky; left: 0; background: #17243a; text-align: left; }
+.warn { color: #fbbf24; }
 
 footer {
   text-align: center; color: #64748b; padding: 30px; border-top: 1px solid #263449;
@@ -358,12 +374,27 @@ footer {
       <div class="tiles" id="fin-tiles"></div>
     </div>
 
+    <div class="box" id="plan-box">
+      <div class="chart-head">
+        <div>
+          <h2>계획 대비 실적 · 향후 계획</h2>
+          <span class="meta" id="plan-sub"></span>
+        </div>
+        <div class="seg" id="plan-mode" role="group" aria-label="기간 단위">
+          <button data-m="q" class="on">분기별</button><button data-m="y">연도별</button>
+        </div>
+      </div>
+      <div class="table-wrap"><table class="plan-table" id="plan-table"></table></div>
+      <p class="meta fin-note" id="plan-note"></p>
+    </div>
+
     <div class="box">
       <div class="chart-head">
         <h2>분기별 매출 · 순이익</h2>
         <div class="legend">
           <span><i style="background:#338ced"></i>매출</span>
           <span><i style="background:#e76624"></i>순이익</span>
+          <span id="leg-plan" style="display:none"><i class="hatch"></i>매출 계획</span>
         </div>
       </div>
       <div class="chart fin-chart" id="fin-chart"></div>
@@ -761,6 +792,7 @@ function renderFin() {
   if (!c) return;
   $("fin-title").textContent = `${c.name} (${c.symbol})`;
   const all = c.quarters || [];
+  renderPlan(c);
   if (!all.length) {
     $("fin-sub").textContent = "";
     $("fin-tiles").innerHTML = `<p class="status">분기 재무 데이터가 아직 없습니다. ${c.symbol === "ANT" ? "상장 직후라 첫 분기 보고서(10-Q)가 제출되면 표시됩니다." : ""}</p>`;
@@ -782,7 +814,7 @@ function renderFin() {
     <div class="tile"><span class="k">순이익</span><span class="v">${usd(last.net_income)}</span><span class="d">전년 대비 ${yoyText(all, L, "net_income")}</span></div>
     <div class="tile"><span class="k">주당순이익(EPS, 희석)</span><span class="v">${eps(last.eps)}</span><span class="d">전년 대비 ${yoyText(all, L, "eps")}</span></div>`;
 
-  drawFinChart(qs);
+  drawFinChart(qs, planForecast(c.symbol));
 
   // 표: 행 = 항목, 열 = 분기 (오래된 → 최신)
   const head = `<thead><tr><th>항목</th>${qs.map((q) => `<th>${qLabel(q)}</th>`).join("")}</tr></thead>`;
@@ -796,9 +828,168 @@ function renderFin() {
     row("EPS (희석)", "eps", eps) + yoyRow("eps") + "</tbody>";
 }
 
-function drawFinChart(qs) {
+/* ===== 계획 대비 실적 · 향후 계획 =====
+   계획 = 애널리스트 컨센서스 예상치(Alpha Vantage). 실적 = SEC 보고 수치. */
+let planMode = "q";
+const TODAY = new Date().toISOString().slice(0, 10);
+const num = (v) => v == null || v === "" || v === "None" ? null : +v;
+const near = (a, b, d = 20) => Math.abs((new Date(a) - new Date(b)) / 864e5) <= d;
+function startOf(end) {   // 계획 분기의 시작일(달력 기준 3개월 전 다음 달 1일)
+  const [y, m] = end.split("-").map(Number);
+  const t = new Date(y, m - 3, 1);
+  return `${t.getFullYear()}-${String(t.getMonth() + 1).padStart(2, "0")}-01`;
+}
+function estOf(sym) {
+  const c = (fin.est?.companies || []).find((x) => x.symbol === sym);
+  if (!c) return null;
+  const rows = (c.estimates || []).map((e) => ({
+    end: e.date, fy: /year/.test(e.horizon || ""),
+    rev: num(e.revenue_estimate_average), revN: num(e.revenue_estimate_analyst_count),
+    eps: num(e.eps_estimate_average), epsLo: num(e.eps_estimate_low), epsHi: num(e.eps_estimate_high),
+    epsN: num(e.eps_estimate_analyst_count),
+  }));
+  return { q: rows.filter((r) => !r.fy).sort((a, b) => a.end < b.end ? -1 : 1),
+           y: rows.filter((r) => r.fy).sort((a, b) => a.end < b.end ? -1 : 1), stale: c.stale };
+}
+function planForecast(sym) {   // 차트용: 앞으로 2분기 매출 계획
+  const e = estOf(sym);
+  return e ? e.q.filter((r) => r.end > TODAY && r.rev).slice(0, 2).map((r) => ({ start: startOf(r.end), end: r.end, revenue: r.rev, n: r.revN })) : [];
+}
+function rate(actual, plan) {   // 달성률(둘 다 양수일 때만 %, 아니면 차이)
+  if (actual == null || plan == null) return `<span class="flat">–</span>`;
+  if (actual > 0 && plan > 0) {
+    const r = actual / plan * 100;
+    return `<span class="${r >= 100 ? "up" : "down"}">${r.toFixed(1)}%</span>`;
+  }
+  const d = actual - plan;
+  return `<span class="${d >= 0 ? "up" : "down"}">차이 ${d >= 0 ? "+" : ""}${d.toFixed(2)}</span>`;
+}
+function growth(cur, base) {
+  if (cur == null || base == null || base === 0) return `<span class="flat">–</span>`;
+  if (base < 0 || cur < 0) return `<span class="flat">–</span>`;
+  return chgSpan((cur - base) / Math.abs(base) * 100);
+}
+function epsRange(c) { return c.epsLo != null && c.epsHi != null ? `${eps(c.epsLo)}~${eps(c.epsHi)}` : ""; }
+function fyLabel(end) {   // 12월 결산: "2026년", 그 외: "FY2027"
+  return end.slice(5, 7) === "12" ? `${end.slice(0, 4)}년` : `FY${end.slice(0, 4)}`;
+}
+
+function planColumnsQ(c, e) {
+  const qs = c.quarters || [];
+  const past = e.q.filter((r) => r.end <= TODAY).slice(-4).map((p) => {
+    const a = qs.find((q) => near(q.end, p.end));
+    const yago = qs.find((q) => near(q.end, new Date(new Date(p.end) - 365 * 864e5).toISOString().slice(0, 10)));
+    return { kind: "past", label: a ? qLabel(a) : qLabel({ start: startOf(p.end), end: p.end }),
+             planRev: p.rev, actRev: a?.revenue ?? null, planEps: p.eps, actEps: a?.eps ?? null,
+             growth: growth(a?.revenue ?? null, yago?.revenue ?? null), n: p.revN, pending: !a, per: null };
+  });
+  const fut = e.q.filter((r) => r.end > TODAY).slice(0, 2).map((p) => {
+    const yago = qs.find((q) => near(q.end, new Date(new Date(p.end) - 365 * 864e5).toISOString().slice(0, 10)));
+    return { kind: "fut", label: qLabel({ start: startOf(p.end), end: p.end }), planRev: p.rev, planEps: p.eps,
+             range: epsRange(p), growth: growth(p.rev, yago?.revenue ?? null), n: p.revN, nEps: p.epsN };
+  });
+  return past.concat(fut);
+}
+
+function planColumnsY(c, e, price) {
+  const qs = c.quarters || [], years = c.annual || [];
+  const fys = e.y.filter((r) => r.end >= TODAY.slice(0, 7)).slice(0, 2);   // 올해(진행 중) + 내년
+  if (!fys.length) return [];
+  const yearBack = (end, k) => { const [y, m, d] = end.split("-"); return `${+y - k}-${m}-${d}`; };
+  const inFY = (qEnd, fyEnd) => { const t = (new Date(fyEnd) - new Date(qEnd)) / 864e5; return t > -20 && t < 345; };
+  const actualYear = (fyEnd) => {
+    const a = years.find((y) => near(y.end, fyEnd));
+    const qq = qs.filter((q) => inFY(q.end, fyEnd));
+    return { rev: a?.revenue ?? (qq.length === 4 ? qq.reduce((s, q) => s + (q.revenue || 0), 0) : null),
+             eps: a?.eps ?? (qq.length === 4 && qq.every((q) => q.eps != null) ? qq.reduce((s, q) => s + q.eps, 0) : null) };
+  };
+  const planFromQuarters = (fyEnd) => {
+    const pq = e.q.filter((r) => inFY(r.end, fyEnd));
+    return pq.length === 4 ? { rev: pq.every((r) => r.rev != null) ? pq.reduce((s, r) => s + r.rev, 0) : null,
+                               eps: pq.every((r) => r.eps != null) ? pq.reduce((s, r) => s + r.eps, 0) : null,
+                               n: Math.min(...pq.map((r) => r.revN || 0)) } : { rev: null, eps: null, n: null };
+  };
+  const cur = fys[0], cols = [];
+  // 지난 2개 회계연도: 계획(분기 계획 합) 대비 실적
+  [2, 1].forEach((k) => {
+    const end = yearBack(cur.end, k), p = planFromQuarters(end), a = actualYear(end), prev = actualYear(yearBack(cur.end, k + 1));
+    cols.push({ kind: "past", label: fyLabel(end), planRev: p.rev, actRev: a.rev, planEps: p.eps, actEps: a.eps,
+                growth: growth(a.rev, prev.rev), n: p.n, per: null, sumPlan: true });
+  });
+  // 올해(진행 중): 연간 계획 + 누적 실적 → 진행률
+  const lastFY = actualYear(yearBack(cur.end, 1));
+  const doneQ = qs.filter((q) => inFY(q.end, cur.end));
+  cols.push({ kind: "cur", label: fyLabel(cur.end), planRev: cur.rev, planEps: cur.eps, range: epsRange(cur),
+              actRev: doneQ.length ? doneQ.reduce((s, q) => s + (q.revenue || 0), 0) : null, doneN: doneQ.length,
+              actEps: doneQ.length && doneQ.every((q) => q.eps != null) ? doneQ.reduce((s, q) => s + q.eps, 0) : null,
+              growth: growth(cur.rev, lastFY.rev), n: cur.revN, nEps: cur.epsN,
+              per: price && cur.eps ? (cur.eps > 0 ? (price / cur.eps).toFixed(1) + "배" : "적자") : null });
+  if (fys[1]) {
+    const nx = fys[1];
+    cols.push({ kind: "fut", label: fyLabel(nx.end), planRev: nx.rev, planEps: nx.eps, range: epsRange(nx),
+                growth: growth(nx.rev, cur.rev), n: nx.revN, nEps: nx.epsN,
+                per: price && nx.eps ? (nx.eps > 0 ? (price / nx.eps).toFixed(1) + "배" : "적자") : null,
+                jump: cur.rev && nx.rev && nx.rev / cur.rev > 2.5 });
+  }
+  return cols;
+}
+
+function renderPlan(c) {
+  const e = estOf(c.symbol);
+  $("plan-box").style.display = e ? "" : "none";
+  if (!e) return;
+  document.querySelectorAll("#plan-mode button").forEach((b) => b.classList.toggle("on", b.dataset.m === planMode));
+  const price = (fin.market?.stocks || []).find((x) => x.symbol === c.symbol)?.price;
+  const cols = planMode === "q" ? planColumnsQ(c, e) : planColumnsY(c, e, price);
+  if (!cols.length) { $("plan-table").innerHTML = `<tbody><tr><td class="status">계획 데이터가 없습니다.</td></tr></tbody>`; return; }
+  const grpName = { past: "계획 대비 실적", cur: planMode === "y" ? "올해 진행 중" : "", fut: "향후 계획" };
+  const firstFut = cols.findIndex((x) => x.kind !== "past");
+  const cls = (x, i) => `${x.kind}${i === firstFut ? " sep" : ""}`;
+  const head = `<thead><tr><th></th>${cols.map((x, i) => `<th class="${cls(x, i)}"><span class="grp">${grpName[x.kind]}</span>${x.label}</th>`).join("")}</tr></thead>`;
+  const tr = (label, f, rowCls = "") => `<tr class="${rowCls}"><td>${label}</td>${cols.map((x, i) => `<td class="${cls(x, i)}">${f(x)}</td>`).join("")}</tr>`;
+  const grp = (t) => `<tr class="grp-row"><td colspan="${cols.length + 1}">${t}</td></tr>`;
+  const actLabel = (x, v, fmt) => x.kind === "fut" ? "–" : x.pending ? `<span class="flat">집계 전</span>` : v == null ? "–"
+    : fmt(v) + (x.kind === "cur" ? `<br><span class="meta">${x.doneN}개 분기 누적</span>` : "");
+  const rateCell = (x, a, p) => x.kind === "fut" || x.pending ? "" : x.kind === "cur"
+    ? (a != null && p ? `<span class="meta">진행률</span> ${(a / p * 100).toFixed(0)}%` : "–") : rate(a, p);
+  const few = (n) => n != null && n < 3 ? ' <span class="warn" title="애널리스트 수가 적어 신뢰도가 낮습니다">※</span>' : "";
+
+  let body = grp("매출");
+  body += tr("계획", (x) => x.planRev == null ? "–" : usd(x.planRev) + few(x.n) + (x.jump ? ' <span class="warn" title="전년 대비 급증: 합병 등 일회성 요인이 반영됐을 수 있습니다">⚠</span>' : ""));
+  body += tr("실적", (x) => actLabel(x, x.actRev, usd));
+  body += tr("달성률", (x) => rateCell(x, x.actRev, x.planRev), "minor");
+  body += tr("성장률 (전년 대비)", (x) => x.growth, "minor");
+  body += grp("EPS (주당순이익)");
+  body += tr("계획", (x) => x.planEps == null ? "–" : eps(x.planEps) + (x.range ? `<br><span class="meta">${x.range}</span>` : ""));
+  body += tr("실적 *", (x) => actLabel(x, x.actEps, eps));
+  body += tr("달성률 *", (x) => rateCell(x, x.actEps, x.planEps), "minor");
+  if (planMode === "y") body += grp("밸류에이션") + tr("예상 PER (현재가 기준)", (x) => x.per ?? "–");
+  body += tr("애널리스트 수 (매출 계획)", (x) => x.n != null ? `${x.n}명` : "–", "minor");
+  $("plan-table").innerHTML = head + "<tbody>" + body + "</tbody>";
+
+  $("plan-sub").textContent = planMode === "q" ? "최근 4분기 계획 대비 실적 + 향후 2분기 계획" : "지난 2개 회계연도 계획 대비 실적 + 올해 진행 상황 + 내년 계획";
+  const notes = ["계획 = 애널리스트 컨센서스 예상치(Alpha Vantage)이며, 회사가 발표한 공식 목표가 아닙니다. 실적 = SEC 보고 수치."];
+  notes.push("* EPS 계획은 보통 일회성 항목을 뺀 조정 EPS 기준이고, 실적은 회계기준(GAAP) 희석 EPS라 차이가 크게 날 수 있습니다.");
+  if (planMode === "y") notes.push("지난 연도의 계획은 그 해 분기별 계획의 합입니다. 예상 PER = 현재 주가 ÷ 연간 EPS 계획.");
+  if (cols.some((x) => x.jump)) notes.push("⚠ 내년 매출 계획이 올해의 2.5배를 넘습니다. 합병 등 일회성 요인이 반영됐을 수 있어 주의가 필요합니다.");
+  if (cols.some((x) => x.n != null && x.n < 3)) notes.push("※ 애널리스트 수가 3명 미만이라 신뢰도가 낮은 값입니다.");
+  if (cols.some((x) => x.pending)) notes.push("'집계 전'은 이미 끝난 분기지만 SEC 분기 보고서(10-Q) 수치가 아직 반영되지 않은 경우입니다.");
+  if (e.stale) notes.push("오늘은 계획 데이터를 새로 받지 못해 이전 값을 표시합니다.");
+  $("plan-note").innerHTML = notes.map(esc).join("<br>");
+}
+document.getElementById("plan-mode").addEventListener("click", (ev) => {
+  const b = ev.target.closest("button"); if (!b) return;
+  planMode = b.dataset.m;
+  const c = (fin.data.companies || []).find((x) => x.symbol === fin.symbol);
+  if (c) renderPlan(c);
+});
+
+function drawFinChart(qs0, fc = []) {
   const box = $("fin-chart");
   if (!box.clientWidth) return;
+  // 계획(예상) 분기는 매출만, 빗금 막대로 오른쪽에 이어 붙임
+  const qs = qs0.concat(fc.map((f) => ({ start: f.start, end: f.end, revenue: f.revenue, net_income: null, plan: true, n: f.n })));
+  $("leg-plan").style.display = fc.length ? "" : "none";
   const W = box.clientWidth, H = box.clientHeight, m = { t: 14, r: 10, b: 30, l: 64 };
   const vals = qs.flatMap((q) => [q.revenue, q.net_income]).filter((v) => v != null);
   const yt = niceTicks(Math.min(0, ...vals), Math.max(0, ...vals), 5);
@@ -815,15 +1006,22 @@ function drawFinChart(qs) {
     const d = v >= 0
       ? `M${x},${bot} V${top + r} Q${x},${top} ${x + r},${top} H${x + bw - r} Q${x + bw},${top} ${x + bw},${top + r} V${bot} Z`
       : `M${x},${top} V${bot - r} Q${x},${bot} ${x + r},${bot} H${x + bw - r} Q${x + bw},${bot} ${x + bw},${bot - r} V${top} Z`;
-    return `<path class="bar" d="${d}" fill="${color}" data-i="${i}"/>`;
+    return `<path class="bar" d="${d}" fill="${color}" data-i="${i}"${key === "plan" ? ' stroke="#338ced" stroke-width="1.5"' : ""}/>`;
   };
   let marks = "";
   qs.forEach((q, i) => {
     const cx = m.l + slot * i + slot / 2;
-    marks += bar(cx - bw - gap / 2, q.revenue, C_REV, "revenue", i) + bar(cx + gap / 2, q.net_income, C_NI, "net_income", i);
+    marks += q.plan
+      ? bar(cx - bw / 2, q.revenue, "url(#hatch)", "plan", i)
+      : bar(cx - bw - gap / 2, q.revenue, C_REV, "revenue", i) + bar(cx + gap / 2, q.net_income, C_NI, "net_income", i);
   });
+  const firstPlan = qs.findIndex((q) => q.plan);
   box.innerHTML = `
-    <svg viewBox="0 0 ${W} ${H}" role="img" aria-label="분기별 매출과 순이익 막대 차트">
+    <svg viewBox="0 0 ${W} ${H}" role="img" aria-label="분기별 매출과 순이익 막대 차트 (오른쪽 빗금은 매출 계획)">
+      <defs><pattern id="hatch" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+        <rect width="6" height="6" fill="rgba(51,140,237,.22)"/><rect width="3" height="6" fill="#338ced"/></pattern></defs>
+      ${firstPlan > 0 ? `<line class="grid" x1="${m.l + slot * firstPlan}" x2="${m.l + slot * firstPlan}" y1="${m.t}" y2="${H - m.b}" stroke-dasharray="3 3"/>
+        <text class="axis" x="${m.l + slot * firstPlan + 6}" y="${m.t + 10}">계획</text>` : ""}
       ${yt.map((v) => `<line class="${v === 0 ? "zero" : "grid"}" x1="${m.l}" x2="${W - m.r}" y1="${Y(v)}" y2="${Y(v)}"/>
         <text class="axis" x="${m.l - 8}" y="${Y(v) + 4}" text-anchor="end">${axisLabel(v)}</text>`).join("")}
       ${qs.map((q, i) => `<text class="axis" x="${m.l + slot * i + slot / 2}" y="${H - 9}" text-anchor="middle">${qLabel(q)}</text>`).join("")}
@@ -837,7 +1035,11 @@ function drawFinChart(qs) {
     const enter = () => {
       const i = +h.dataset.i, q = qs[i];
       box.querySelectorAll("path.bar").forEach((b) => b.classList.toggle("dim", +b.dataset.i !== i));
-      tip.innerHTML = `${q.start} ~ ${q.end}<br>
+      tip.innerHTML = q.plan
+        ? `${q.start.slice(0, 7)} ~ ${q.end.slice(0, 7)} (계획)<br>
+           <span style="color:${C_REV}">▨</span> 매출 계획 <b>${usd(q.revenue)}</b><br>
+           <span class="meta">애널리스트 ${q.n ?? "–"}명 평균</span>`
+        : `${q.start} ~ ${q.end}<br>
         <span style="color:${C_REV}">■</span> 매출 <b>${usd(q.revenue)}</b><br>
         <span style="color:${C_NI}">■</span> 순이익 <b>${usd(q.net_income)}</b>`;
       tip.style.display = "block";
@@ -856,6 +1058,8 @@ async function initFin() {
     const r = await fetch("data/financials.json?t=" + Date.now());
     if (!r.ok) throw new Error(r.status);
     fin.data = await r.json();
+    fin.est = await fetch("data/estimates.json?t=" + Date.now()).then((x) => x.ok ? x.json() : null).catch(() => null);
+    fin.market = await fetch("data/market.json?t=" + Date.now()).then((x) => x.json()).catch(() => null);
   } catch (e) {
     $("fin-title").textContent = "실적 · 재무 분석";
     $("fin-tiles").innerHTML = `<p class="status">재무 데이터가 아직 없습니다. 다음 자동 업데이트 후에 표시됩니다.</p>`;

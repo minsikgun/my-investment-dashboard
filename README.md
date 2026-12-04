@@ -13,6 +13,7 @@ My AI Investment Dashboard
 | `research.html` | 투자 리서치 페이지 — 날짜별 브리핑, 종목별 주가 차트, SEC 공시·애널리스트 동향(대형 투자은행·Seeking Alpha·Investing.com), 분기 실적·재무, 애널리스트 컨센서스 |
 | `data/market.json` | 자동으로 만들어지는 최신 데이터 파일 (직접 수정 X) |
 | `data/financials.json` | 종목별 최근 12분기 매출·영업이익·순이익·EPS (SEC XBRL) |
+| `data/estimates.json` | 종목별 분기·연간 애널리스트 예상치 (Alpha Vantage, '계획') |
 | `data/research.json` | 종목별 SEC 공시 목록 + 목표주가 관련 뉴스 |
 | `data/history/` | 종목별 1년 주가 (`TSLA.json` 등, 차트용) |
 | `data/archive/` | 날짜별로 보관되는 브리핑 (`YYYY-MM-DD.json`, 목록은 `index.json`) |
@@ -29,3 +30,6 @@ SEC는 자동 수집 시 "이름 이메일" 형식의 연락처를 요구합니�
 
 ## Finnhub API 키 (애널리스트 컨센서스용)
 `FINNHUB_API_KEY` 비밀값에 finnhub.io 무료 API 키를 넣으면 목표주가·투자의견 분포·등급 변경 기록이 수집됩니다. 없으면 이 부분만 건너뜁니다.
+
+## Alpha Vantage API 키 (계획 대비 실적용)
+`ALPHAVANTAGE_API_KEY` 비밀값에 무료 키를 넣으면 분기·연간 예상 매출·EPS를 받아 '계획 대비 실적 · 향후 계획'에 표시합니다. 무료 플랜은 하루 25회 제한이라 수동 실행은 하루 3~4번 이내로 하세요.

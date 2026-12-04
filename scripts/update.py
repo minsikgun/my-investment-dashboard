@@ -214,6 +214,9 @@ def _days(a, b):
     return (datetime.strptime(b, "%Y-%m-%d") - datetime.strptime(a, "%Y-%m-%d")).days
 
 
+ANNUAL_CACHE = {}   # quarterly_values가 함께 모은 연간(약 1년) 값: {(대표 이름, 단위): {종료일: (시작일, 값)}}
+
+
 def quarterly_values(gaap, concepts, unit, derive_q4):
     """분기(약 3개월) 값을 {종료일: (시작일, 값)}으로 모읍니다.
     4분기는 따로 보고되지 않는 경우가 많아, 연간 값 − 1~3분기 합으로 계산합니다(금액 항목만)."""
@@ -232,6 +235,7 @@ def quarterly_values(gaap, concepts, unit, derive_q4):
             if old is None or rank < old[2] or (rank == old[2] and e.get("filed", "") > old[3]):
                 box[key] = (e["val"], e["start"], rank, e.get("filed", ""))
     q = {end: (start, v[0]) for (start, end), v in quarters.items()}
+    ANNUAL_CACHE[(concepts[0], unit)] = {end: (start, v[0]) for (start, end), v in annual.items()}
     if derive_q4:
         for (a_start, a_end), v in annual.items():
             if a_end in q:
@@ -248,6 +252,7 @@ def fetch_financials(cik):
     facts = sec_get(f"https://data.sec.gov/api/xbrl/companyfacts/CIK{cik:010d}.json")
     gaap = facts.get("facts", {}).get("us-gaap", {})
     series = {k: quarterly_values(gaap, c, u, d) for k, (c, u, d) in METRICS.items()}
+    annual = {k: ANNUAL_CACHE.get((c[0], u), {}) for k, (c, u, d) in METRICS.items()}
     ends = sorted(set(series["revenue"]) | set(series["net_income"]))[-12:]  # 최근 12분기(전년 대비 계산용 포함)
     rows = []
     for end in ends:
@@ -257,7 +262,17 @@ def fetch_financials(cik):
             v = series[k].get(end)
             row[k] = round(v[1], 4) if v else None
         rows.append(row)
-    return rows
+    # 연간 실적(10-K) 최근 4개 회계연도 — 연도별 '계획 대비 실적' 비교용
+    a_ends = sorted(set(annual["revenue"]) | set(annual["net_income"]))[-4:]
+    years = []
+    for end in a_ends:
+        start = next((annual[k][end][0] for k in annual if end in annual[k]), None)
+        row = {"start": start, "end": end}
+        for k in METRICS:
+            v = annual[k].get(end)
+            row[k] = round(v[1], 4) if v else None
+        years.append(row)
+    return rows, years
 
 
 def build_financials(cfg):
@@ -272,10 +287,10 @@ def build_financials(cfg):
         prev = {}
     companies = []
     for s in cfg["stocks"]:
-        item = {"symbol": s["symbol"], "name": s["name"], "quarters": []}
+        item = {"symbol": s["symbol"], "name": s["name"], "quarters": [], "annual": []}
         if s.get("cik"):
             try:
-                item["quarters"] = fetch_financials(int(s["cik"]))
+                item["quarters"], item["annual"] = fetch_financials(int(s["cik"]))
             except Exception as e:
                 print(f"[재무 실패] {s['symbol']}: {e}")
                 if "HTTP 403" in str(e):
@@ -283,6 +298,7 @@ def build_financials(cfg):
             time.sleep(0.2)
         if not item["quarters"] and prev.get(s["symbol"], {}).get("quarters"):
             item["quarters"] = prev[s["symbol"]]["quarters"]
+            item["annual"] = prev[s["symbol"]].get("annual", [])
         companies.append(item)
         print(f"재무 완료: {s['name']} ({len(item['quarters'])}분기)")
     if not companies:
