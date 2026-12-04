@@ -399,9 +399,12 @@ def finnhub(path, **params):
         raise RuntimeError(f"HTTP {e.code}")
 
 
+FINNHUB_BLOCKED = set()   # 무료 플랜에서 막힌(403) 기능은 다음 종목부터 호출하지 않음
+
+
 def fetch_consensus(symbol):
     """추천 의견 추이 · 목표주가 · 등급 변경 기록. 무료 플랜에서 막힌 항목은 비워 둡니다."""
-    out = {"recommendation": [], "price_target": None, "changes": [], "unavailable": []}
+    out = {"recommendation": [], "price_target": None, "changes": [], "unavailable": sorted(FINNHUB_BLOCKED)}
     try:
         rec = finnhub("stock/recommendation", symbol=symbol)
         out["recommendation"] = [
@@ -410,25 +413,31 @@ def fetch_consensus(symbol):
     except Exception as e:
         out["unavailable"].append(f"recommendation {e}")
     time.sleep(1.1)  # 무료 플랜 호출 한도(분당 60회) 여유 있게
-    try:
-        pt = finnhub("stock/price-target", symbol=symbol)
-        if pt and pt.get("targetMean"):
-            out["price_target"] = {k: pt.get(k) for k in
-                                   ("targetHigh", "targetLow", "targetMean", "targetMedian", "lastUpdated")}
-    except Exception as e:
-        out["unavailable"].append(f"price-target {e}")
-    time.sleep(1.1)
-    try:
-        since = (datetime.now(KST) - timedelta(days=180)).strftime("%Y-%m-%d")
-        ch = finnhub("stock/upgrade-downgrade", symbol=symbol, **{"from": since})
-        out["changes"] = [
-            {"date": datetime.fromtimestamp(c["gradeTime"], KST).strftime("%Y-%m-%d") if c.get("gradeTime") else "",
-             "firm": c.get("company", ""), "from": c.get("fromGrade", ""),
-             "to": c.get("toGrade", ""), "action": c.get("action", "")}
-            for c in (ch if isinstance(ch, list) else [])[:10]]
-    except Exception as e:
-        out["unavailable"].append(f"upgrade-downgrade {e}")
-    time.sleep(1.1)
+    if "price-target" not in FINNHUB_BLOCKED:
+        try:
+            pt = finnhub("stock/price-target", symbol=symbol)
+            if pt and pt.get("targetMean"):
+                out["price_target"] = {k: pt.get(k) for k in
+                                       ("targetHigh", "targetLow", "targetMean", "targetMedian", "lastUpdated")}
+        except Exception as e:
+            out["unavailable"].append(f"price-target {e}")
+            if "403" in str(e):
+                FINNHUB_BLOCKED.add("price-target")
+        time.sleep(1.1)
+    if "upgrade-downgrade" not in FINNHUB_BLOCKED:
+        try:
+            since = (datetime.now(KST) - timedelta(days=180)).strftime("%Y-%m-%d")
+            ch = finnhub("stock/upgrade-downgrade", symbol=symbol, **{"from": since})
+            out["changes"] = [
+                {"date": datetime.fromtimestamp(c["gradeTime"], KST).strftime("%Y-%m-%d") if c.get("gradeTime") else "",
+                 "firm": c.get("company", ""), "from": c.get("fromGrade", ""),
+                 "to": c.get("toGrade", ""), "action": c.get("action", "")}
+                for c in (ch if isinstance(ch, list) else [])[:10]]
+        except Exception as e:
+            out["unavailable"].append(f"upgrade-downgrade {e}")
+            if "403" in str(e):
+                FINNHUB_BLOCKED.add("upgrade-downgrade")
+        time.sleep(1.1)
     return out
 
 

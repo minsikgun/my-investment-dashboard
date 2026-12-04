@@ -112,6 +112,7 @@ td .sym { color: #60a5fa; font-size: 13px; margin-left: 6px; }
 /* 3단계: 공시 */
 .two-col { display: grid; grid-template-columns: 3fr 2fr; gap: 18px; align-items: start; }
 .two-col > .box { min-width: 0; }
+.two-col.single { grid-template-columns: 1fr; }
 @media (max-width: 900px) { .two-col { grid-template-columns: 1fr; } }
 @media (max-width: 600px) {
   table.filings th, table.filings td { padding: 9px 6px; font-size: 14px; }
@@ -313,10 +314,10 @@ footer {
     </div>
     <div id="con-empty" class="box" style="display:none"></div>
     <div id="con-body">
-      <div class="two-col">
+      <div class="two-col" id="con-top">
         <div class="box">
           <h2>투자의견 분포</h2>
-          <span class="meta">월별 애널리스트 수 · 최근 6개월</span>
+          <span class="meta" id="con-rec-sub">월별 애널리스트 수</span>
           <div class="legend con-legend">
             <span><i style="background:#eb6263"></i>강력매수</span><span><i style="background:#f4a3a3"></i>매수</span>
             <span><i style="background:#7c8aa0"></i>보유</span><span><i style="background:#8fbcf2"></i>매도</span>
@@ -324,18 +325,18 @@ footer {
           </div>
           <div id="con-rec"></div>
         </div>
-        <div class="box">
+        <div class="box" id="con-pt-box">
           <h2>목표주가</h2>
           <span class="meta" id="con-pt-sub"></span>
           <div id="con-pt"></div>
         </div>
       </div>
-      <div class="box">
+      <div class="box" id="con-ch-box">
         <h2>최근 등급 변경</h2>
         <span class="meta">최근 6개월 · 증권사별 투자의견 변경 기록</span>
         <div class="table-wrap"><table class="filings" id="con-changes"></table></div>
       </div>
-      <p class="meta" style="padding: 0 4px; line-height: 1.7;">자료: Finnhub (애널리스트 집계 데이터). 무료 플랜에서 제공되지 않는 항목은 표시되지 않습니다.
+      <p class="meta" style="padding: 0 4px; line-height: 1.7;">자료: Finnhub (애널리스트 집계 데이터). 현재 무료 플랜에서는 투자의견 분포만 제공되며, 목표주가 · 등급 변경 기록은 데이터가 생기면 자동으로 표시됩니다.
         투자 판단의 참고 자료이며, 투자 권유가 아닙니다.</p>
     </div>
   </section>
@@ -898,6 +899,12 @@ function renderCon() {
          <p class="meta">저장소 Settings → Secrets and variables → Actions에 <b>FINNHUB_API_KEY</b>를 등록한 뒤, 다음 자동 업데이트부터 채워집니다.</p>`;
     return;
   }
+
+  // 데이터가 없는 칸은 숨김 (생기면 자동 표시)
+  $("con-pt-box").style.display = k.price_target ? "" : "none";
+  $("con-top").classList.toggle("single", !k.price_target);
+  $("con-ch-box").style.display = k.changes.length ? "" : "none";
+  $("con-rec-sub").textContent = `월별 애널리스트 수 · 최근 ${k.recommendation.length}개월`;
 
   // 투자의견 분포: 월별 가로 막대 (오래된 달 → 최근 달)
   const rows = [...k.recommendation].reverse();
