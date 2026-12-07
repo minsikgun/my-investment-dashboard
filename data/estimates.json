@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07 07:36",
+ "updated": "2026-12-08 07:56",
  "companies": [
   {
    "symbol": "TSLA",
@@ -846,8 +846,7 @@
      "revenue_estimate_analyst_count": "17.00"
     }
    ],
-   "error": "We have detected your API key as RQAF8HIST9N8G9DZ and our standard API rate limit is 25 requests per day. Please subscribe to any of the premium plans at https://www.alphavantage.co/premium/ to instan",
-   "stale": true
+   "error": ""
   },
   {
    "symbol": "SPCX",
@@ -974,8 +973,7 @@
      "revenue_estimate_analyst_count": "26.00"
     }
    ],
-   "error": "We have detected your API key as RQAF8HIST9N8G9DZ and our standard API rate limit is 25 requests per day. Please subscribe to any of the premium plans at https://www.alphavantage.co/premium/ to instan",
-   "stale": true
+   "error": ""
   },
   {
    "symbol": "NVDA",
@@ -1822,8 +1820,7 @@
      "revenue_estimate_analyst_count": "28.00"
     }
    ],
-   "error": "We have detected your API key as RQAF8HIST9N8G9DZ and our standard API rate limit is 25 requests per day. Please subscribe to any of the premium plans at https://www.alphavantage.co/premium/ to instan",
-   "stale": true
+   "error": ""
   },
   {
    "symbol": "PLTR",
@@ -2410,8 +2407,7 @@
      "revenue_estimate_analyst_count": "4.00"
     }
    ],
-   "error": "We have detected your API key as RQAF8HIST9N8G9DZ and our standard API rate limit is 25 requests per day. Please subscribe to any of the premium plans at https://www.alphavantage.co/premium/ to instan",
-   "stale": true
+   "error": ""
   },
   {
    "symbol": "IONQ",
@@ -2918,8 +2914,7 @@
      "revenue_estimate_analyst_count": "2.00"
     }
    ],
-   "error": "We have detected your API key as RQAF8HIST9N8G9DZ and our standard API rate limit is 25 requests per day. Please subscribe to any of the premium plans at https://www.alphavantage.co/premium/ to instan",
-   "stale": true
+   "error": ""
   },
   {
    "symbol": "ANT",
@@ -3026,8 +3021,7 @@
      "revenue_estimate_analyst_count": "1.00"
     }
    ],
-   "error": "We have detected your API key as RQAF8HIST9N8G9DZ and our standard API rate limit is 25 requests per day. Please subscribe to any of the premium plans at https://www.alphavantage.co/premium/ to instan",
-   "stale": true
+   "error": ""
   }
  ]
 }

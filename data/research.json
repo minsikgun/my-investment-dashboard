@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07 07:36",
+  "updated": "2026-12-08 07:56",
   "companies": [
     {
       "symbol": "TSLA",
@@ -7,6 +7,16 @@
       "cik": 1318605,
       "company": "Tesla, Inc.",
       "filings": [
+        {
+          "date": "2026-12-07",
+          "form": "8-K",
+          "form_ko": "주요 사건 보고서",
+          "items": [
+            "기타 주요 사항"
+          ],
+          "desc": "8-K",
+          "link": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026077532/tsla-20261207.htm"
+        },
         {
           "date": "2026-12-04",
           "form": "8-K",
@@ -108,14 +118,6 @@
           ],
           "desc": "8-K",
           "link": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026046717/tsla-20260702.htm"
-        },
-        {
-          "date": "2026-06-17",
-          "form": "SCHEDULE 13G/A",
-          "form_ko": "5% 이상 지분 보유 신고(정정)",
-          "items": [],
-          "desc": "",
-          "link": "https://www.sec.gov/Archives/edgar/data/1318605/000110465926075203/xslSCHEDULE_13G_X02/primary_doc.xml"
         }
       ],
       "analyst": {
@@ -217,39 +219,39 @@
         ],
         "seeking_alpha": [
           {
-            "title": "Optimus Gen 3, AI labs, and NASA star at the Humanoids Summit",
+            "title": "Making SciFi Real -- Buy Tesla And SpaceX If You're OK With A Venture Perspective",
+            "link": "https://seekingalpha.com/article/4975585-making-scifi-real-buy-tesla-and-spacex-if-youre-ok-with-a-venture-perspective?source=feed_symbol_TSLA",
+            "date": "12/08 07:45",
+            "source": "Seeking Alpha"
+          },
+          {
+            "title": "Tesla And SpaceX: Breakup Kills The Bull Thesis",
+            "link": "https://seekingalpha.com/article/4975570-tesla-and-spacex-breakup-kills-the-bull-thesis?source=feed_symbol_TSLA",
+            "date": "12/08 06:54",
+            "source": "Seeking Alpha"
+          },
+          {
+            "title": "SpaceX-Tesla Merger Called Off: Time To Buy Both",
+            "link": "https://seekingalpha.com/article/4975514-spacex-tesla-merger-called-off-time-to-buy-both?source=feed_symbol_TSLA",
+            "date": "12/08 04:16",
+            "source": "Seeking Alpha"
+          },
+          {
+            "title": "Merger Or Not, Tesla Is Misunderstood",
+            "link": "https://seekingalpha.com/article/4975496-merger-or-not-tesla-is-misunderstood?source=feed_symbol_TSLA",
+            "date": "12/08 03:01",
+            "source": "Seeking Alpha"
+          },
+          {
+            "title": "SA analyst upgrades/downgrades: TSLA, COST, CRWV, ASAN",
             "link": "https://seekingalpha.com/symbol/TSLA/news?source=feed_symbol_TSLA",
-            "date": "12/05 03:33",
+            "date": "12/08 00:50",
             "source": "Seeking Alpha"
           },
           {
-            "title": "Auto industry to see selective winners in 2027—Morgan Stanley",
+            "title": "Tesla loses 12% as SpaceX merger talks end over terms",
             "link": "https://seekingalpha.com/symbol/TSLA/news?source=feed_symbol_TSLA",
-            "date": "12/05 03:30",
-            "source": "Seeking Alpha"
-          },
-          {
-            "title": "Tesla-SpaceX: Dear Tesla Shareholder, Please Do Not Cross A Shark With A Lion",
-            "link": "https://seekingalpha.com/article/4974817-tesla-spacex-dear-tesla-shareholder-please-do-not-cross-a-shark-with-a-lion?source=feed_symbol_TSLA",
-            "date": "12/04 22:00",
-            "source": "Seeking Alpha"
-          },
-          {
-            "title": "Tesla gets partial China approval for advanced driver assistance",
-            "link": "https://seekingalpha.com/symbol/TSLA/news?source=feed_symbol_TSLA",
-            "date": "12/04 20:31",
-            "source": "Seeking Alpha"
-          },
-          {
-            "title": "Tesla gets a golden cross; the last one sparked a 12% two-week jump",
-            "link": "https://seekingalpha.com/symbol/TSLA/news?source=feed_symbol_TSLA",
-            "date": "12/04 18:22",
-            "source": "Seeking Alpha"
-          },
-          {
-            "title": "Tesla: Rating Downgrade Amid SpaceX Merger Uncertainties",
-            "link": "https://seekingalpha.com/article/4974613-tesla-rating-downgrade-amid-spacex-merger-uncertainties?source=feed_symbol_TSLA",
-            "date": "12/04 06:35",
+            "date": "12/08 00:29",
             "source": "Seeking Alpha"
           }
         ],
@@ -342,6 +344,16 @@
       "cik": 1181412,
       "company": "SPACE EXPLORATION TECHNOLOGIES CORP",
       "filings": [
+        {
+          "date": "2026-12-07",
+          "form": "8-K",
+          "form_ko": "주요 사건 보고서",
+          "items": [
+            "기타 주요 사항"
+          ],
+          "desc": "8-K",
+          "link": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026077534/spcx-20261207.htm"
+        },
         {
           "date": "2026-12-04",
           "form": "8-K",
@@ -440,14 +452,6 @@
           ],
           "desc": "8-K",
           "link": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026056945/spcx-20260814.htm"
-        },
-        {
-          "date": "2026-08-13",
-          "form": "SCHEDULE 13G",
-          "form_ko": "5% 이상 지분 보유 신고",
-          "items": [],
-          "desc": "",
-          "link": "https://www.sec.gov/Archives/edgar/data/1181412/000110465926095936/xslSCHEDULE_13G_X02/primary_doc.xml"
         }
       ],
       "analyst": {
@@ -549,39 +553,39 @@
         ],
         "seeking_alpha": [
           {
-            "title": "Jefferies’ Wood sees scope for year-end rally despite AI spending concerns",
-            "link": "https://seekingalpha.com/symbol/SPCX/news?source=feed_symbol_SPCX",
-            "date": "12/07 00:48",
+            "title": "Making SciFi Real -- Buy Tesla And SpaceX If You're OK With A Venture Perspective",
+            "link": "https://seekingalpha.com/article/4975585-making-scifi-real-buy-tesla-and-spacex-if-youre-ok-with-a-venture-perspective?source=feed_symbol_SPCX",
+            "date": "12/08 07:45",
             "source": "Seeking Alpha"
           },
           {
-            "title": "U.K. spy chief warns AI threats could disrupt cybersecurity, global economy",
-            "link": "https://seekingalpha.com/symbol/SPCX/news?source=feed_symbol_SPCX",
-            "date": "12/07 00:25",
+            "title": "Tesla And SpaceX: Breakup Kills The Bull Thesis",
+            "link": "https://seekingalpha.com/article/4975570-tesla-and-spacex-breakup-kills-the-bull-thesis?source=feed_symbol_SPCX",
+            "date": "12/08 06:54",
             "source": "Seeking Alpha"
           },
           {
-            "title": "Tesla-SpaceX: Dear Tesla Shareholder, Please Do Not Cross A Shark With A Lion",
-            "link": "https://seekingalpha.com/article/4974817-tesla-spacex-dear-tesla-shareholder-please-do-not-cross-a-shark-with-a-lion?source=feed_symbol_SPCX",
-            "date": "12/04 22:00",
+            "title": "SpaceX faces scrutiny from congressional Democrats over data centers: report",
+            "link": "https://seekingalpha.com/symbol/SPCX/news?source=feed_symbol_SPCX",
+            "date": "12/08 06:11",
             "source": "Seeking Alpha"
           },
           {
-            "title": "Trump admin's AI task force pushes companies to set safety milestones, hire external auditors by 2026",
-            "link": "https://seekingalpha.com/symbol/SPCX/news?source=feed_symbol_SPCX",
-            "date": "12/04 13:31",
+            "title": "SpaceX-Tesla Merger Called Off: Time To Buy Both",
+            "link": "https://seekingalpha.com/article/4975514-spacex-tesla-merger-called-off-time-to-buy-both?source=feed_symbol_SPCX",
+            "date": "12/08 04:16",
             "source": "Seeking Alpha"
           },
           {
-            "title": "Tesla, SpaceX deal may come before Christmas - CNBC (update)",
-            "link": "https://seekingalpha.com/symbol/SPCX/news?source=feed_symbol_SPCX",
-            "date": "12/04 06:31",
+            "title": "SpaceX Dodges The Tesla Bullet",
+            "link": "https://seekingalpha.com/article/4975501-spacex-dodges-the-tesla-bullet?source=feed_symbol_SPCX",
+            "date": "12/08 03:19",
             "source": "Seeking Alpha"
           },
           {
-            "title": "Elon Musk weighs in on bitcoin security concerns as quantum fears grow",
+            "title": "Verizon CEO sees costly road for SpaceX to compete, expects growth to accelerate",
             "link": "https://seekingalpha.com/symbol/SPCX/news?source=feed_symbol_SPCX",
-            "date": "12/03 23:55",
+            "date": "12/08 01:48",
             "source": "Seeking Alpha"
           }
         ],
@@ -887,80 +891,56 @@
         ],
         "seeking_alpha": [
           {
-            "title": "Nvidia needs to file 10-Q fast to get the stock out of the penalty box - Dan Ives",
+            "title": "Nvidia, Microsoft and OpenAI partner to enhance AI agents: report",
             "link": "https://seekingalpha.com/symbol/NVDA/news?source=feed_symbol_NVDA",
-            "date": "12/07 01:38",
+            "date": "12/08 06:30",
             "source": "Seeking Alpha"
           },
           {
-            "title": "DOJ says it doesn't have any evidence of Nvidia crimes as chip export scrutiny grows",
-            "link": "https://seekingalpha.com/symbol/NVDA/news?source=feed_symbol_NVDA",
-            "date": "12/07 01:29",
+            "title": "Nvidia: Why Jensen's Return Should Worry You -- And Why I'm Still Buying",
+            "link": "https://seekingalpha.com/article/4975562-nvidia-why-jensens-return-should-worry-you-and-why-im-still-buying?source=feed_symbol_NVDA",
+            "date": "12/08 06:20",
             "source": "Seeking Alpha"
           },
           {
-            "title": "U.K. spy chief warns AI threats could disrupt cybersecurity, global economy",
-            "link": "https://seekingalpha.com/symbol/NVDA/news?source=feed_symbol_NVDA",
-            "date": "12/07 00:25",
+            "title": "Nvidia: The Jensen Overhang Has Created A Disconnect In Valuation (Rating Upgrade)",
+            "link": "https://seekingalpha.com/article/4975545-nvidia-the-jensen-overhang-has-created-a-disconnect-in-valuation-upgrade?source=feed_symbol_NVDA",
+            "date": "12/08 05:28",
             "source": "Seeking Alpha"
           },
           {
-            "title": "Nvidia CEO received White House “guidance” ahead of Congress hearings",
+            "title": "Nvidia made 'secret agreement' with Beijing back in 2020: report",
             "link": "https://seekingalpha.com/symbol/NVDA/news?source=feed_symbol_NVDA",
-            "date": "12/06 01:04",
+            "date": "12/08 03:39",
             "source": "Seeking Alpha"
           },
           {
-            "title": "SA Asks: What should Nvidia investors be watching for near term?",
+            "title": "Nvidia stock nears 100-200-day death cross, oversold territory",
             "link": "https://seekingalpha.com/symbol/NVDA/news?source=feed_symbol_NVDA",
-            "date": "12/06 01:00",
+            "date": "12/08 01:10",
             "source": "Seeking Alpha"
           },
           {
-            "title": "Nvidia: Biggest Mispricing In The Past 10 Years Should Excite Us",
-            "link": "https://seekingalpha.com/article/4975130-nvidia-biggest-mispricing-in-past-10-years-should-excite-us?source=feed_symbol_NVDA",
-            "date": "12/05 22:49",
+            "title": "Nvidia shares fall amid delayed SEC filing",
+            "link": "https://seekingalpha.com/symbol/NVDA/news?source=feed_symbol_NVDA",
+            "date": "12/07 23:46",
             "source": "Seeking Alpha"
           }
         ],
         "investing": [
           {
-            "title": "U.S. investigating Nvidia over business ties, not crimes;  faces restatement risk",
-            "link": "https://www.investing.com/news/company-news/nvidia-faces-potential-accounting-restatement-over-megaspeed-transactions-5069590",
+            "title": "Nvidia sinks 6% after DOJ investigates Alice Huang over alleged foreign agent ties",
+            "link": "https://www.investing.com/news/stock-market-news/doj-investigates-alice-huang-over-alleged-foreign-agent-ties-cbs-reports-5069808",
             "date": "",
             "source": "Investing.com",
             "rating": false
           },
           {
-            "title": "Nvidia reviews Taiwan chip shipments amid U.S. export compliance concerns",
-            "link": "https://www.investing.com/news/company-news/nvidia-reviews-taiwan-chip-shipments-amid-us-export-compliance-concerns-5068711",
+            "title": "Nvidia lawyer says Megaspeed raised no ’red flags’ during customer review",
+            "link": "https://www.investing.com/news/stock-market-news/nvidia-lawyer-says-megaspeed-raised-no-red-flags-during-customer-review-5071965",
             "date": "",
             "source": "Investing.com",
             "rating": false
-          },
-          {
-            "title": "U.S. investigating Nvidia over business ties, not crimes; faces restatement risk By Investing.com",
-            "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxORWw5ZDM3VzRXVF9KX25XR19MWVpnaVpWRlJiRGNQSE1NSW9BZmxGS0h5UmRvcXhTLTZnWm9uRjJFQUlQZ1VxQWxDZlZ6cFFUSlVFbkxRN0NYNXdzaDdITnRkaEdzaHNHOUF2b3JPUXRaeVZZbTFJQ0xlV0hrNEhtTWpSUTE3eEdTTVpvMGxxY2tRZ2EyRzRzNnR0ek5rZ3pBbmRuVnBOSDd2ekFrbU5sVl9pVXdPR2U4emxCaDRoWVJILTA?oc=5",
-            "source": "Investing.com",
-            "date": "12/07 00:37"
-          },
-          {
-            "title": "Nvidia reportedly subpoenaed by DOJ as lawmakers flag ’robust’ investigation By Investing.com",
-            "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQM3NUQjhBTUdteTd5a3dmbURVZmw5U2FWZFU3ZENoalI4YnR5bllvSUl4eVhTTXNmcXlvbElhSUg1dlVDcExHT1FXNUZXd0hiNEs3c1N3WVg0SlUzZG9kM3ZuNV9DUklXWlMxSFFWUm9QdlFYTEdsS24wVGdac0I1S0Q3YUNrb0JmTjZCYUZ5MzVSYVRLMzVCX1NGeEF4emhXVmktUnFubHVTVXdqaFl3V2NBT1lLa2JrM1VLekhaZUg4SmxHWUFpcWhDMFY?oc=5",
-            "source": "Investing.com",
-            "date": "12/02 15:17"
-          },
-          {
-            "title": "Jensen Huang left many questions unanswered when lawmakers queried Nvidia CEO By Reuters",
-            "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQalFfcEN2bHdFWVpOV3dfd3RvUVlpOWlaQXFLRVUydDg1WDVXTWI3WjdRMUd6UWxCMXNCNGNQaFh1MU9MYkNrdHZpekJoalZfdVhBSlgxOFlnQUdHUUprbFdacVIyazdtRU5keW5paFdDUXdtY0lHSUNRQllibFo4ZmlFdndfcGlESEMzaTVTcGluZVdDei05WmJkckNINjE0UHVJN0p5TzNnRV9DajV4RmVpT1RtM29qYU9tcE1YSHlyUmxmWnc?oc=5",
-            "source": "Investing.com",
-            "date": "12/05 12:46"
-          },
-          {
-            "title": "Wall Street records sharp drop as Nvidia sparks fresh AI worries By Reuters",
-            "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQUkVYS1JQTzdseTBkZFpQWXVrWjJOR05TVjdDR3FJcHoxVU50MFBJbFB4R19rMndyTndtRmtsUDdRdk8xRTMwZFo4Q1N2YXE1QkQxUW9fTkRGcFFUekZxa1k0UktKdlpfenJSSGhOb1ZLSFdaajR4S0VDZ25QQ0IwSU1DeDlaTDNpMmo0eDFfb2F0OFh0aERBQmdBR3FNM0lTUXI2RWZkU0dsdEhsOWZ6alZicmU?oc=5",
-            "source": "Investing.com",
-            "date": "12/05 07:06"
           }
         ]
       },
@@ -1557,6 +1537,12 @@
         ],
         "seeking_alpha": [
           {
+            "title": "IonQ, Rigetti jump on UK quantum deals, AI encryption push",
+            "link": "https://seekingalpha.com/symbol/IONQ/news?source=feed_symbol_IONQ",
+            "date": "12/07 19:29",
+            "source": "Seeking Alpha"
+          },
+          {
             "title": "Cybersecurity, quantum stocks climb as tech firms urge encryption upgrades",
             "link": "https://seekingalpha.com/symbol/IONQ/news?source=feed_symbol_IONQ",
             "date": "12/04 00:36",
@@ -1584,12 +1570,6 @@
             "title": "IonQ: Crashing On Dilution Pain",
             "link": "https://seekingalpha.com/article/4969985-ionq-crashing-on-dilution-pain?source=feed_symbol_IONQ",
             "date": "11/19 18:00",
-            "source": "Seeking Alpha"
-          },
-          {
-            "title": "IonQ: Quantum Progress Meets Unnecessary Shareholder Dilution (Rating Downgrade)",
-            "link": "https://seekingalpha.com/article/4969026-ionq-stock-quantum-progress-meets-unnecessary-shareholder-dilution-downgrade?source=feed_symbol_IONQ",
-            "date": "11/17 22:09",
             "source": "Seeking Alpha"
           }
         ],
@@ -1884,6 +1864,18 @@
         ],
         "seeking_alpha": [
           {
+            "title": "Anthropic CEO says US shouldn’t pause AI unless China joins",
+            "link": "https://seekingalpha.com/symbol/ANT/news?source=feed_symbol_ANT",
+            "date": "12/07 19:44",
+            "source": "Seeking Alpha"
+          },
+          {
+            "title": "Anthropic's Amodei pushes for AI guardrails, says he will be ‘very involved’",
+            "link": "https://seekingalpha.com/symbol/ANT/news?source=feed_symbol_ANT",
+            "date": "12/07 15:52",
+            "source": "Seeking Alpha"
+          },
+          {
             "title": "U.K. spy chief warns AI threats could disrupt cybersecurity, global economy",
             "link": "https://seekingalpha.com/symbol/ANT/news?source=feed_symbol_ANT",
             "date": "12/07 00:25",
@@ -1905,18 +1897,6 @@
             "title": "Anthropic, OpenAI face EU investigations over agent breakouts: report",
             "link": "https://seekingalpha.com/symbol/ANT/news?source=feed_symbol_ANT",
             "date": "12/05 03:15",
-            "source": "Seeking Alpha"
-          },
-          {
-            "title": "Google guarantees Anthropic rent as its data center partner raises $5B: report",
-            "link": "https://seekingalpha.com/symbol/ANT/news?source=feed_symbol_ANT",
-            "date": "12/04 22:05",
-            "source": "Seeking Alpha"
-          },
-          {
-            "title": "Bill Gates urges Congress to make AI its highest priority",
-            "link": "https://seekingalpha.com/symbol/ANT/news?source=feed_symbol_ANT",
-            "date": "12/04 20:49",
             "source": "Seeking Alpha"
           }
         ],
