@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09 07:46",
+ "updated": "2026-12-10 07:58",
  "companies": [
   {
    "symbol": "TSLA",
@@ -181,14 +181,6 @@
    "name": "NVIDIA",
    "quarters": [
     {
-     "start": "2023-07-31",
-     "end": "2023-10-29",
-     "revenue": 18120000000,
-     "operating_income": 10417000000,
-     "net_income": 9243000000,
-     "eps": 0.37
-    },
-    {
      "start": "2023-10-30",
      "end": "2024-01-28",
      "revenue": 22103000000,
@@ -275,6 +267,14 @@
      "operating_income": 63734000000,
      "net_income": 59688000000,
      "eps": 2.46
+    },
+    {
+     "start": "2026-07-27",
+     "end": "2026-10-25",
+     "revenue": 115844000000,
+     "operating_income": 77520000000,
+     "net_income": 65287000000,
+     "eps": 2.7
     }
    ],
    "annual": [
