@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10 07:58",
+ "updated": "2026-12-11 08:02",
  "companies": [
   {
    "symbol": "TSLA",
@@ -8,8 +8,8 @@
     "symbol": "TSLA",
     "targetHigh": 840,
     "targetLow": 359,
-    "targetConsensus": 448.21,
-    "targetMedian": 430
+    "targetConsensus": 449.55,
+    "targetMedian": 436
    },
    "consensus_err": "",
    "analysts": [],
@@ -34,7 +34,7 @@
     "symbol": "NVDA",
     "targetHigh": 465,
     "targetLow": 78,
-    "targetConsensus": 252.63,
+    "targetConsensus": 253.3,
     "targetMedian": 230
    },
    "consensus_err": "",
