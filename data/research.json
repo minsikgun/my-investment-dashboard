@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11 08:02",
+  "updated": "2026-12-12 07:55",
   "companies": [
     {
       "symbol": "TSLA",
@@ -123,10 +123,10 @@
       "analyst": {
         "ko": [
           {
-            "title": "합병 무산 테슬라, 주가 300달러 깨질까…목표주가 줄하향",
-            "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE93S2x3WFZxLWsyUWZ3TG4yRl94Yy1jNkR1QjBoUG9uOE5pOGFVeTNKd254T1NNQUhOcDB4VU9Xb0F4MUlzTlotMTROQ1pSeDh3LXBubmdKa25TcDhpRklxc2I1QXpuN2U00gFuQVVfeXFMT3BoRTlvOVFwNUtyVUVVMEhrd1g2Y25fNFBVSnFxWEw3Yy1oS0xhVFhLSjlKZGo4dENIX1RwU1R6cGxDWUE2bmM3RVBPQWVHem1DTHNmdlo0cUY3SzRGcUVPNDQzTkJxWVFSODc1eWc?oc=5",
-            "source": "머니투데이",
-            "date": "12/09 18:04"
+            "title": "웰스파고, 테슬라 분석 개시…‘동일비중’·목표주가 345달러",
+            "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9kbU8yUkl1U2VCM0hoVjF2Q2JJX1Baek5YSW1zLXRpQWlnYzB0dXg5ZFpJeUJjYm1EdnpEV3JVTkxvb2xOMk45azB4T3A5VV91T2ZzdDFBQnVxZHVGN21jNzIteldOQVo4ZDZ5dDl1UHBoaDV3?oc=5",
+            "source": "Investing.com 한국어",
+            "date": "12/11 19:59"
           },
           {
             "title": "테슬라 목표주가 최고 $475, 최저 $128… 2026년 주가 전망 총정리 (2026년 12월)",
@@ -135,45 +135,73 @@
             "date": "12/07 17:00"
           },
           {
-            "title": "테슬라 목표주가 낮아져, 스페이스X와 합병 불확실성 커지고 AI 신사업 성과 미지수",
-            "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBfN1FGR2JUX2twUC05NHRjOV9yeXlWY01SalpFWVp5X0JlVHZneUI0eTl6cUxCdlhEZTVHSFlwd01vTTJkQVlaMm9WWjdhVElEaXV6SnhRRk8zZnRlRTRoOWU3ejBVOWEwV2FRQXJfdFNIYUE?oc=5",
-            "source": "비즈니스포스트",
-            "date": "12/09 11:10"
+            "title": "테슬라, 적정 목표주가 345달러…로보택시부터 배터리 등 주요 사업가치 반영-웰스파고",
+            "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPV2hNaDZQbEVuTFM4anhiSlNINFY3ODhhWlE4UkE1MVRVUGhMbC1CLXVFSjZqTmRJMWVhdlFySWdKUHhuYjM5am8xbmdBNmlveUF1VVZ3ZW9xWVMySXVpUlBzMTlGa1dDNHVJMERxWWppQkNqZWdseTVpSUVqRUNpbg?oc=5",
+            "source": "이데일리",
+            "date": "12/11 21:40"
           },
           {
-            "title": "테슬라 개미들 어쩌나…스페이스X 합병 무산에 목표주가 420→268달러",
-            "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE0wT21VandubzNVSXFjbDBqZDRhMjIyQmdhXzQ3UEJOVTlqbW56dnROSU81LTB5SGZnYmFXb2tyaF9XU1hhQ0IxZ0N3VXJEVVVvM0hBLXBzTkJZeEg0RkhzZU9HcHd6bGVNZDV3STNn?oc=5",
-            "source": "데일리25",
-            "date": "12/10 01:31"
+            "title": "합병 무산 테슬라, 주가 300달러 깨질까…목표주가 줄하향",
+            "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE93S2x3WFZxLWsyUWZ3TG4yRl94Yy1jNkR1QjBoUG9uOE5pOGFVeTNKd254T1NNQUhOcDB4VU9Xb0F4MUlzTlotMTROQ1pSeDh3LXBubmdKa25TcDhpRklxc2I1QXpuN2U00gFuQVVfeXFMT3BoRTlvOVFwNUtyVUVVMEhrd1g2Y25fNFBVSnFxWEw3Yy1oS0xhVFhLSjlKZGo4dENIX1RwU1R6cGxDWUE2bmM3RVBPQWVHem1DTHNmdlo0cUY3SzRGcUVPNDQzTkJxWVFSODc1eWc?oc=5",
+            "source": "머니투데이",
+            "date": "12/08 09:28"
           }
         ],
         "en": [
           {
-            "title": "Tesla “Should Be Down 60 to 80 Percent,” Warns Scott Galloway. Without SpaceX, Here’s What the Car Business Is Worth",
-            "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPSkdqNXdaaHlxRlZiWjdwOVAyeU0yYmEzR0VNVUtJc3V0SWNxaDRyU1VON0toQUUwV2lpT0wxR0FhNGtuU1BKSlM4LVhCMGRSSVJUYXA1Tm5UcF9QVVhjTkZtM1B2c2Fja3JmLXAwUU1CekFoM3ZVUkIwMDRZb1Y2aGpnMnFaVXp0NlhMSUJyX2dsRTQ?oc=5",
-            "source": "Yahoo Finance",
-            "date": "12/09 14:41"
-          },
-          {
-            "title": "Why Tesla Stock Could Drop to $300 Now That a SpaceX Deal Is Dead",
-            "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9yZTlpZldidUpBeDZmZmVYTHppUzY2UjN6TmV3eXlJaWJuRkFRRTVMOEItUEZZWDlfaGFxRjZHSFFtdVVOcXJzcFU1ZjhveHR3RGNKVE9pUVA4bkYtbDU4Zmx5RVRlQS1tR2hCNHhieTA3R0NCaTdMcjNwUQ?oc=5",
+            "title": "Tesla Stock Is Having a Terrible Week But Worth Buying at This Level",
+            "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBhM3Ixb2d1TGJQelk2TktWZldlQVpUcjVCVG1oTUdSLXA0dkY5Q3hKRFdNTzVtWU5haGt3RWZrZ2wxMDNjZnp1V1ZsR0RrYnY4Z181RVVKcl9nWWUtOHY1TGE5Y1Z1NXpObTI3NEMtOE8?oc=5",
             "source": "Barron's",
-            "date": "12/09 06:10"
+            "date": "12/12 03:27"
           },
           {
-            "title": "Tesla Stock (NASDAQ:TSLA) Notches Up; Could Battery Storage Save its Share Price?",
-            "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNTEc5OTVwRXUyeFhfaUZXWDNIaFpaTVduVzNtYWxkSlY4djdIa2ZhTWJmcm1KMHlvWTlHSFFvcDJ2SUxKYkZJNElrdGpoeGx4ODhQallRS1g1WmVjS000aGVQY2JtODctVDFYZUllOGxmUGRXcl8zWU9IZGN1ZTA1TzVKZ1JOajFBX2NOYWV1el9tbEFCUEJnaF95Zy1FclJudFBObXhVMHlGQQ?oc=5",
-            "source": "TipRanks",
-            "date": "12/11 02:37"
+            "title": "TSLA Stock On Track For Worst Week In 4 Months: Wells Fargo Says Tesla Will Make $9 Per Robotaxi Trip In Future",
+            "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOYk9RSmtRR0tzRVN0V2tjNDAwOUVSbE50R01aeHpyS1FNSlJ5LXNLcmtuR2ktVnFlYzRabUYtM3BOTUpnbm15ZFg2VkhyVnFYS045MU1kdTA1TGd2X2tOcExZZ2ZDdDZEakI2QW9ERkR3blZpV3VVdFhQT1NuR2Q2SEVWdGlNcFd6M09tQVVYZ0xrMTQ1bzln?oc=5",
+            "source": "Yahoo Finance",
+            "date": "12/12 02:38"
           },
           {
-            "title": "Tesla Falls 4% as Morgan Stanley Says SpaceX Merger Revival May Need a “$1T Market Cap Gap”",
-            "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNYWVNcnp1dS1zRW0yaFZjbHRzb2d6Ry0tNW51VktEMFpkUzJfZF90cEZDWmJRZmtZU0xVcXVzbnR4cmpPT3dPbmdiMXpqTTVXcHUtMmY5amRRYnR1SlAtb3JINGJNV3RjSXJnMnZPel9mX0MwRE1GTC1zZ0ZyblM3SWgtQTZzY3BoM1RCZHRva2FBVzNwbzFLMXJUVmhqWWQ5SURVSjdETDhNU2hlOGlRMG0xRQ?oc=5",
-            "source": "TIKR.com",
-            "date": "12/10 11:12"
+            "title": "With SpaceX Merger Talks Over, Is Tesla Stock More Likely to Hit $500 or $300 in 2027?",
+            "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPMzFFRDdmNXRicWQtbEpxcDdyUDB2WDBNdV9CRjlYc0pnaGF6dXNwYnZCZmMwbEs3eGhSWUF5MDhjeTYtMVBpRHdYNDBEckxFSHg5MFR6OVhjZ3dwMFBTMG82djJrTUlwOWRpWE5abHZ2S0stcU05ZFZuVElDS0ZISnB1bktuSlRIM01talJMQUJHeE8tb1hTUU9oaXY3ejMyMFZsMTJ4T3U0aVRLdzZjbjJNd2M0ZU1uYUszS2ZjWHJKZzFjZm5aaGFDWQ?oc=5",
+            "source": "The Motley Fool",
+            "date": "12/11 01:15"
+          },
+          {
+            "title": "Wall Street Makes Stunning U-Turn on Tesla Stock",
+            "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNSEhrUm9BaUJOazRWY3lHWGpyNUM4TVVxUF96WFFMbmk4UmdfQTZ6S0VTNlNodmNQeWZxbVlyYUp5SkZldTc4c2FDdWg5eG9aOFF3R2tOZUxkZHpzQm9tcnhvLW4wbUxwZ1FiQm1PY0Zab3BCazZOc01KRFRtYnV3RjVLSjktcVNjeFFJRk41UXFwNXBtX0hfcm5LeF9ObnhwdmVUTVpFMUdGWERh?oc=5",
+            "source": "TradingView",
+            "date": "12/08 23:02"
           }
         ],
         "ib": [
+          {
+            "title": "TSLA Stock On Track For Worst Week In 4 Months: Wells Fargo Says Tesla Will Make $9 Per Robotaxi Trip In Future",
+            "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOYk9RSmtRR0tzRVN0V2tjNDAwOUVSbE50R01aeHpyS1FNSlJ5LXNLcmtuR2ktVnFlYzRabUYtM3BOTUpnbm15ZFg2VkhyVnFYS045MU1kdTA1TGd2X2tOcExZZ2ZDdDZEakI2QW9ERkR3blZpV3VVdFhQT1NuR2Q2SEVWdGlNcFd6M09tQVVYZ0xrMTQ1bzln?oc=5",
+            "source": "Yahoo Finance",
+            "date": "12/12 02:38",
+            "bank": "Wells Fargo"
+          },
+          {
+            "title": "Wells Fargo Slashes Uber Stock Target Over Tesla Threat",
+            "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQQlZYbzgtcUpwUEV5eGhJcWFEX1VaeUsxbkxWdHhyVUJrRUtROFphNEVWa204X0xXSDRCUnltQUZQVWNyR1JrUFRmX1hxOVMxdi1HbTYzY29FcnhzZi1aSE9sWGZZeWs3VWVZV25jcDdhcVd3dGp6WXpod0NXdVpoT2N6MkFJdERSejRfcXZTYjRNSTN6VEYtM3pLNHpUVE93MzNOanNIUEJIdFgwS05heVFDZUU2QQ?oc=5",
+            "source": "TradingView",
+            "date": "12/12 02:02",
+            "bank": "Wells Fargo"
+          },
+          {
+            "title": "Wells Fargo initiates Tesla stock coverage with Equal Weight, $345 target",
+            "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNWEJzWDduckRrMVRxVUlxckVjbjY0dExKUENHdjZHU3htbG12YlpjdHlZQm1GR21GRE1ta0tKZlFTaHBoQzBrZ2JrY0x6Tm1SeU9KM2ZBQXpMb1RqV1Q0T3pPMjdTb1Y2MWFsNVBScTBKSGFVZ1dROXRCWGpwTDVLS3AwX3VEb0tNTmE1SnhXRkpuM3ZHMEhNUFpGUm93Sy0zNk1PVjBEamplVDROYW0wTXIwa19TT2NvSl9FdEpIT2d6OU1UQzhVSU80RQ?oc=5",
+            "source": "Investing.com",
+            "date": "12/11 20:05",
+            "bank": "Wells Fargo"
+          },
+          {
+            "title": "Wells Fargo starts Tesla coverage at Equal Weight with $345 price target",
+            "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQNUctVHJlenZGYXZtOF9ncU9xR1pQUE9YRkhEUFFieHBvZmozSmJmMzhWOGw3QmpVXzdhLXBQU1VldnVXWmh4aUdzMWFzM0lVYXdDQUN0cl81WHZFckhQUG5UNmNCSjF3UjFmSXUybk4zbUVXLVRNWmRDTnlQRHljS1Z2RVAwT3FGbmh6U0J0MmNKZ1Y3aFVwOTJJdEhjSU0?oc=5",
+            "source": "PrimeXBT",
+            "date": "12/11 21:02",
+            "bank": "Wells Fargo"
+          },
           {
             "title": "JPMorgan cuts Tesla price target to $380 from $430",
             "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE52OFVtbDFubk02WE1kLS1BVjZtVHhEZVZNeDB0NHplU1E3bGg3dzZtdlljSm9XTkJZOU9GQ1JRdFJaeldmUW1EdXpTWDBsQkxhTnBzbFBrZ0ttbWRwcDYtRFdpdjNhZlBkVGpuMFlvTTZEUQ?oc=5",
@@ -182,42 +210,32 @@
             "bank": "JPMorgan"
           },
           {
-            "title": "Deutsche Bank sees a SpaceX stock win in the dead Tesla deal",
-            "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNRkh5bnA5TV82N0RfR0ZhODNvUU9RLTJOQUNUVHdHaTlLa0xmRmhnaE1Bck1YZ3BDRzhoSnFNN2dVVzBjU0FKYUZGMWQ0aVRVbXE5b2xBOHVDUFJXb0kyWkU1NTVCdHBZMUtLX1Z3Ty1qaTlfbFI1RlZEN1NSY01XYXpabDEwRDA?oc=5",
-            "source": "Yahoo Finance Singapore",
-            "date": "12/10 14:03",
-            "bank": "Deutsche Bank"
-          },
-          {
-            "title": "SpaceX Soars 6% as Morgan Stanley Stands by $300 Target After Tesla Merger Talks Collapse",
-            "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQeWFuYk5RSFJVRHZpLWFXd0VHQm5lZUs3UjhOYkFvNjF1aFQyT2JhdHJteFVXZ0o4b2hlMXV0Y1FyQWNjc212SGZBSkdnNTI4bWlZX3dSMHNjYXlPZlRick1tUzh5VDJ0SGs5d1NxSkhqMG1aRkg5dGpQNndIdUFUR1NGcG1CU2NOM0N1TVdaZm1tVkZYamhKV0tiNmZLMHJra1lRaWdvb1ctWGpfLW1mUjRJSQ?oc=5",
-            "source": "TIKR.com",
-            "date": "12/09 07:20",
-            "bank": "Morgan Stanley"
-          },
-          {
-            "title": "Jefferies maintains Tesla at Hold, raises price target to $435 from $375",
-            "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQazF1OU8zVVJpVkJJNTVsVTExTVNTczBwVWU1cFBtMHdzakRPb0V1cHNoME51c3QyaTdTNldiVWVYUmV4VFZ6Qk5KX0hQd0tmNHRXajhYbVJ3M2pfRjVELS1VWTlYb1hpMFdIcDhiZG5Ec3JLWmNKQWd1VnRtd2NqYUtaY2t0bE5GOC1rYkU4enUxMk5CdzZXcVJUcGRaQkhLc3ZVcjdKWWR0Zm1STFBYWC02djM5aUtGQVFoc3pEdjlKNWVvMVozdmlxaw?oc=5",
-            "source": "TradingView",
-            "date": "12/08 00:16",
-            "bank": "Jefferies"
-          },
-          {
-            "title": "Jefferies Adjusts Price Target on Tesla to $435 From $375",
-            "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNTlY5THVPeFlsN1Q5a1o3MVU3TGMyaS0xNEREYkxjYXdBX2doTVBza0toc2xGdzlpM3NCbFotRFkzTU41S3dKZTFNUXBJVEs2OGJvdUE4a1ZTSlg1Z2prRzU0TGlpNDVadUo4VHo1WEl0M0pUWW5BTk1iSjFTTG4wSUNQWE5BTFFDQmdnVXRCTEpaMkRfTGtPQmdzSkI4am1HSFBScVN1WU9kbWpJ?oc=5",
-            "source": "marketscreener.com",
-            "date": "12/07 20:11",
-            "bank": "Jefferies"
-          },
-          {
-            "title": "Tesla Gets Baird Downgrade, JPMorgan Target Cut After SpaceX Talks End",
-            "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPeWxCdWlYR2hxczMxV0hEWlJZZHNmTGgycW9reFUtR2dlUVVZVjVKNVlkRkgwMDBMN2x5YzJXTlRkOUtrY01MSExuUnp1TFozZUxTc1M5Tk95bmxWQUw2dGgyUjd5c2prNXZhTHV2cnpZUnFwTmtwN3FVMGVRSGJPWFVMazN0NnRFNVptd3hkaWNUWTJPRXRTMGFSZFNoOXNMRHBsSFctTnA?oc=5",
-            "source": "Electric Vehicles",
-            "date": "12/08 00:36",
-            "bank": "JPMorgan"
+            "title": "Wells Fargo Cuts Uber to Equal Weight, Cuts Price Target to $64 on Waymo and Tesla Threat",
+            "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9Ba1owVnZpRjdTWmdzTzRGZXlVUU5xdlN5bmk4M2NKVFExaGY5VFdHUGtCS1pJek5xc25XRzZSMWw0akRiMGVyUWJYY1VncEZsOHVUZkJJWll2ajlIQVFYT3I4T2E1TXY0dE5wbVNveTMyQW9kUXc?oc=5",
+            "source": "BigGo Finance",
+            "date": "12/11 21:05",
+            "bank": "Wells Fargo"
           }
         ],
         "seeking_alpha": [
+          {
+            "title": "Nasdaq slips nearly 3% for the week despite Friday gains",
+            "link": "https://seekingalpha.com/symbol/TSLA/news?source=feed_symbol_TSLA",
+            "date": "12/12 06:19",
+            "source": "Seeking Alpha"
+          },
+          {
+            "title": "Tesla: Why Losing SpaceX Might Be The Better Deal",
+            "link": "https://seekingalpha.com/article/4977149-tesla-why-losing-spacex-might-be-the-better-deal?source=feed_symbol_TSLA",
+            "date": "12/12 01:44",
+            "source": "Seeking Alpha"
+          },
+          {
+            "title": "Wells Fargo flags Tesla robotaxi threat, downgrades Uber and Lyft",
+            "link": "https://seekingalpha.com/symbol/TSLA/news?source=feed_symbol_TSLA",
+            "date": "12/11 22:47",
+            "source": "Seeking Alpha"
+          },
           {
             "title": "SA analyst upgrades/downgrades: TSLA, SOFI, CHWY, CRM",
             "link": "https://seekingalpha.com/symbol/TSLA/news?source=feed_symbol_TSLA",
@@ -235,38 +253,26 @@
             "link": "https://seekingalpha.com/symbol/TSLA/news?source=feed_symbol_TSLA",
             "date": "12/10 04:26",
             "source": "Seeking Alpha"
-          },
-          {
-            "title": "Tesla: The Lower It Goes, The More A SpaceX Merger Makes Sense (Rating Upgrade)",
-            "link": "https://seekingalpha.com/article/4976267-tesla-the-lower-it-goes-the-more-a-spacex-merger-makes-sense-upgrade?source=feed_symbol_TSLA",
-            "date": "12/09 23:51",
-            "source": "Seeking Alpha"
-          },
-          {
-            "title": "Cathie Wood continues buying SpaceX despite Tesla merger collapse",
-            "link": "https://seekingalpha.com/symbol/TSLA/news?source=feed_symbol_TSLA",
-            "date": "12/08 17:15",
-            "source": "Seeking Alpha"
-          },
-          {
-            "title": "Where Next For Tesla?  We Think A Merger May Yet Happen",
-            "link": "https://seekingalpha.com/article/4975598-where-next-for-tesla-we-think-a-merger-may-yet-happen?source=feed_symbol_TSLA",
-            "date": "12/08 08:35",
-            "source": "Seeking Alpha"
           }
         ],
         "investing": [
           {
-            "title": "Tesla scraps AI4.5 chip plan, eyes robot chips for cars- The Information",
-            "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPVi1MS2JOZndkQmczckt5d2RGZXlrQlMzM0MtWDRTZEJraThmbEd5bUVTcVNDZ1ZqWVg3SW5wcGJSQ09LT3Y1b2lzWnYtSlZEYXhhenA5b2tkR21sSm9PeDZIcUxIUmRmdld1RjZyWlA1T2pNTFRsN1ZGQVprbXlSWGpYS0dqNGlNUDcxZWZPcEF5SFo1ZVZzMHI3ZHFRNjdRcENXTndJZ2RlbHk1RTZucy1PWnJZSmRWS3B6RzlDemp4c0lhU25jUFNiNA?oc=5",
+            "title": "Europeans split on Tesla’s self-driving tech as EU vote nears By Reuters",
+            "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOU1hnNjFZSXp2amRDT0ZhOFBmYXNYckRMY1o1clRBMTA1ZmFRMVJELW1scVpDUF9XWW5qZ1lzQTBqbmlvX184NEVFRHBGN3UtcllNZVZZREFSSGZqWW1hdHoxR0phOHBiTVNlN3hDdXphcDJpVVctZ1hLUHV1c3JrcEM5WFB6cnlyc1VSMkpfTDRWYjdvdDYwWFJIQnZYR2UxVVQ1OXR4TWxKQldxR1k1aWN1ZHlyeTltZFRKOTFUazBmTXM?oc=5",
             "source": "Investing.com",
-            "date": "12/03 11:42"
+            "date": "12/11 16:13"
           },
           {
-            "title": "Tesla, SpaceX slam brakes on merger talks; Elon Musk’s AI plans dented By Reuters",
-            "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQYWJKWWtkaU92RkNHX3ZCdjlBZjlHRU5zcjNzaWhuV2dBdmZDMlgxRDNkVFpUdUR2TUpDc2ZtZFRuSFE4clppX0x0N0E2bGpPbjFvNmxYZ3RQUjlJaEllZEU0TFl6ZnR0anlsMFV1SlRTTF9FRzIyTE5heFZhMnJKS1hqLXQxZmNKQXlVZkF5Zw?oc=5",
+            "title": "Tesla and Charter among market cap stock movers on Tuesday",
+            "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPVlR0MkZVZGtENUJlbU5fR291LWFsYWFUa25vTjJWZjBtSEJYVlh2UVoybUlVZ05Ick1rYjhFRDRpZVlWbF9fWHNiZGJmLVFOMVdZQnYwQ0ZTRUdpdlhsRVBBSFBKNHBpNVlLTWxYTTN6cHpYdXFnWWNoaVVTR3FwZ3B6TlVpUE1TaERTWWJMRlhjRUdLNFpDMVl2dzVWc2RQaXJUYi1jNHBlazdOb1RhclJVaFZRWWdLc2l2Ng?oc=5",
             "source": "Investing.com",
-            "date": "12/08 00:01"
+            "date": "12/09 01:33"
+          },
+          {
+            "title": "Tesla tumbles as Musk’s SpaceX merger plan falls apart",
+            "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPMnVlaFlFbGV3bFljTDdZelFBdG01TkhGYVhpUUl2YWV4dnhEcUZNQ3dJWmZRVnQ2SXU1aGhGbHNIQkFCOVBMelQzSHZBaW53NXpLaG5qRGF1Umh4bUlMSzlXSERKV2hXc19oekNSUVBfQ2N3M09FeXZLUzFaR040dGFGQXM4bXRyemQxNEhjWkZiLXVRS0RpdXd5dXBaNzl6eHlXbGtMbU1JWVlsa1NJ?oc=5",
+            "source": "Investing.com",
+            "date": "12/08 06:41"
           },
           {
             "title": "Tesla, SpaceX suddenly end mega-merger talks over valuation deadlock By Reuters",
@@ -281,16 +287,10 @@
             "date": "12/08 07:07"
           },
           {
-            "title": "Tesla faces pressure to prove Cybercab, Optimus plans after SpaceX deal collapse By Reuters",
-            "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQci1wUGlXNmVlaDJJUzNGREdobTB2X3B5NTdjRlB3MU80UGFvN25OTDlTeEdhMFRiejFlbXcxOEFQWTVjRXNvTWxsSERqNXhLZEFzdzl0OG94eTk3cy11SGs2RnphdU1mMkZfTVFYRHpLd1dGSGk2bEd3QjVRUThZUHBadV9Kam1sQUR4c2pmMXYzdGozT2pGWmdkVlV2NUZDeXZ5RGFVWG5zQXFEcU5aRUxzZ2JGMjF0ZDJleXZvSkZwdmUzZUJsZmRtdHhhY0pickE?oc=5",
+            "title": "Tesla, SpaceX slam brakes on merger talks; Elon Musk’s AI plans dented By Reuters",
+            "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOcmtUdnBKSkRjSVVPOUFfekpiMzhnYVhKOVhwNjlLcmVPZGtlTkJoRVFnT0gzZ1dibERqWTZKOXZUVlZjN0ZUb2ZYTDNKSlV0LXByNnA4SzdPRzNhd0lhX2ZRLUs2UFJSZERzYVNuekZUNnlwcGJjX3pfS1dkdWhMYXpqVGNqWXVLS0xUZU5Oak5mNENFdnhNSWxuT3gtNjBE?oc=5",
             "source": "Investing.com",
-            "date": "12/08 05:29"
-          },
-          {
-            "title": "SpaceX-Tesla Merger Called Off: Why Musk Wanted the Deal, and Why It Blew Up",
-            "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNUTZpUWoyZTZ2N1BmRFRhMnpHOFppQ21WbnEtN0ZwbW9aLWVEWEdsNE5adXkzT0pESzB2SFFtS05MQ1lfYjZYbG5PMkZCME4tMnVaZkx0V0lIUVNVMGQ0cFV6UENaejdOaGNqeUVka3MyN3dtY0txb2JPMmpROTNGaTI4elJYejNqVWowOXVkMmtYZDZJNnhoVk1DOGlCam43S2tuVlQzMGFLTVdIZ0p1azVHN3FCSzZiUVZz?oc=5",
-            "source": "Investing.com",
-            "date": "12/08 05:59"
+            "date": "12/08 16:54"
           }
         ]
       },
@@ -462,30 +462,36 @@
             "date": "12/09 11:10"
           },
           {
+            "title": "테슬라 개미들 어쩌나…스페이스X 합병 무산에 목표주가 420→268달러",
+            "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE0wT21VandubzNVSXFjbDBqZDRhMjIyQmdhXzQ3UEJOVTlqbW56dnROSU81LTB5SGZnYmFXb2tyaF9XU1hhQ0IxZ0N3VXJEVVVvM0hBLXBzTkJZeEg0RkhzZU9HcHd6bGVNZDV3STNn?oc=5",
+            "source": "데일리25",
+            "date": "12/10 01:31"
+          },
+          {
             "title": "테슬라·스페이스X 합병 무산…테슬라 향후 주가는?",
             "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOMDJDQUg0UkNtSzVwcGw0VG5CUHB3UlpZWnZRQ1N3eUZrek9fekFnaDhROFhERHhkQlpKT3dkV1B1RG5MemJvLXpyVkJBQ1VlZmR3SGsyZ0FFZV9oalRUbC1YTERMVklacG9tc1B2dlRveFhYc2FqNHpLNWpzTDVjODIxNUJhYTFvSnVR?oc=5",
             "source": "조선일보",
             "date": "12/08 08:23"
           },
           {
-            "title": "테슬라, 메가팩으로 AI 전력시장 공략…스톤엑스 목표주가 475달러 유지",
-            "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE8yV0F3cEdjQmMzQzBvMm1UQ0tUaGltQmFCRjJ4d1JOU3M0X3ktR0FtQVhJY2xOQ1R5emtnQjdrMzk4N1o0QXQwdVg2c3UyRjFmX0xuWlhfLVZ1WGxCZnZ1cm5YVWowUQ?oc=5",
-            "source": "제민일보",
-            "date": "12/10 22:26"
-          },
-          {
-            "title": "테슬라 개미들 어쩌나…스페이스X 합병 무산에 목표주가 420→268달러",
-            "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE0wT21VandubzNVSXFjbDBqZDRhMjIyQmdhXzQ3UEJOVTlqbW56dnROSU81LTB5SGZnYmFXb2tyaF9XU1hhQ0IxZ0N3VXJEVVVvM0hBLXBzTkJZeEg0RkhzZU9HcHd6bGVNZDV3STNn?oc=5",
-            "source": "데일리25",
-            "date": "12/10 01:31"
+            "title": "합병 무산 테슬라, 주가 300달러 깨질까…목표주가 줄하향",
+            "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE93S2x3WFZxLWsyUWZ3TG4yRl94Yy1jNkR1QjBoUG9uOE5pOGFVeTNKd254T1NNQUhOcDB4VU9Xb0F4MUlzTlotMTROQ1pSeDh3LXBubmdKa25TcDhpRklxc2I1QXpuN2U00gFuQVVfeXFMT3BoRTlvOVFwNUtyVUVVMEhrd1g2Y25fNFBVSnFxWEw3Yy1oS0xhVFhLSjlKZGo4dENIX1RwU1R6cGxDWUE2bmM3RVBPQWVHem1DTHNmdlo0cUY3SzRGcUVPNDQzTkJxWVFSODc1eWc?oc=5",
+            "source": "머니투데이",
+            "date": "12/08 09:28"
           }
         ],
         "en": [
           {
-            "title": "Sell SpaceX Stock, Says Analyst, as Shares Are Headed to $100",
-            "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBWME9pZDJXSGJtZXQ3VjhVbjdXMVVidWhqckVkbVhVdFRGcEtZWGNZNU5Dek1wZ0FKMEREM2hRTFVRY2lVTGRweVJkMnpnQmxOVmo4blRXM21RV25oM05GTzZvVWNyN09KcDdZ?oc=5",
-            "source": "Barron's",
-            "date": "12/10 06:10"
+            "title": "Prediction: These 2 Stocks Will Be Worth More Than SpaceX by the End of 2027",
+            "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNU0o1WUUwUmdmQ1E5THlLd0QzNDhSQWJtMUVUcjE1X0szRnFSUlNXdnBQRkJ5U2lBSm83eGlXaHNaYVoyOEl2dGRWRDBteE5FLUU4LU5USWwzTjQwNEZZSWNnS1RpWVdHQ0FVR0Z5SmVTU0s5RHFUcnhPdVo3X1JrYjVsbWNjR3l1MHFzOFozdzB1R2RmTkpZVU5DZG1oTGt3RVlJUzZieWlDWmVYbTRnS096S2pMampKY3c?oc=5",
+            "source": "The Motley Fool",
+            "date": "12/11 00:00"
+          },
+          {
+            "title": "Jefferies’ Sheila Kahyaoglu Has a $210 Target on SpaceX. The Stock Is Down 14% Since Its June Debut, and Her Case Rests on the AI Buildout",
+            "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQdTlibzhDS193NXpid2NxSjBwZ0dwa0xObGlwcHJ1MmJ4dU5FSG8xdENVOE1lWm9pN29lVGRvXzN4ZU55cS1VQXpVTzY5OVY0eXNvTGtiYk9XZHpKMlhJUjhsbVpqMmp1T0dJVTdFcEw5UzRZdGhiYWZOMWh1Nzc2Rzk3ZTJGR2tVV0FJS090aFpJUDQ0eHB2eVNJVTZubzZaMFlz?oc=5",
+            "source": "Yahoo Finance",
+            "date": "12/11 05:02"
           },
           {
             "title": "No Merger, No Problem: SpaceX Will Work With Tesla Even At 'Arm's Length,' CFO Says",
@@ -494,26 +500,13 @@
             "date": "12/10 00:41"
           },
           {
-            "title": "Morgan Stanley Analyst Says SpaceX Stock Price Could Double",
-            "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE8ySHQybHVITXlVUjYwRXpvMlR1REhXclJvR1M5d0FPcGtzQ29WdnZoZHhBRUltRm1fejR6WWNwd2tDWjU5Q1pQR2w0MjUyZ1hCOEZJT2VIeFJWcHpvNWRVMk9IVGZneGtMdnZDNQ?oc=5",
-            "source": "BeInCrypto",
-            "date": "12/08 05:57"
-          },
-          {
-            "title": "A Quick Look at Today's Ratings for SpaceX(SPCX.US), With a Forecast Between $210 to $300",
-            "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNcThSY1h4OTBocC0yQ0FOYUNaMGZyM2xYV1BuYTJVakh4ZjVyeWZtV1JfNS1UdGR4M2ZPZnRFN0V6b3pLa0F3TFVpa1pGLVdrS0U2bWh1YVpRaEU2dDkwemJkSmFXV1ZaeWEyYnFrczdpWmNZUVRaNENUTHFFTWFjbV9wZk5PRVBmYXM1RUdXY0M2cDJtNzdVcg?oc=5",
-            "source": "Moomoo",
-            "date": "12/08 22:00"
+            "title": "Sell SpaceX Stock, Says Analyst, as Shares Are Headed to $100",
+            "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBWME9pZDJXSGJtZXQ3VjhVbjdXMVVidWhqckVkbVhVdFRGcEtZWGNZNU5Dek1wZ0FKMEREM2hRTFVRY2lVTGRweVJkMnpnQmxOVmo4blRXM21RV25oM05GTzZvVWNyN09KcDdZ?oc=5",
+            "source": "Barron's",
+            "date": "12/10 06:10"
           }
         ],
         "ib": [
-          {
-            "title": "Jefferies’ Sheila Kahyaoglu Has a $210 Target on SpaceX. The Stock Is Down 14% Since Its June Debut, and Her Case Rests on the AI Buildout",
-            "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQdTlibzhDS193NXpid2NxSjBwZ0dwa0xObGlwcHJ1MmJ4dU5FSG8xdENVOE1lWm9pN29lVGRvXzN4ZU55cS1VQXpVTzY5OVY0eXNvTGtiYk9XZHpKMlhJUjhsbVpqMmp1T0dJVTdFcEw5UzRZdGhiYWZOMWh1Nzc2Rzk3ZTJGR2tVV0FJS090aFpJUDQ0eHB2eVNJVTZubzZaMFlz?oc=5",
-            "source": "Yahoo Finance",
-            "date": "12/11 05:02",
-            "bank": "Jefferies"
-          },
           {
             "title": "UBS keeps $230 SpaceX target, projects 9.7 GW of compute by end of 2027",
             "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBjUndDcThxVUo5U3h5MnQ3RnpCMUpsanJ2QkNVUDJ3ajdDLUNVdmozU2p2Tm14ZG0zZkxGbWU4d3hlRVV4NFItMEhsTEdfd2NJRWlHNF82VGlnbzBfZUs3MFdyOG5TSnFvemxDTUpCZDctNFU?oc=5",
@@ -522,11 +515,25 @@
             "bank": "UBS"
           },
           {
-            "title": "SpaceX Arizona Facility Buildout Approval Is The ‘Largest Earnings And Valuation Driver’ For SPCX Stock, Jefferies Says",
-            "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxPa3QwakJjX3VJTTQxSFJjWFV6enBXOWhHLUdZVEVRZE4tTDQ3TlZDdG53T0kwdm1pWDBudnNWV2JTNHE2b0pwbDJpUDN6VWpEUTM3cXBkeXZtWTJCTnQwWkd6cjM3eEdlMnBsWU9XTDEtcFJYdzdPUWZ1d0RhZE4wOG1FcWNXNjdESUs0NGdsZFVYbWhmdnVwbjNNRFZpZ0dUU0x3ZXVOX0syVkRZV2VjdlViV1AtXzQzT1dlcGdkQ3NIUVlJeDNDSm9oNnNObzRjSC13WXBxOUwwUklhUExuc0x0d2tRQzB1VHVlVVVxT3huMlJ5YlRIVkgySHc0X2tXTXA5SElhanA?oc=5",
-            "source": "TradingView",
-            "date": "12/11 03:39",
+            "title": "Jefferies starts SpaceX at Buy with $210 target, valuing Grok and AI software above Starlink",
+            "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPMWlrVmNmSlpGLVdSR2JkOWFnZ2lNa3M5cDJfZWZJbDNDdUllVXQ0RFZQdVJXQnpJMzV0T0xMWUpMVEhMbnZkd3hQUkFJQU9hYjB0Vm95VWRobGhLWjJFbkVvVlFidHh5VDI0UlVNUFdaUm5icE83NjdiOWxqUjBnQzc0ZHpiLURzLWdxZHZWRWVZUVljT3VoVm12bU83aEhkTklCMGdnSnc3RWF5WVVtRXVZXzZpaWs0MXBxZWFtVERCdw?oc=5",
+            "source": "Dealroom",
+            "date": "12/12 00:24",
             "bank": "Jefferies"
+          },
+          {
+            "title": "Citi Trims AT&T Price Target After ‘Too Aggressive’ Pricing; CEO Stankey Calls SpaceX Just Another Competitor",
+            "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNWFRmaVFRbHpZLXF6TWJ5b0kwZGM3RVlxYXRIZWtDVGxCV3N1dDUyd0JMQ2hwRkE5X1ZVUHBibmxHdjNzLUdOVERJSEIzakJyZGh6bWp1S0pzVUd1YUJYN2tfbGlGMUZvX1V4YmRpc0JGUWQ0QlRCN1dwTkJubjZSaXpEWWs5Yzg2YzBkNWl1eG55N2M1?oc=5",
+            "source": "Yahoo Finance",
+            "date": "12/11 09:17",
+            "bank": "Citi"
+          },
+          {
+            "title": "'Massive Call Options,' Says Wells Fargo's Ken Gawrelski of Tesla's Robotaxi and Humanoid Robot Bets. Tesla Stock Is Down 23% This Year After the SpaceX Merger Fell Apart",
+            "link": "https://news.google.com/rss/articles/CBMisAJBVV95cUxPdGs4b2tUXzVmb0FXaFNrN19UM0xNSk53ZE83TFRLQTVfQmRXUDlnVllYVUNYcDB2NmFrdWVqZy00Y1lBb3pkLVJHLWxBai03d2x6TzliUFFDSlZocEI3TG9fOTBrem50dzlaM1V1dnRtMUgtTXJ4VVZ2VXFJTDNmRzFZal9TTXdOZXNqRWtSUXpHaEtja09rY2FuZGdoZ0drX04xMmFkYVRsTjAtVFFwVmVya01WbUhuNlozQU9BUXFXUWp5dWppM1NrdXNGMFo4RnctcHpaRnNmM0l6VmdOQjFYWGhYcnBFVjVfME1QbW9Lb2h2Tk14bXlmOXBYdVhtTFBiRDVKVExyOE14dVY2ZTQzS1JRRGotUXNQM0hDYUV1QzJBaXBrTjNUUHVGWUNj?oc=5",
+            "source": "24/7 Wall St.",
+            "date": "12/12 00:04",
+            "bank": "Wells Fargo"
           },
           {
             "title": "SpaceX Soars 6% as Morgan Stanley Stands by $300 Target After Tesla Merger Talks Collapse",
@@ -536,21 +543,20 @@
             "bank": "Morgan Stanley"
           },
           {
-            "title": "SpaceX stock rebounds after Morgan Stanley reiterates $300 target",
-            "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNUC1GaHgxczBQa2hHTl9tVWhib0Z2aWlveGs5b1lWWllpTnhLbzdMM0FYdklIa05MMDZBZWVEQzl0czVVOWVzamxqUjZFU0QyMmk4SG0xTTJYbUZhZ3ZSU1JZTWJQaFU5S0Z3eFk5bXY2ZXliaklULXctNmtQc1NlZDhqZk1IOUhPeGZKZHRkbkRCOE83cG9aRHhmSXluWFQyUkMtaUpOMnAwd1UtOXRMcVBUNVRvUTdOdjdxQlh3?oc=5",
-            "source": "StreetInsider",
-            "date": "12/09 00:12",
-            "bank": "Morgan Stanley"
-          },
-          {
-            "title": "Tesla Gets Baird Downgrade, JPMorgan Target Cut After SpaceX Talks End",
-            "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPeWxCdWlYR2hxczMxV0hEWlJZZHNmTGgycW9reFUtR2dlUVVZVjVKNVlkRkgwMDBMN2x5YzJXTlRkOUtrY01MSExuUnp1TFozZUxTc1M5Tk95bmxWQUw2dGgyUjd5c2prNXZhTHV2cnpZUnFwTmtwN3FVMGVRSGJPWFVMazN0NnRFNVptd3hkaWNUWTJPRXRTMGFSZFNoOXNMRHBsSFctTnA?oc=5",
-            "source": "Electric Vehicles",
-            "date": "12/08 00:36",
-            "bank": "JPMorgan"
+            "title": "SpaceX shares can rally more than 60% from current levels, says Jefferies",
+            "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5ac1ZhMmhFYUoyUUtvRXBOZFJaLVl1LU14d2U2bnBrVlhiQU4ybXd6dzdqMFpzUE8tN3hxR0dSejVBWkh6YjRldHJHbngzS3EyTG5Nb2wwLW53RHZCcTl4b1c1THFyZlhYUDZBN0dHQ0RseHdLQ0FsdjJn?oc=5",
+            "source": "CNBC",
+            "date": "11/23 17:00",
+            "bank": "Jefferies"
           }
         ],
         "seeking_alpha": [
+          {
+            "title": "2026’s biggest IPOs: SpaceX, Anthropic and a year of mega-listings",
+            "link": "https://seekingalpha.com/symbol/SPCX/news?source=feed_symbol_SPCX",
+            "date": "12/11 23:35",
+            "source": "Seeking Alpha"
+          },
           {
             "title": "SpaceX cleared to use land in Arizona for 6 GW Colossus 3 site",
             "link": "https://seekingalpha.com/symbol/SPCX/news?source=feed_symbol_SPCX",
@@ -580,12 +586,6 @@
             "link": "https://seekingalpha.com/article/4975950-spacex-the-tesla-merger-drama-is-over-the-lock-up-saga-continues?source=feed_symbol_SPCX",
             "date": "12/09 04:11",
             "source": "Seeking Alpha"
-          },
-          {
-            "title": "New York Times CEO dismisses early AI disruption concerns, charts growth beyond 15M subscribers",
-            "link": "https://seekingalpha.com/symbol/SPCX/news?source=feed_symbol_SPCX",
-            "date": "12/09 03:01",
-            "source": "Seeking Alpha"
           }
         ],
         "investing": [
@@ -596,16 +596,22 @@
             "date": "12/08 20:15"
           },
           {
-            "title": "Tesla, SpaceX slam brakes on merger talks; Elon Musk’s AI plans dented By Reuters",
-            "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQYWJKWWtkaU92RkNHX3ZCdjlBZjlHRU5zcjNzaWhuV2dBdmZDMlgxRDNkVFpUdUR2TUpDc2ZtZFRuSFE4clppX0x0N0E2bGpPbjFvNmxYZ3RQUjlJaEllZEU0TFl6ZnR0anlsMFV1SlRTTF9FRzIyTE5heFZhMnJKS1hqLXQxZmNKQXlVZkF5Zw?oc=5",
+            "title": "Tesla tumbles as Musk’s SpaceX merger plan falls apart",
+            "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPMnVlaFlFbGV3bFljTDdZelFBdG01TkhGYVhpUUl2YWV4dnhEcUZNQ3dJWmZRVnQ2SXU1aGhGbHNIQkFCOVBMelQzSHZBaW53NXpLaG5qRGF1Umh4bUlMSzlXSERKV2hXc19oekNSUVBfQ2N3M09FeXZLUzFaR040dGFGQXM4bXRyemQxNEhjWkZiLXVRS0RpdXd5dXBaNzl6eHlXbGtMbU1JWVlsa1NJ?oc=5",
             "source": "Investing.com",
-            "date": "12/08 00:01"
+            "date": "12/08 06:41"
           },
           {
             "title": "Tesla, SpaceX suddenly end mega-merger talks over valuation deadlock By Reuters",
             "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNUjlmTk1tTVBWalBka25kMDlhUjh4bmF5ZURFdlMtaU5Za3hCeVdleGRpVzllbWM5Tk4zVFQ2SVFaZ2pIYS1Zbkw5QmdXbU91YnZYeUppMUdKSkZQV0pMUF9Ra2YzX2l2NGpzVTRQeGJwdzNMX2YyczNmeGo4YlR6cE51T0lfbG1aLWR3TzVYNA?oc=5",
             "source": "Investing.com",
             "date": "12/08 00:32"
+          },
+          {
+            "title": "Tesla, SpaceX slam brakes on merger talks; Elon Musk’s AI plans dented By Reuters",
+            "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOcmtUdnBKSkRjSVVPOUFfekpiMzhnYVhKOVhwNjlLcmVPZGtlTkJoRVFnT0gzZ1dibERqWTZKOXZUVlZjN0ZUb2ZYTDNKSlV0LXByNnA4SzdPRzNhd0lhX2ZRLUs2UFJSZERzYVNuekZUNnlwcGJjX3pfS1dkdWhMYXpqVGNqWXVLS0xUZU5Oak5mNENFdnhNSWxuT3gtNjBE?oc=5",
+            "source": "Investing.com",
+            "date": "12/08 16:54"
           },
           {
             "title": "Tesla faces pressure to prove Cybercab, Optimus plans after SpaceX deal collapse By Reuters",
@@ -618,12 +624,6 @@
             "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNUTZpUWoyZTZ2N1BmRFRhMnpHOFppQ21WbnEtN0ZwbW9aLWVEWEdsNE5adXkzT0pESzB2SFFtS05MQ1lfYjZYbG5PMkZCME4tMnVaZkx0V0lIUVNVMGQ0cFV6UENaejdOaGNqeUVka3MyN3dtY0txb2JPMmpROTNGaTI4elJYejNqVWowOXVkMmtYZDZJNnhoVk1DOGlCam43S2tuVlQzMGFLTVdIZ0p1azVHN3FCSzZiUVZz?oc=5",
             "source": "Investing.com",
             "date": "12/08 05:59"
-          },
-          {
-            "title": "Tesla tumbles as Musk’s SpaceX merger plan falls apart",
-            "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPMnVlaFlFbGV3bFljTDdZelFBdG01TkhGYVhpUUl2YWV4dnhEcUZNQ3dJWmZRVnQ2SXU1aGhGbHNIQkFCOVBMelQzSHZBaW53NXpLaG5qRGF1Umh4bUlMSzlXSERKV2hXc19oekNSUVBfQ2N3M09FeXZLUzFaR040dGFGQXM4bXRyemQxNEhjWkZiLXVRS0RpdXd5dXBaNzl6eHlXbGtMbU1JWVlsa1NJ?oc=5",
-            "source": "Investing.com",
-            "date": "12/08 06:41"
           }
         ]
       },
@@ -792,54 +792,54 @@
       "analyst": {
         "ko": [
           {
+            "title": "StoneX, 임대 모델 전환에 엔비디아 목표주가 $200로 하향",
+            "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE14VlhraGlRbkpEWTdfb2pOLVE5R2R1MFUyWFA4V29RczN5aWZSeXFRd1dnOWdBeUtfbV81VjRtVThwZGVRT1BKVDhZcnh1QzNpOGJraGVNOU9JOXRxY29NYUdteGx4ZEVFYTdjQTBiU2FrSU1L?oc=5",
+            "source": "Investing.com 한국어",
+            "date": "12/11 23:33"
+          },
+          {
+            "title": "엔비디아(NVDA) 주가 전망: CEO 리스크와 사상 최대 실적이 맞붙은 국면",
+            "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNNEpBRExFbHJicmhHMjdfMGlaVmNpU0gwVThIYkFjZFhIMFYxd29VQzBLQlNyYjhyWVJkNWh1MVZxai0tR3pRcDZleVVQSlpiSGF0TEFzaURJaS1nQ3lyVWlVdHBuN1VMc0xLVnpPYTlGcnMyaHdDd0I3aTNzSWh0YjhBOW9iQQ?oc=5",
+            "source": "Mitrade",
+            "date": "12/10 17:00"
+          },
+          {
+            "title": "엔비디아, 지금 살 때?…테슬라 로보택시 2030년 긍정 전망 [월가 업&다운]",
+            "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBLV0taTUpyY2ZPUnlCQVdlZVFGbDBJM0JDVHczdlRrOGRabUtQczlaSHFwTGY5WTZWM0l4Q0xSQlhaMHNqNExoakx4VkFuX25fRUdlUWNuNHlnUQ?oc=5",
+            "source": "한국경제",
+            "date": "12/12 00:02"
+          },
+          {
             "title": "씨티, 엔비디아 목표주가 20% 하향…\"지배구조·수출규제 우려\"",
             "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5pUWc3OW1BTVJYWHI3X1hHbWx0bWVLbjJmcGFndnRlSlNxdWZvbkRwXzA4d2tRT29yY0lib0xpZUhFMWI2RENlRmN6clJSczk3VmZWbnpBZDZnc01XZWhkTkZseG5RS2NF0gFuQVVfeXFMUFBHNnhLNjlWZ1JURVZUT2otWmNtWlQzRmFyTzdKdVAxZXk2T0RzT251WUM0c3VwN0FyeDhoWW9UQXV2MUxBZm13YmU3RXo0NS1jQk9MZG5rc3p6cUFWbGlGUl9kcXZ1UTczT0RyMVE?oc=5",
             "source": "머니투데이",
             "date": "12/08 14:28"
-          },
-          {
-            "title": "Baird, 중국 수출 제한 우려에 엔비디아 목표주가 154달러로 하향",
-            "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5YXzZrSE13eURfQUJncHVkM1JBRF9taEh3cHNPcW5PR1lMcHFCaTNQclI2dUZ0U09sWHpuMGpJaGJJRVI2TTNMTFNhdkZrNmtfMElxOFRCYm1lOGRFTmNiVU9MV2tLbFVseTBUQTJrZVVITGNh?oc=5",
-            "source": "Investing.com 한국어",
-            "date": "12/07 21:33"
-          },
-          {
-            "title": "앤스로픽 상장에도 '엔비디아 불패' 계속…서학개미, 8000억원 사들여",
-            "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE81Z1JKSTlBaGViWkZ3R29GNTctSkFScWNkdGdyRkFiRXg3M09nM2lhQTdYQ0hRdGhwS0JsSWhwZ3hUU1RQZngwX0E0UE4wal9EZThUM2RIb2hTb2Jz?oc=5",
-            "source": "뉴스핌",
-            "date": "12/10 15:49"
-          },
-          {
-            "title": "엔비디아, 내부통제 취약점 공시 후 3.5% 하락…128달러대",
-            "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBwVmxLd044cDdUSnhwYWtTMWpTMVE4MUhmN3d5MGUxSjV3SUlIekZ1aHBzNW5VektCdVlFZDU5dXdyZTk3VHBCVlZtb0RhN3ln?oc=5",
-            "source": "블루밍비트",
-            "date": "12/11 00:46"
           }
         ],
         "en": [
           {
-            "title": "Michael Burry's Model Says Nvidia Stock Is Worth $52. Did Nvidia's Delayed Quarterly Report Just Make His Case Stronger?",
-            "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNRUF6d25melBCZ2N3V21ZamhNMkw2d0pjdGxKcWlMZXFUNWo1Qk5MTHhIZUJ0d0I3ZUtXZlV4NkpBQ2RXWU1WcFFWTGhocUJIMWtZMFpTRjhOb1pma0Q4M29EaGpOaXhLbFJpd0JqRWp3WFIxUTB4Rlc2YlA4Z3dVTkg4dWJjTy1uM1YyUXhyYU41TWQ4RDlBZmtRZlRXZUY0Q3luQlpxV2FtT043ZnZfQkFoU0lsMlpCYTRFSzE2X0dWQ3lmOFBVVnZxa0xPSHVRYVdOUEF4SWpyclFuemZYc244RFBBTTZPX3hSdV91bWUwR0ZVaVE?oc=5",
+            "title": "Nvidia Stock in 2027: The Best Case, Base Case, and Worst Case",
+            "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPb0pCdjlxUGhONlpSWjByZmk0cDRBV3pFMmtqNHk2WjZnM3BkYnczdGtraDgwLTZHM3k3WHA0SUtFc2RYWEQ4NU9QUkYwNlJYdnI5TDlTS0ZiVmM3S1cxd3F4WGlISXE1TXA3WHo2eXl5TnVVb2lxalh2bXZxNi1HZXF4QmtJVUl5Tm1yM0U2cXp1Q21vNm9qTWJUUXpEMXhOdzBwMw?oc=5",
             "source": "The Motley Fool",
-            "date": "12/10 07:40"
+            "date": "12/12 05:00"
           },
           {
-            "title": "Prediction: Nvidia Stock Could Be Worth as Much as $475 in 2030. Here's What Has to Happen.",
-            "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNVDF6eW5HaVlQc0FFUDNtbFRsS1FPTlg3WGRVMW5jclQ4VG9KRVo3SXRka1l5NzdEV29UVldPQkRCX0ptRExWRnNnUzQ4UHpNaU1GM0JjLVRpT2Z2bGp4R3k3cDYyazF6d2gyWTl2R19TRVpPQjJram9yS3JzdzJGZGFTZXRtTlYtQjY3dEpkX01rSTkwZUJmakhoWkw1UF9CRHc?oc=5",
+            "title": "Could Nvidia Stock Fall Below $100 Before the End of 2026?",
+            "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPMVdXQ3FVRkNlQ3hJUlh0a2hwZ0RQVXpDeml2Z21NY3hkV3NsZERWTWs5cTJRZ0d1UkJoa3JMT3FoZDNubVZPQXJrejBieEtVLUs4em42X0ZaLVdDanp0YmotVk93RXNaaW44cnpoYW1fUTJBcTlyc1BIN1BLRTdmUWgtcUQwOUNfanhLTFhKLVZkcHBWRUJ0cmpR?oc=5",
             "source": "Yahoo Finance",
-            "date": "12/10 07:43"
+            "date": "12/12 07:20"
           },
           {
-            "title": "Nvidia’s 10-Q and Huang Baggage Are ‘Distractions,’ Why the Stock Will Still Double",
-            "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1fZkk3ZTQ1SkpPbERKdU1EeDE3cS1PN0VXenMxNHZLc19IZS1nWVRLNTcwdm5lRHpPWVZTZncxcGctajZBb0lXZFIwTFpIZmVLNFBPMldaUUItd1FDQ0xsTG9PQ1VGYXRTd2JEMG1sMWh4bnRuMG1od3E2emctZw?oc=5",
+            "title": "Nvidia Stock Has Almost Erased Its Huang Bump. What Happens Next.",
+            "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE42bTBON3JMTlZuZk5KUzUyQTdvYkxHQTcyLTY2cVZmVzRiLWdkYWF6QnlIUWYwSE5aeUNKZV84MVhsb3BZa1Q3MVJBQnZ4ZHVwbDNrQ29VckxMeDI4RjdIaEpmWVRaT2FQRUdnWkdmMzdDNjQz?oc=5",
             "source": "Barron's",
-            "date": "12/10 02:45"
+            "date": "12/12 02:48"
           },
           {
-            "title": "Nvidia, AMD or Broadcom: The One AI Chip Stock I’d Own Through 2027",
-            "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPaDB1a05NUzllaTl3SlE4VkVaMnRrc3paSXhjUGd1MHp3NUk3V3RNSjJldGJSOFZ0bGZsdWRhVUt0d29NVFpvc2FTdkt1SXhuZnFKVm8wNzhoMC1BQ0pfOWlrN0szS3Y2aTMtN2h6RHpvaXRWT3IxVk1FVUlhMWM2eDB6OWRubmVFVnN3eUhxTE5nVHdSVnhyX3RFMkVTVWtWZ1IzbXpxTm1QRGc4VzVfekJHb1JkZjlaNmxOdkhUX1Z5MzloMFZoUGE0TQ?oc=5",
-            "source": "TIKR.com",
-            "date": "12/10 04:33"
+            "title": "Nvidia Faces $31B Revenue Shift Under Vera Rubin Rental Plan, StoneX Says As It Cuts Price Target",
+            "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOOVBvZkgtTVNGcnZKRkpVckRvSWFkbEpxVDVMcG9yQ0VzX0w1QXowcGVVRng3dVkyOG1ZMnc4NFREYzUwX3NuejFHMHpPMlNJU25HZHRySW85SXJlOGZVYUgxUk5GcVlZQTRLd3A3YzhidE9vNTZfeUVWUGo5VHJuZXhCTHJTbFB2SVZpeWtRdVVWdTJDRDUyVFVNWWM2RkNHU3RvbDhBRFJWcGtMMWl0cjNQNGxlLW55VG43dkF0OUtRQkJXbWZCNnVzYXdldHZxUXVqT1V6VlVTTGUyVkRSQ1pvVkUzdE5mdzdfMw?oc=5",
+            "source": "TradingView",
+            "date": "12/12 00:02"
           }
         ],
         "ib": [
@@ -852,9 +852,9 @@
           },
           {
             "title": "Wells Fargo Issues a Cautiously Negative Sentiment For Nvidia Stock in 2027",
-            "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOV0hSeE1sVjF2WHFZYmtvenhEU1k0VGg0V0F6MmQwTGlrZFJtQ2RqbllxdFo3NHByRVhLNDBUVG5IM0gwbThaT2p4bzVfV1ljVW5YSXNhZGp6OWM1b2lMX3VpMGpJMGZ5WXlVQUhTOVlZdk13R0ZkS054eWVNelN6MFk4X19ONHpRWnYtWUllYjNLLV81aHdCNlo0bWw0M2pvU0M4VDhEakl6OUHSAasBQVVfeXFMTldIUnhNbFYxdlhxWWJrb3p4RFNZNFRoNFdBejJkMExpa2RSbUNkam5ZcXRaNzRwckVYSzQwVFRuSDNIMG04Wk9qeG81X1dZY1VuWElzYWRqejljNW9pTF91aTBqSTBmeVl5VUFIUzlZWXZNd0dGZEtOeHllTXpTejBZOF9fTjR6UVp2LVlJZWIzSy1fNWh3QjZaNG1sNDNqb1NDOFQ4RGpJejlB?oc=5",
+            "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPc0wwOEY2YzdiRGFUTkdGMUp0S3A1NzVyQ1o4Sy1LU2tISFVPaWp2WllkY2RkLXFaNGMxMlRKTEhXblFaZVVZbmI3bEhuTGlrSzNxWXl0NXVQZV9vWXk5Uk0yMDZGMzgwRGpLcWRFOUxEenFnT2xHV0JmUmhmUXZwZ0JkUkJQQUVVYXhqdGE4V3ltVlJDQ0ljZDlYYUw2QVY4UFJIampR0gGrAUFVX3lxTE5XSFJ4TWxWMXZYcVlia296eERTWTRUaDRXQXoyZDBMaWtkUm1DZGpuWXF0Wjc0cHJFWEs0MFRUbkgzSDBtOFpPanhvNV9XWWNVblhJc2Fkano5YzVvaUxfdWkwakkwZnlZeVVBSFM5WVl2TXdHRmRLTnh5ZU16U3owWThfX040elFadi1ZSWViM0stXzVod0I2WjRtbDQzam9TQzhUOERqSXo5QQ?oc=5",
             "source": "Coinpedia",
-            "date": "12/11 07:40",
+            "date": "12/11 17:31",
             "bank": "Wells Fargo"
           },
           {
@@ -865,11 +865,11 @@
             "bank": "UBS"
           },
           {
-            "title": "UBS Adjusts Nvidia Price Target to $170 From $220, Maintains Buy Rating",
-            "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOSlMwUXc0M0FxQ2YxTzBJN0JuaWlKWjNvX2dhUVdIelJSTzJVVGc2RmRfMUVWWHNPOTQ3ZEZYNTZZdS13VkFzeVZCRWJNTlhMYUFvYVpXV0o2OVlCN05keVY5UWtrbVdVNzZQWE9QaXd3QWMyODhKX3RFXzRYXzBOZlVDX0tjb1MzQng0ZU5fVTBKeVBhRjF1NW1fNDJySkkxLWZ3?oc=5",
-            "source": "Moomoo",
-            "date": "12/08 00:02",
-            "bank": "UBS"
+            "title": "Citi Just Cut Its Nvidia Target to $190 From $240. It Still Sees 45% Upside",
+            "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNR21iS1BVSnVTMVNUM0xyTjF4bVpQd1d1Tmg3UnE0aXFQTS13TmRuZXlSdWVHdHNrYmgxNnRXVVlyelVrTmJuaVFKMVFNdmt3anlwVGVNOHZzNlhMVkptWGhLQWdVYTlKalppNF9tWjhtY2c0MXRhUjk0MDJOOXhteFpzenJlWDRWQm8xWGVGX0tWWWx5SkN6YktaTWRFdw?oc=5",
+            "source": "TIKR.com",
+            "date": "12/08 08:21",
+            "bank": "Citi"
           },
           {
             "title": "Goldman Sachs Nvidia stock rating: NVDA Buy despite regulatory risks",
@@ -879,58 +879,69 @@
             "bank": "Goldman Sachs"
           },
           {
-            "title": "NVIDIA stock rating reiterated by Wells Fargo after 10-Q filing reveals export control review",
-            "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQNERHWXRTRndGZU82WHdoM0o2QmVlWDQ4QlJnQzFka1E4c0F1dXZ1ZUgwYWpURkhHampFLXo3MUo0V3RPRVZ0S3gyUVYzbm1pand0c2VBVHVaTEktNWQ4V2piX3NKd09saWpsbDE4Z3RUWjZYSVRRTXhVcnd2SlV2N0lhS1UxSHR4TXY5VURnVkZIa1I5UGFMRnhIY0cyb2JBalVKMjZXaXNPdm15MVNFR2lQdXNTTU5LajdpS3duNENaVk1QaWFnSEdsMUhQX3N4ampITWpmbGh4aS1vYUlORjBiS0pDR3c?oc=5",
-            "source": "Investing.com",
-            "date": "12/10 16:20",
-            "bank": "Wells Fargo"
+            "title": "UBS Adjusts Nvidia Price Target to $170 From $220, Maintains Buy Rating",
+            "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOSlMwUXc0M0FxQ2YxTzBJN0JuaWlKWjNvX2dhUVdIelJSTzJVVGc2RmRfMUVWWHNPOTQ3ZEZYNTZZdS13VkFzeVZCRWJNTlhMYUFvYVpXV0o2OVlCN05keVY5UWtrbVdVNzZQWE9QaXd3QWMyODhKX3RFXzRYXzBOZlVDX0tjb1MzQng0ZU5fVTBKeVBhRjF1NW1fNDJySkkxLWZ3?oc=5",
+            "source": "Moomoo",
+            "date": "12/08 00:02",
+            "bank": "UBS"
           }
         ],
         "seeking_alpha": [
           {
-            "title": "Nvidia's Supply Chain Could Be Its Most Powerful Competitive Weapon In 2027",
-            "link": "https://seekingalpha.com/article/4976888-nvidia-supply-chain-could-be-most-powerful-competitive-weapon-in-2027?source=feed_symbol_NVDA",
-            "date": "12/11 06:47",
+            "title": "Nvidia's Absurd Valuation Is The Real Crime",
+            "link": "https://seekingalpha.com/article/4977234-nvidia-absurd-valuation-is-real-crime?source=feed_symbol_NVDA",
+            "date": "12/12 06:56",
             "source": "Seeking Alpha"
           },
           {
-            "title": "Nscale board considers selling its flagship data center to raise capital: report",
+            "title": "SA Asks: Is Nvidia's stock a buy right now?",
             "link": "https://seekingalpha.com/symbol/NVDA/news?source=feed_symbol_NVDA",
-            "date": "12/11 05:12",
+            "date": "12/12 04:59",
             "source": "Seeking Alpha"
           },
           {
-            "title": "Nvidia plans to retain ownership of systems to crack down on smuggling: CEO",
+            "title": "Nvidia: Your Money Isn't Safe Here",
+            "link": "https://seekingalpha.com/article/4977176-nvidia-your-money-isnt-safe-here?source=feed_symbol_NVDA",
+            "date": "12/12 03:07",
+            "source": "Seeking Alpha"
+          },
+          {
+            "title": "Capitol Hill now turns focus on Trump Administration over Nvidia - report",
             "link": "https://seekingalpha.com/symbol/NVDA/news?source=feed_symbol_NVDA",
-            "date": "12/11 04:37",
+            "date": "12/12 01:55",
             "source": "Seeking Alpha"
           },
           {
-            "title": "Nvidia: The Late 10-Q Was Worth The Wait",
-            "link": "https://seekingalpha.com/article/4976803-nvidia-the-late-10-q-was-worth-the-wait?source=feed_symbol_NVDA",
-            "date": "12/11 02:09",
+            "title": "Nvidia's 10-Q Shows No Signs Of Artificial Demand: I'm Buying More",
+            "link": "https://seekingalpha.com/article/4977140-nvidia-10-q-shows-no-signs-of-artificial-demand-im-buying-more?source=feed_symbol_NVDA",
+            "date": "12/12 01:19",
             "source": "Seeking Alpha"
           },
           {
-            "title": "Midday Need to Know: Broadcom rallies, Nvidia chip prices surge on China black market, & more",
-            "link": "https://seekingalpha.com/symbol/NVDA/news?source=feed_symbol_NVDA",
-            "date": "12/11 01:49",
-            "source": "Seeking Alpha"
-          },
-          {
-            "title": "Nvidia: The Dark Days Are Over (Rating Upgrade)",
-            "link": "https://seekingalpha.com/article/4976788-nvidia-the-dark-days-are-over-rating-upgrade?source=feed_symbol_NVDA",
-            "date": "12/11 01:39",
+            "title": "Nvidia: I'm Bullish, And I'm Not Buying At A 50% Discount (Rating Downgrade)",
+            "link": "https://seekingalpha.com/article/4977117-nvidia-im-bullish-and-im-not-buying-at-a-50-percent-discount-rating-downgrade?source=feed_symbol_NVDA",
+            "date": "12/12 00:22",
             "source": "Seeking Alpha"
           }
         ],
         "investing": [
           {
-            "title": "Closed-door Nvidia CEO hearing exposes ’counterintelligence catastrophe,’ lawmaker says",
-            "link": "https://www.investing.com/news/stock-market-news/us-lawmakers-to-grill-nvidia-ceo-in-classified-intelligence-briefing-5078785",
-            "date": "",
+            "title": "Dell falls as Nvidia changes AI server sales model",
+            "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZE80djAtRTc1bWZCRmFzTHJsdEt4NzBMUDhfdmVuOENXMHNVRDg0RFhsWGJYZjFEZ2YxT3VPald5YnBoSElFVU9lVjhWZnZWNkJvcTZwYnctU0hmRlN4cXNkVU1XamxfSVlySGo4NV9CSDVVY1FzVlZScEhzNUYyQ3VEejJCNlRab082alBXOXA2LVFuQ2hjb0VYSDNsTk1oY3NEcUpmaVlFWDg?oc=5",
             "source": "Investing.com",
-            "rating": false
+            "date": "12/11 21:54"
+          },
+          {
+            "title": "NVIDIA stock rating reiterated by William Blair amid export scrutiny",
+            "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPZXZFTmNHMHdQMXRlLU5aNk5CVV8zWFFVa1hydGhITFJWVVp3ZW13UXJvVUF2QUZoZjJ2d2FBV2dlSHhhdGNPU1lDZERvOVBTdkxabXpEaXFxd21XamZrc1JOX3BsWUVYRjdzLW03MnUwZm9VU29UUm9yVDVKaGIzXzZKZFJVQjhvQ0R5RHhrZXVRSDJreGJDRjUtVlNMelFNU194YmpmTDE5R2xnaHhGZmtNWExvbTQ0djF5dXJYenFNS0I1RUFj?oc=5",
+            "source": "Investing.com",
+            "date": "12/11 00:44"
+          },
+          {
+            "title": "Premarket movers: Planet Labs, RH slide on weak outlooks; Nvidia rebounds",
+            "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNOVJkQUZ5Mk9kVWRYb29yZ1ZmeXRHY2hpSjdoOUhWbW1oenozMGlQbzctaXFVdFpxYkluOUdkVEtjaXd2UDZPcjBubzE4Mm1vWk96ZGNOMEUxTC1yeXhMemc1RU1TSXlHZTNHX19FN1FJUzNBR1E1Z0U3elVrNWkzbGtmLXdvU09SNEJhd3dlSG9mVmN6MV9HT25qWHF0dHQxc2k2bEFkVW5pMDhyeHY3ZVV5cDd3cF96aE1vdVFCZG43RWFTWkE?oc=5",
+            "source": "Investing.com",
+            "date": "12/11 21:09"
           },
           {
             "title": "Morning Bid: Nvidia to Jensen Huang: ’Bah, humbug!’ By Reuters",
@@ -939,28 +950,16 @@
             "date": "12/10 14:43"
           },
           {
-            "title": "Nvidia shares muted after delayed 10-Q filing warns of \"material\" fines",
-            "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQOFBYei1qUzgxNV8yck9PTWxEUHdfZnpGWWQ4TF9ZLXJfV3RHeEp6X3hYWGlxSk5jQ3M1cmZ3Vk9DU2xZbUF0R1BnR0xZT09GbWlRbm92YjBMMnRSY3F2UmFNT0tPU2xyREZmY1pfOEtJb0x1UmhXaGhpMUN3eXlMMHZwVlQ3S3BqU3VFQXZkVXRCQURVblEtUTVsRHp5bjVRc29udnNNTm44Qlp4WVRTczJ2NWpHUk92RWFqVU9JbjJVUQ?oc=5",
+            "title": "Nvidia shares test post-Huang departure lows as AI fears mount",
+            "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOejVpODFRcXlIZl94YTU4aDRTZFJ6b2Q1cTVYT2JrTG9hcTdiNklYOXN2dXh3MEtLOEdRUkg4eDV2ZHNkdmRzTUw5QTZzU0phSnBLeXpvNVo4TkE1aVlEclB2V0VzTU9tTXlHUHVNVGtTWlBhVGZ5RGw4VTBKU09HMVk0OFdZcXFKR2hlUTI4a054V0JoLXlJT1o2bnRkMHNOY1lwZmt4LUJhSzdoN04zZ1gwYjdiLU5zVnc?oc=5",
             "source": "Investing.com",
-            "date": "12/10 18:56"
+            "date": "12/11 19:35"
           },
           {
-            "title": "Why is NVIDIA stock sliding today?",
-            "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQMWpESzBZQ0EwUjdBN3RJaWRpSDhUalgxTGlXZTB0UzdwazlBR1BIZmh0WGd1aDN3T0ZhU0FIb3p6bjRpbjZZLUktOTkwS1VCcEduT2lGVmVhRWdMNVczeXJFcFpkZF9lTFVsOVIxN3duYmNXOWZQU3Nxc2ZrVzE2U3NiZ2tUX3pLSm5NRTRjV2N4X1lsZThCajgwbw?oc=5",
+            "title": "Nvidia’s 10-Q: The bad, the ugly and what the market may be getting wrong",
+            "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQT2MyQXRsNm1qS19VNVJwa2ZlY29IRVJfbzk0aFZsSC1PdnhseWFsRUdsdXliZjRMVGw0ZzYwbHdBbmZsaEl5RDdhNVJwTFg1N0xvMThvQjB6MWl4clJla3JSTzFFaUxiTjVLQ2NSSng0M3BFc3VRUnZuR0J6c0c1elpvcnFxVGtWU3NLQ2hLTjdpTV94eHJPRVBhQ2RvZE12RmdHUnhfNkh0aEpScHluU1BMYW5BRjNVYmRQTGtHUjlwYnpJ?oc=5",
             "source": "Investing.com",
-            "date": "12/11 02:56"
-          },
-          {
-            "title": "Nvidia-backed Nscale halts work on Anthropic data center over funding crunch By Reuters",
-            "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOeElDNXlHbXJ6cnQtRzZIU1lCUGQycHA0MU0wTkxyR1RxeFNKa0w2Y1ZDbU52UTU1NGl5RS1CcWsybW40cTB0UGxuSzhKUDRsU29xRC1HeXVKdHN4MTZIYmd6Mk1ZSkRUXzQ4TXpxRmRsdXFESGNseDFrRnVPRHQ3RjJvZEhqMU05M3RZOXhOUUU4TEZITk4zNzdCdVQwajVqWDVMQUs1UE9ZN2VjcElzMUgtNWZPWTZZd2ktRy00RlRGNHZSdXc3Q0RFS2NpS2JfNDRDZw?oc=5",
-            "source": "Investing.com",
-            "date": "12/10 10:29"
-          },
-          {
-            "title": "Nscale pauses key project; Nvidia flags \"material\" fines - what’s moving markets",
-            "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOTmdjeXVlQUozbThUMjFqVnJtTGhhcXExZndhUE1VYjBTNlQ1cUw4dDdLblJvOWhEUi0tekJIbFZ5cDJIMHJNdG1QbFJ2WXEzb1J0UUJueHlxM1I4WkJ2aC1nS2FJUzhTbWp2aGRPY2kzdGZHU0tFcThVLU5IdFBUekVYaHZZMkpiRVhjbWNHaElja0hkUjJtWHNpdDItMVFRQnluTlNUQ2I1ck9VbkNFak94OWFoa2V4REVaakJlYWNQWlIx?oc=5",
-            "source": "Investing.com",
-            "date": "12/10 21:23"
+            "date": "12/11 02:25"
           }
         ]
       },
@@ -1142,10 +1141,10 @@
             "date": "12/09 07:48"
           },
           {
-            "title": "팔란티어, AI 의사결정 핵심 플랫폼으로 도약…목표주가 274달러-번스타인",
-            "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE85RG5GQzVrbnR0Sk1NYnpfNkVrNEIxeTViZloxZV9QX1Q2OGNBMHpxQ1UzaU4tSjRxWUw0eFFiSUdaU1gwdmF6eWdQRkN4Nm42V2I3Qmg4NEo1OXdubHlrZWVJd3hIYW9HZF9KZzQ4MXNQSkk?oc=5",
-            "source": "마켓인",
-            "date": "12/01 21:07"
+            "title": "\"팔란티어 내년 주가 177달러 간다”",
+            "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE04RmtkaGZUeW5Fck1JbkppRGhIT3dZYXR3SzVuaE13c0J2QjI1QnNmSWV2YUlsc3ZyZE9TUm55UEJiM0hHVkFxUXduUHd1cWMwZk90X1RITVdUZWZhb09ZU3Rn?oc=5",
+            "source": "초이스스탁US",
+            "date": "06/04 01:09"
           }
         ],
         "en": [
@@ -1156,16 +1155,16 @@
             "date": "12/10 23:47"
           },
           {
-            "title": "Mad Money Jim Cramer Sees 40% Upside for Palantir Stock. Does Wall Street Agree?",
-            "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBQcHN3QWU4aXlYTkpTd21yRU8yeElwb081Y1hrQkNTNWxMRHF4Y1EzemdRZHpGY0E5eUt0VW1rT1VvOGlWWlh5RXdzX2RXdjBfSWpiX2xsSzY1QkNzblR2R1JYdGlMTENzanBic1pWQmNYcHcyd05rX0lB?oc=5",
-            "source": "BeInCrypto",
-            "date": "12/08 05:57"
+            "title": "Why Stifel Analysts Are Betting on Palantir Stock Gaining at Least 15% from Here",
+            "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNXzZvd3ltZVUtbzlxZGVwNkM1V2NLd2t6Zm1qQzFGUko5VFVLbkNsa0xUWmhETlJfaW5VbzRSZlRGV1hldUJQcGtfZG9LTUlJTDk2VEtoT0M5RjBhTUxscXFqSlJHTEVYdFJEMDRMaW1Wa3h0YmJoYjJCTUJTcWxRQUNWQldLOVV4UV9fc21lV2NlVkN6b0NqT3kydkVybjFSRklz?oc=5",
+            "source": "Yahoo Finance",
+            "date": "12/01 17:00"
           },
           {
-            "title": "Is Palantir Technologies (PLTR) a Buy as Wall Street Analysts Look Optimistic?",
-            "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPOWFvR2FmcDByMU9kNTZuckNGZTNWR2VZMHhPd3JPd0RtNVBONzBCOWxqYjNud0hZbnF2S0VWMUozZ0VrUGhxMnR4VU1MbHgzQzJ5SHNiRmxzOTdBeHZNeW5rbXRRMjZsNHllcW1RUFA0Q0Y5QWJfUVNTRV9WamRnR0J5SDFac2dJMktPTFhGWkNuM2dNdmZrM2pkWFhzTXFTbVE?oc=5",
-            "source": "Yahoo Finance",
-            "date": "12/04 22:30"
+            "title": "PLTR vs. SOFI — Which Growth Stock Offers More Upside Heading into 2027, According to Analysts?",
+            "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNZm5Jczc1Sk94YnVxazNkT1htM0dEZ1ZoVzRzUVEwWjc4bHFpTXV3UENQRkwyWEYzU2xVRkxVcEVOVVUtMUIwV1pVYTdGMFdzNlVpWTZHMmhpQXNMRi1qRmVRSUpHclExalVVNGZNNDhjUnRoUlFpb3NWR0owQW4tXzBQdS0wblRURG50a1o0MGwtbVc5VFFqS3B5bXAzMzl5WDV4LS1GdWd6akkzRjFpZ1R6NUlOSHJOYWNXZQ?oc=5",
+            "source": "TipRanks",
+            "date": "12/11 21:22"
           },
           {
             "title": "What's Going On With Palantir Stock Tuesday",
@@ -1197,25 +1196,25 @@
             "bank": "Goldman Sachs"
           },
           {
-            "title": "Today's Analyst Rating | Palantir Price Target Raised to $225 by Deutsche Bank, Coca-Cola Price Target Raised to $102 by Piper Sandler",
-            "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOT3hnc0JNNjV5Rkp0YWtkQXJWRHpScFFYZTNobVVxY09NR3RLYWhRQnZHUmpFY0V5S2tKSzJPMVMxb3N3dG5ybEh6UzFEQ0VKMVEwUWFfWFBZM202ZlBDRFQ2ZlJQOWNJdldPS2EtT2xlcE9RemkzOTdSdFhzQkd1Z09EakFxbmY2VENBLWs4WjB3a3dEV0VySkxJcUFiRG00RUwyRA?oc=5",
+            "title": "Goldman Sachs Adjusts Palantir Technologies Price Target to $235 From $230",
+            "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPeGtJUzFtb2dOUm43UTFMZ2Y4MXNQcnhoeGN4eU1EWHNQTlVNNGRNUjBnYlM4WHlOM2RBTDVBNE9FMUhPbWFZZDVFelZDaTNvZzd3YkhVcC1iRlp4a05NQ1ZTNjFiQ213V2ZHb0RtZ1A3NWROXzJXRDBDZndjeXV4QXY4S3dqSVZkaS0zb0t2eHFwZV91RW15ajhyaXVuN2VMN1F4M0JqZDl0NUtMSHFObzFB?oc=5",
             "source": "Moomoo",
-            "date": "10/27 16:00",
-            "bank": "Deutsche Bank"
-          },
-          {
-            "title": "Goldman Sachs Names Five Software Winners for 2027: Microsoft, Palantir Lead New AI and Cybersecurity Cycle",
-            "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE8zdml5WEh0TUt4aUdpYzNnNnNfdW9PZDZFWEJhS2h3TTgyWFBPNElmNU9RVU1HR1hyb2Z1NlVwVE93RTgxcEZabjMzNEs1X3hMSV9tSE9pRnY3ZGlHNHR4cC1yeDVQdGRGdVBTanBGUUpDZ0RxdEE?oc=5",
-            "source": "BigGo Finance",
-            "date": "11/23 17:00",
+            "date": "11/03 17:00",
             "bank": "Goldman Sachs"
           },
           {
-            "title": "Citi Raises Palantir Price Target Ahead of Q3 Earnings on Deal Momentum",
-            "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNLXlrYW1tNXIxLUh5cEZaOWZFTGM3N0tucGdVVmVveWtkWlVzOFljS2Ixb1ZSLWtoSlRZQmJnYjM0MzQ3R3BUR3pkUTNBaVRSQjVsdGJRX1NMT2JpMjZ2bHZWMmxOX0g4aFdmZUkwRVd5a1VaS0ZVbGExVVU1VUZfM0FVTWI1enVNNmZSMlJjYmpqZzNwdktVeUFoVzFreDBsdzNGSG9HY3JmUnpZNHlz?oc=5",
-            "source": "citybiz",
-            "date": "10/22 16:00",
-            "bank": "Citi"
+            "title": "Morgan Stanley raises Palantir stock price target on AI growth momentum",
+            "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNRkZMT09iOFItM3h4bkE0aWg3dVV5VmlHd0MwQ19hSnBtN0FhQVJfX1dMc3BQRDhhYlFfdkIyZ201anVDUmJCMnF4enh0V2ZuNGhWOUVPdFMxUmx4SFRFQUFKZS1yS0l3VFhRQk92YnF1aU5CTjlJMG96eHV1dEtXNTRqcTVFekNLTlU3Y1pSb1ljMDF4N29Gb0JCSmdtNjNiVDJTSC1WX05KZmYxSTJNelRMZWFSX3dhSU92R0l2VUxyRGlJNk1hRkZ6WQ?oc=5",
+            "source": "Investing.com",
+            "date": "11/03 17:00",
+            "bank": "Morgan Stanley"
+          },
+          {
+            "title": "JPMorgan Is Bullish on Palantir, Predicts Over 30% Rally on Strong AI Demand",
+            "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOVFQ5WHlHcTFod2pYWTVyWDltbXR6WDZoaVVhNEs2YmhyTmo0LVJWRTdxenVlOFFyZ1FSZi1lekx5N0R2NHlXYjJSb2ZSeEhWNHpBSjl5VzdxbXI1OFM2TS1mblRLU0VPOGdRaHBWZ2RVczVvXzhneDVWdmxPUWtCWFdieDdQRXJXMzYwX1dyUjFETng0UzdpeUE1WkZvNUdRV2ZQRDJ6SQ?oc=5",
+            "source": "Yahoo Finance",
+            "date": "10/29 16:00",
+            "bank": "JPMorgan"
           }
         ],
         "seeking_alpha": [
@@ -1258,16 +1257,10 @@
         ],
         "investing": [
           {
-            "title": "Peter Thiel buys $122.3M of Palantir Technologies stock By Investing.com",
-            "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPTU5SWkNkZmMwN01MeHkwZ0ZqaEFqWndQQzU0YUxCZjNJUk5Vck5wQUJ1SkQyajItOG1BeUZuTDRPMWxfZXlJUEgyV3k5WFplZDJEbUdzdW9LM1R3cklNRmRoYjFNM1VSLTdXNjNoTWRPaWVyVHd1SUQ1R3VLS3VUSFpObmVuTEtNVUJjQ1Zhcms3d2xpemdSU2RQa2R3WWRNWl95ODRNV2VOMk9vem1adVg5aEo?oc=5",
+            "title": "Palantir at AIPCon 12: pushes enterprise AI sovereignty By Investing.com",
+            "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNYnhxaGRKcUJ6aUtxOTR2YWNlaW50SkpYSlJXUk1HaURFV0otN2NFYWVaYWQxNDc1cVU4RWJFX0hqbXZpLXJhUzY1N3hWM1pmSXZycWJIMG5DREpXSjR0RExzX0J1S2Q2YVlrRXlTcWRCVWNZQkpzeFRlNUhDN3gxMkhVOGRYQ2VNbjV6WjJmSXZ3QWFEakhfeDVRZkdUYmRyQnBuLXpzdUVYeWl1TUp6eW96c18xUQ?oc=5",
             "source": "Investing.com",
-            "date": "11/25 16:30"
-          },
-          {
-            "title": "Form 4 Palantir Technologies Inc: Lauren Elaina Friedman Stat (Director) For: 1 December",
-            "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOaWdNVHVzR2ZvMG92dzN3ekprZjlxZjg4dmRvYkd1M210cmROeEdQbE9mMlQyT1lEX2x1dXROMjZ6S0g4NTZCWTdXMTFwWGhKQTlYdkRyV1RIZkd3by1SQlZxdkl0a0owLUVWZHJ2SHhKV2FXeG9DVjBqd18tRGhpVDJvcHJxMkUzRWNLTkJ2c1daNzlsRjNpejlxa05xTV9KWUpVOEY1ZGx1bVZ5c0V2bFEtem9OMTlUVkZQY1ZYWmViLVZOQ2taTkJOdTlEM2hPbWhpVWlFZmVQLUJSX2c?oc=5",
-            "source": "Investing.com",
-            "date": "12/04 10:36"
+            "date": "12/11 08:56"
           },
           {
             "title": "Form 4 Palantir Technologies Inc For: 9 December By Investing.com",
@@ -1276,22 +1269,28 @@
             "date": "12/09 17:16"
           },
           {
-            "title": "Thursday’s top insider buys and sells: Airbnb, Palantir, Six Flags By Investing.com",
-            "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNNXlhRWxBX3U5dENXUm82RDFBZVNBNGRldVAxY240YlZOTUlHbDVqZzBNRXdHdVJ6V0U4S2paSWlDUDBSekNQS3pLX2JlTTlIM2ZlcFpDb3loV2dpY2tvbkVHd0NDTV9yRkhlRkZzZTBqcmdLMjFDa3lkWGxGdkUxc3hoRW5xYWc2VUtkSmFJTHBuVEl3TG9VbE91ODZYamVnel93S0RycEU5Wl9yaHhrLTJzYUVFdEZXN3lyUENOSWw?oc=5",
-            "source": "Investing.com",
-            "date": "12/04 23:02"
-          },
-          {
             "title": "Bernstein gets bullish on Palantir, sees path to $100B+ in ARR By Investing.com",
             "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOMllSTENoS2xNRzNfaU5yOVR0ckVST3EwMm5ldnR1anplajhKcENsWTRqWGFwVk1NQnA4T1Fac0ZtQTFYOUtyY0tYOTlUTDVFVEZsRVZDalBmNlhDM1pkdTlJUFVDTzV1YnY4Slh1WlN3VTNhZElpMDA1d0YxcFFpUmlkQWNSMk9VRWo0STBnVEdwMXVmWkhxMWRsQW9hRWJ4d09oNFJPMzk2MWRmQVlVSjlmRERLUQ?oc=5",
             "source": "Investing.com",
             "date": "12/02 08:19"
           },
           {
+            "title": "Phillip Securities raises Palantir stock price target on strong revenue growth",
+            "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNY0s2VDdFeWk2X09WSDZmWWxYZHpDZHZUNzgzTGFJREFaUXBSZU4zeWpUV201NF9mWGFqNW9EalRoanU3Nk9tSkNEQ0EzcnlhZFJ6YnRKLVF1dnFYZHdrMXljNlN5d2U3REQ2YWp1VERHTnl5Xy10cFdPbXhLX0o4NUpraHVOTElhcmFwMlVFaWR0YjZCM215NGF4cXd2OVY3dGRqSFJWVW15SGdXeGFVbzBMY1FDaktqSlF1TWJ4ZTktNW9kWk1ScnZqWUtXMDdfTkxSSC1B?oc=5",
+            "source": "Investing.com",
+            "date": "11/16 17:00"
+          },
+          {
             "title": "Palantir and Quicknode partner to bring blockchain data into Foundry By Investing.com",
             "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPOU5FQ21MN09sM0lWaWJReFlwSGhpZ01NRGRrV2FHTFNkVXBLWmc2TW9iWkVsVnFwZlVwUk1RM25QcGtpenVLRWZlMUVCTHNvMEMtdURYdmMwTGh3ZHd4LUtaR25rNFVuUTBDNG5YOEFYZTVNQnRnWUd0Ny1zb2pRd3VyZTE4QXRONmR0SDNPY01UWWpUM2xtcF95X3oyNERLM1FRV2hmMDNHOXZ0RHlnZXVzOWdERjdUUTRKLXV4QVJrUXE1M1lxMw?oc=5",
             "source": "Investing.com",
             "date": "12/11 06:58"
+          },
+          {
+            "title": "Form 4 Palantir Technologies Inc For: 6 December By Investing.com",
+            "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQQy01a2VsMURsbzMxb1ZaQUN0UmhNUk9pUk92dnp5RXlZTWNQanc4N19NWm1fUGFualpUMDhwcWZla2RLTF82QWxiOU5lNTMweVNuQk5oYUFpMHNEdjM5TnlXSkR5Q2RTaWZhRDhRM05iS0poZ01lMzdHbWx6WFdtTzZVM2lGZmtMU0JuUFd0MzNFU1VSZlhYSng1TDQ1OC0yRXQ3NVE4SF9xSDJ1?oc=5",
+            "source": "Investing.com",
+            "date": "12/07 10:32"
           }
         ]
       },
@@ -1361,16 +1360,16 @@
           "form": "424B7",
           "form_ko": "추가 주식 매각 투자설명서",
           "items": [],
-          "desc": "424B7",
-          "link": "https://www.sec.gov/Archives/edgar/data/1824920/000119312526461012/ionq-20261113.htm"
+          "desc": "EX-FILING FEES",
+          "link": "https://www.sec.gov/Archives/edgar/data/1824920/000119312526461012/ionq_exfilingfees.htm"
         },
         {
           "date": "2026-11-05",
           "form": "S-8",
           "form_ko": "임직원 주식보상 등록",
           "items": [],
-          "desc": "S-8",
-          "link": "https://www.sec.gov/Archives/edgar/data/1824920/000119312526449860/ionq-20261105.htm"
+          "desc": "EX-FILING FEES",
+          "link": "https://www.sec.gov/Archives/edgar/data/1824920/000119312526449860/ionq_exfilingfees.htm"
         },
         {
           "date": "2026-11-05",
@@ -1424,8 +1423,8 @@
           "form": "424B5",
           "form_ko": "추가 발행 투자설명서",
           "items": [],
-          "desc": "424B5",
-          "link": "https://www.sec.gov/Archives/edgar/data/1824920/000119312526421074/d165327d424b5.htm"
+          "desc": "EX-FILING FEES",
+          "link": "https://www.sec.gov/Archives/edgar/data/1824920/000119312526421074/d165327dexfilingfees.htm"
         },
         {
           "date": "2026-10-14",
@@ -1488,9 +1487,15 @@
         "en": [
           {
             "title": "IonQ Is Down 57% From Its May High. Needham Still Sees 55% Upside",
-            "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPWk8zY25zUXpqdV9sdlJUVjBiWmt5WUpTWlJzcUR5ZkctcjF6VGdydzNibktYZHFBSUVTa1ZGU1ZQaG95VndObE5aQzNPWkpta3FNbVo2ZlFQeEVhcHlOZ0JSOEVfY1Fxa0l0a0pzT0xkUnBXcDdxTWM3T3FsTjVPbllOb2lRb0hZRFpoV2lTZ1pwWGM?oc=5",
+            "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPMUVRTzB1c2hZc3M0aUxOTXBsSDVNUTBDUWFBYXNRSUNZd1c5b0NBN0oxSnBkMGV5UHZOcExDZTY5UDBNSjdrUWVWR3BrYXM3TkxPNDZObk15WjRRdHEzbkpaM0lNMTJGZ2R5RFVEOTZYLVRXczFDRktsWkd2T3RPZXZVMjFiVjJPMzBSUDZES2Q3UQ?oc=5",
             "source": "TIKR.com",
-            "date": "12/09 23:37"
+            "date": "12/09 23:29"
+          },
+          {
+            "title": "Analysts Offer Insights on Technology Companies: IonQ (IONQ) and CoreWeave (CRWV)",
+            "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQWnhGMUV6OWVUQ0JIS2RtR09NZ3A5TlVEYWd6S2dMN2xKNVA1UGxhT3l5dS1SWm4zQXZ2RlpwbnZQaEtmckc5MzB6d1ZsQmk1TWtHZEkxTlZnZUJHa0VSUEtETFhlZkwxYUhFQmI5RmJyRjZvTmpDNDBnZTJWZmtXT2k2cFY2aVBBUGMzRTBodGFGY2MtcjhLd1ZEQ3VDMW9XOXpidllKcm14R0hGeFBvelBwcHV2dUJXT19iZy1QVnNSUW5rbm5qODZLM1N4bWQ1Q3lJRHVnYkt1WC1VdjdDMGxjWlU2MzRGcGlYc3hmTUVXQVU?oc=5",
+            "source": "The Globe and Mail",
+            "date": "12/09 21:02"
           },
           {
             "title": "New Analyst Forecast: $IONQ Given $50 Price Target",
@@ -1499,16 +1504,10 @@
             "date": "12/10 01:21"
           },
           {
-            "title": "Analysts Offer Insights on Technology Companies: IonQ (IONQ) and CoreWeave (CRWV)",
-            "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQYWF5eHMwVFhqRGg4MVd2T3JYRHZDSThSVDlLTFhfckd4RmZYOHRNaGtjSngtWi1fbXdudDdJNlJ4NTBPX0d0Ml9Dc0hJMnYzX3c4X3FGdkh5MVVxSnZDa2w5c2VQM0dqeFZrYjIteW81NGM3Nkh5eEFCdVFTY3pWNzBjUTkyMkVYeXRvQUdaQUUwU1A1ZlBYRlVkQUtVUmpyeEwzLUNmME5vVUUtU21yRWRhMUNOaW9kMUtFVnJmZjltTmxqaFFXZnIyUU5WY0UtejllN3pmdnhGUllxVkpZV1R1aDJVc2RGcGdvRWtRTmNqMGZmQkE?oc=5",
-            "source": "The Globe and Mail",
-            "date": "12/09 20:36"
-          },
-          {
-            "title": "IonQ Rises 3% as Canaccord Initiates at Buy With $50 Target",
-            "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQTjVyWVVPY0x5XzB4NFdVRWNzWXNqOFRfOEZPMDlzQTFjUVNCcVVMQ3RqaDNWbXJhTkR0Sk9fOC01VjFaZ1E1aHJQb1lYNkxvdHd4YkZEVVdWRDhUT2dOQnlBNE9qV0tfUkp0dmI4dHNjRTlocVVRVXhRVGRIZm5XWXYyZG5obUswUzdn?oc=5",
-            "source": "TIKR.com",
-            "date": "12/10 01:56"
+            "title": "IonQ's 2027 Capacity Sells Out as Analysts See 84% Upside Despite 33% Slide",
+            "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5nX21BcXIzVks4YWhKakprT0tmQ2Rkc28xaTI1dVZqdlF0OHF3Y0pFcmc1Zndtek1DbGlBSjVfZTNPQmlHdUxnYWVOWnRVU2VDSHlDQjJTd0l2MjFDRHI5XzBsTFhlSTVMMjJGRXJZRk9VT09aX0E?oc=5",
+            "source": "BigGo Finance",
+            "date": "12/12 01:55"
           }
         ],
         "ib": [
@@ -1613,22 +1612,22 @@
             "date": "12/09 08:46"
           },
           {
-            "title": "Form 4 IONQ Inc For: 29 September By Investing.com",
-            "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNaUlUM3dwelp4X0N0dVNmZEV0RUVtdXhLenZtaTBqSjZLSHhXenFPRksxQlNzVFJ2TV9sVExVcm5fN3VzY3YtVFQ5TlhUWXBYSEVzT1E1R2V5QzIxaXYwVV9ES3g4TVRVVzVQaXFlalhtUWtaRy1xa0xHUnA4V01OY0ZxT2U3a2I0dkZrTTVLVlpZNVBpVGFhZA?oc=5",
+            "title": "IONQ Share News Today",
+            "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5tblNqTm1DYzY5dDdZRWJFTy1sVEg2QkJqOVpFaGFia19qcC1SUnBOREdHVEF2UUVyNXIzeWFnOWhEc1FhbmdvRXQ2Nm92UGlfZmVtTk05YjhITVljWUc3ODVPN3l2a3E1QnVDYW1LS2MtWGp0?oc=5",
             "source": "Investing.com",
-            "date": "09/29 16:00"
-          },
-          {
-            "title": "After-Hours Movers: KBH, WOR, IONQ, TLSI, INNV By Investing.com",
-            "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQT2hZSkRkTVBfS2JpUHlOUVprcml5RG9WRUE1Smh3UzNXNllld1VxNlF5V2VnZi1Wal9yVzlkQlMzMTB2OUN3QktYNTdzRU5ibE45Wk1iVlZhYUVxeEduM09qWDlBLUx6aG9Vd3FsWGRueHRGVmw3R1gtZlZBNm9hcmx1d0NRTEpnY3JveHVaS0pucEdzZmY5LXJLTDFEUEEydVNmYg?oc=5",
-            "source": "Investing.com",
-            "date": "09/22 16:00"
+            "date": "12/10 02:59"
           },
           {
             "title": "IonQ lands Utah quantum deal with Notch Compute for $100M+ package",
             "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNRmEwdFljc2NOZGRLNEJySU50ZGdDenFEVFBNQ2FuNmpzLXZ1NjZ3TnE1b015ZFdtd2RZTFJYc0VXVkdBaGJabkp5OEotMU9LSVB2Ykc5RmlTbjNSTzdkaEItWGlxeS1Ra2ZRbjByeUhaVjJFZWJieEdTNldMR2JjXzI2UzByNjZyVHk0UURoTUNuU3VxSnkzcWNSTFZObUhSZGluUURKcHJZaUx1REVtb2ZoZl94N2FFU3pLMDBycnBVcmM?oc=5",
             "source": "Investing.com",
             "date": "12/08 06:14"
+          },
+          {
+            "title": "Why is IonQ stock sliding today? By Investing.com",
+            "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPVVNKclI3NVA0QWlKTDBQWW5wMFVGOEhJWk1EYTZTV0prbXZYR1RnRDRXcGpBWkRjbVJBWU1udkNDVG9aYnYzdnRHRGtieF8weHJTNE45cTByczNIaTZsWEgtMS1KYzk1YUZiWjVtRElnQUw2dU1NdzhlUy1XTXlIOTdrbWFSWms0QTRxV19OYzRSMHdpNFdz?oc=5",
+            "source": "Investing.com",
+            "date": "12/08 23:48"
           }
         ]
       },
@@ -1788,37 +1787,31 @@
       "analyst": {
         "ko": [
           {
-            "title": "앤트로픽 공모가 밑돌아도…월가 \"설득력 있는 투자 기회\"",
-            "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9XeTNMMmNFTzNKVzV1VDhJTHhjREgtZTI2N2ZDTldxbWdqcVNWc0dhckltZGZtVWlBX0x2SGdrdWpFU2NocW5WNVFRTDJzWDBWMzJpWk1GclVWQjZQZU53bFdONElfdTVja2lFelZGLUU?oc=5",
+            "title": "월가, 앤트로픽에 잇단 매수 추천…\"향후 수년간 상승 여력\"",
+            "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1BMnZDOER5R2tDOFZfZTRTQXc0YUl4OVJnX0NGWXhiek40NE5UNTVlejlNdTh0TlZVOVJvQUgtUUR5d2Z3UmJ0ZTVYR1NHdEV1SlhUVm1lNEJGejFyQ3FLazFJOGdtTE9WNGxIRGVQYUtjNkVH0gF0QVVfeXFMTUEydkM4RHlHa0M4Vl9lNFNBdzRhSXg5UmdfQ0ZZeGJ6TjQ0TlQ1NWV6OU11OHROVlU5Um9BSC1RRHl3ZndSYnRlNVhHU0d0RXVKWFRWbWU0QkZ6MXJDcUtrMUk4Z21MT1Y0bEhEZVBhS2M2RUc?oc=5",
             "source": "연합인포맥스",
-            "date": "11/25 17:00"
+            "date": "12/11 09:32"
           },
           {
-            "title": "앤트로픽, 사상 최고치에 시총 1.6조달러…8%↑",
-            "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9KSUxLSXMxbHNnYl9rSHhhV3JKaC1FdE96MHpMdmNKcE1jcG5Lekwyb3JzWFVWTTc5NVdLWmh2ZlMwV0t5TlFDd1Joa3NtdUV1NXprNWJ2S3UtMUxuMm1EbHRPRllXTl9mckhqOEJxdWFMUQ?oc=5",
-            "source": "KB Think",
-            "date": "12/04 08:24"
+            "title": "앤트로픽, 월가 잇단 매수 의견…목표주가 최고 160달러",
+            "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBYTXB2ZUUwbHV0cDRlNmhaR3h6MGU3cmltTzhtX1Zkek5CZ2JtRXpMWmplNkR2NU95Ym9MV2FEWmFPTjI2cnZYb3A0Y1BBa2lxeUo4TkFXVzQ3c2JMVEtSREl4NVNieWhaWU1xdEhlaC3SAXRBVV95cUxNd0Vxd1pvbEtzRkFUVXJXQ1M5SlphX1JDUWxrQkNIdTNkVG9fY1pBQmY2bFFmVGZvRFJ4dXhzVzNVRExQUkthd1N1Y0tYeFJfOWxwVGZXbmJyZEk1eW9KNTJ1ekNQSzlNbG1tUHBWd01qOFpIcQ?oc=5",
+            "source": "더페어",
+            "date": "12/11 20:30"
+          },
+          {
+            "title": "\"87% 오를 수 있다\"…월가, 앤트로픽 목표가 최고 155달러 [앤트로픽 상장]",
+            "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1YR3A4bW1BdWc2dGxENWpJcGRZamVFNV96RGJldWJ4WG43RTB5TW5wXzBMMXBtcjd4T3EzMWRMbUlsQU9WYjdpSUhnSWlyVVpEcUpVZUd4M3lsdw?oc=5",
+            "source": "한국경제",
+            "date": "11/19 17:00"
           },
           {
             "title": "앤트로픽 주가 신고가 경신…메타 시총 제치고 美기업 9위 올라",
             "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9maUJKN3B4MHF2b0pYQ3JIdm00cUpfNTVBMU5fa0VITTJ6R1JTQzJ6WEE5Y0VDMFFtbzhLWHBxUFJxbjhJUV9oOE04emJQU09VMlE?oc=5",
             "source": "매일경제 마켓",
             "date": "12/04 11:22"
-          },
-          {
-            "title": "상장 한 달 만에 나스닥 입성…앤트로픽 사야 할 127억달러 ‘뭉칫돈’ [투자360]",
-            "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBDM3RnQVNyU0hZOUN6OGt0SVJJbUxuVHV0VXVBTjVIMmRHRy1GUFJCamRVM0R5WUNOT0lTV0RyVm1Ba2xfcjNVRkNOdkM3azA4Si1xQVR3?oc=5",
-            "source": "헤럴드경제",
-            "date": "12/05 17:40"
           }
         ],
         "en": [
-          {
-            "title": "Prediction: This Will Be Anthropic's Stock Price by the End of 2027",
-            "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPeWxSV3ZTTllYRVJwbWFPcEJtQ0tzSjc1MS04TmhadmxjZ3FxQTlteWpzdXk0ZU00enpQVDFqcVJVMl9Icmc1c3M2dnZ6dEhfcHI1WEVkS1owVWVYQ2stY2Q4blVWWUN0NGlqUnhTUW1POExwc0Y4VUYwOWRxSnBwdDQxQWlhMmkzd2lVVHpQUGttZUFWbEI3OUxhSlk4T1UwdEJva2VvREtyTmFsU2c?oc=5",
-            "source": "The Motley Fool",
-            "date": "12/10 05:30"
-          },
           {
             "title": "ANT Stock Forecast: Anthropic Shares Join an AI Rebound on Wednesday",
             "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPUmdEYWRKdzVhS19iVjNfMDN2bDh3RHdlNUJucTRSa0tMcHFGZC11c0JKa1MzUlVqTGNWaXRBay1YNlNLWXp5U3VLT3NTdFhhVm9hM1FiQUEwNDRTeE93aURlejJVMHppZC1vVW1wamExQlhLaXVKUXlnc2g2by00ZWU4cjJ6X3hxeEd6VVIxanlWcDVhOVU0Z2wtekE2UQ?oc=5",
@@ -1826,19 +1819,32 @@
             "date": "12/10 03:43"
           },
           {
-            "title": "Where Will Anthropic Stock Be in 1 Year? Wall Street's Answer Might Surprise You.",
-            "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPQ1NrSFFlQVo0Q3dxczVJRy0tbGNHQVl3WHRrYlpQTVlNZGtYRFJBMlQ4aWtSQTFnSUpjSVFTOXZ4RjF5QXMxd2MwSUNiUk5Hc3ptOENMQmF4VXhWM2dmMjJWUlZJRjhmNFcySTQ1RG84bGluV1VWWHM0SXlCZHVZUk5JejNGa3ZWVTlXZDFNRlRrRUZFTTlQQw?oc=5",
-            "source": "Yahoo Finance",
-            "date": "12/07 23:01"
+            "title": "DeepSeek Plans a $250 Billion Shanghai IPO. It’s No Reason for Anthropic Stock Investors to Panic.",
+            "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNbVlfWmQwM1gzaDl2NlhaRExQNlN4bFV3R256c2dzVVROMmhyc2tzVUlZbENrV29Tdnk5UUpSQ0dwM01XUmtUcVFmcUFyRXlJMGFjNGtFWVR6WWxDZXVROXpUc1VrcWpJOEhvNjRvdnZEUS1jV0c0VFIyMWszM0VSelRCZnp5cVJseF9hQmd5T3FmUXk2RC0xNl9VYkFmMXdTN0VleUNnUHdtdGRWMGh1ZDBBN0lfRFJMdVo5SGVhOW5xQ250WWpOeXktX2JJYWFjSWtncg?oc=5",
+            "source": "Barchart.com",
+            "date": "12/12 00:47"
           },
           {
-            "title": "Anthropic: Too Early To Chase",
-            "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE80Z1dkUS13cE9wVS1odEpVa2tUaWNxcnhLclRWSi1GSXZmNEdJaEwxSEZTRlpDMklQcGN0ZlRPZzNldTQ5bGdiT25HdGtTV1h4SHlwanlDQ1BHRmpVcGVnWGpYY0M0UnJpYk5HcnpGN0ljT05NajJscg?oc=5",
-            "source": "Seeking Alpha",
-            "date": "12/09 22:07"
+            "title": "Anthropic, PBC (ANT) Stock Price, News, Quote & History",
+            "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFA5UUFyQWdybG9hRVd3Tk4wejYtcFVkdXBXOWxDWnZRNVJZZFk5bDFjQ1VFUGxpd3lIZmZtQ0JsOTBXTHZTcUdLSjJHSW9JS012?oc=5",
+            "source": "Yahoo! Finance Canada",
+            "date": "12/12 04:03"
+          },
+          {
+            "title": "This Could Be Anthropic's Stock Price in 2030 According to Wall Street (Hint: It Might Shock You)",
+            "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNNjA3VFJReGxMemREcjVmVkM4N1hmM3pqOVZmajl5cHNnRjBTdFFUYmh5OW1yUkVZUHNVY1NiU1MtUlM2ZE5rUm81QWE4SVhYdHdNZkItRG4zVmdEbzRjTFg3MGN2c21seWtPM3Uxdm5jTG1MS0ZYbUdmWEljd0pqYmctRnpKY3o3QnpfVXJ3RGptM0h2SHNLV1NVOUJOZWZRSFBnamRCTjZ5bERVUC1aSFJQdHg?oc=5",
+            "source": "Nasdaq",
+            "date": "12/11 19:26"
           }
         ],
         "ib": [
+          {
+            "title": "Goldman Sachs projects Anthropic revenue could reach nearly $685 billion by 2030",
+            "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNMlVBZlhfUW12aWVMS1JkRVVjMTVpOUtSLUNlSGNfc0EtdDd1M2NNSHVYT0RIYzlaUkI2NFhLVlozR19hcUhQNGxuRlZZeE5nQlNVWU05bndKeWc3UUIwY0V6Xy1INkF0TV9hbFhkQ1h6alJ6QTduczZZZG1XWEw1aF9R?oc=5",
+            "source": "Crypto Briefing",
+            "date": "12/11 19:13",
+            "bank": "Goldman Sachs"
+          },
           {
             "title": "Today's Analyst Rating | Evercore Initiates Coverage on Anthropic With Target Price of $160, Morgan Stanley Cuts Its Price Target Cut on Broadcom to $470",
             "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPdmdpeFpDdjF4RUJhck1LSE8tMFloRzh4MXRONUdkQlVYY0hhVk43VEYtdGVHNzIzM0F6OXA2OEhVN3pURGpzVS0yeWhHektjZlE3N3hGdUVzOGhOeVNLUWxyOFpIOUF2YTJ2UWNFLXhnSVE0aGpjb3JEbTQydDZsUUxmbTl3OEZOZG8zWWE3TU10bFNjQUdpQi1rN255ZkpTUC14OWdsSmdpU2VpdDFoNg?oc=5",
@@ -1873,54 +1879,72 @@
             "source": "TIKR.com",
             "date": "09/26 16:00",
             "bank": "Bank of America"
-          },
-          {
-            "title": "UBS reiterates Broadcom stock Buy rating on Anthropic financing",
-            "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQTnZPRUYydEZXMVhfaGwzVFY5VW93dzVWWWZMN1JTWEJOZV9kUU8xWUdCMU1vR2t6T2RXUnpBblZ4QmRVakJZc2dqZDBzVlRhd2RpaVdJUWVCTnFjVWk2ZG1ESU1iemhRcU9rZXcwU21sQ3lPbVFOeFdvWE9JM0d4YlkyMWtwX1pYNE8zOVdIZE5JeC0tbExTVTRvMC1iZTBjTUhwa0w4QVpia2dhakFzVHcwQkkyWHBoWndmbVhGWkw?oc=5",
-            "source": "Investing.com",
-            "date": "10/27 16:00",
-            "bank": "UBS"
           }
         ],
         "seeking_alpha": [
           {
-            "title": "Rowan Digital Infrastructure pausing work on Texas data center: report",
+            "title": "Catalyst watch: Anthropic, G-20 deals, quadruple witching day, and 'Dunesday'",
             "link": "https://seekingalpha.com/symbol/ANT/news?source=feed_symbol_ANT",
-            "date": "12/11 04:14",
+            "date": "12/12 05:00",
             "source": "Seeking Alpha"
           },
           {
-            "title": "Wall Street Lunch: Anthropic's Amodei Takes Time's Top Honor",
-            "link": "https://seekingalpha.com/article/4976834-wall-street-lunch-anthropics-amodei-takes-times-top-honor?source=feed_symbol_ANT",
-            "date": "12/11 02:42",
+            "title": "Midday Need to Know: Anthropic’s Brown donates shares to Trump Accounts, Bill Gates warns of cyberattacks, & more",
+            "link": "https://seekingalpha.com/symbol/ANT/news?source=feed_symbol_ANT",
+            "date": "12/12 02:34",
             "source": "Seeking Alpha"
           },
           {
-            "title": "Anthropic CEO Dario Amodei named TIME's 2026 Person of the Year",
+            "title": "Anthropic co-founder Brown confirms donation of shares to Trump accounts",
             "link": "https://seekingalpha.com/symbol/ANT/news?source=feed_symbol_ANT",
-            "date": "12/10 22:36",
+            "date": "12/12 00:32",
             "source": "Seeking Alpha"
           },
           {
-            "title": "OpenAI, Anthropic in spotlight as Wedbush debates impact of open-weight models",
+            "title": "2026’s biggest IPOs: SpaceX, Anthropic and a year of mega-listings",
             "link": "https://seekingalpha.com/symbol/ANT/news?source=feed_symbol_ANT",
-            "date": "12/10 22:31",
+            "date": "12/11 23:35",
             "source": "Seeking Alpha"
           },
           {
-            "title": "Nscale halts key West Virginia data center construction for Anthropic amid cash crunch",
+            "title": "Anthropic raises AI risk warning as CEO criticizes Zuckerberg, Huang over understanding of AI systems",
             "link": "https://seekingalpha.com/symbol/ANT/news?source=feed_symbol_ANT",
-            "date": "12/10 15:12",
+            "date": "12/11 15:59",
             "source": "Seeking Alpha"
           },
           {
-            "title": "Anthropic initiated with Outperform rating at Evercore",
-            "link": "https://seekingalpha.com/symbol/ANT/news?source=feed_symbol_ANT",
-            "date": "12/10 06:26",
+            "title": "Anthropic Needs A 50% 5-Year Revenue CAGR - I Think It Can Do 60%",
+            "link": "https://seekingalpha.com/article/4976904-anthropic-needs-a-50-percent-5-year-revenue-cagr-i-think-it-can-do-60-percent?source=feed_symbol_ANT",
+            "date": "12/11 08:08",
             "source": "Seeking Alpha"
           }
         ],
         "investing": [
+          {
+            "title": "OpenAI unveils GPT-6.3 Astra as it seeks to keep pace with Anthropic",
+            "link": "https://www.investing.com/news/stock-market-news/openai-unveils-gpt63-astra-as-it-seeks-to-keep-pace-with-anthropic-5082524",
+            "date": "",
+            "source": "Investing.com",
+            "rating": false
+          },
+          {
+            "title": "Anthropic to join Russell indexes today, drawing fresh passive demand",
+            "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQaDFfbTFZQW1fbld2bERuV1c1Nk5Ob3g3dm8wSS1aY0g5LTR1WVFzeXdKTWd0Z2w0Z3JFRE5YZG5mbTVDRVRUVmRDVHl2dHVuRzdMWU1qVE1DaUVrSThVWVNfcDB3c0pISTNjdDYxVFo5LVhhRDdEdTZrQzVXTXNYdmNUS3hSSWM4dlR1SGJwSVlTRmplT2diaklhYVlwdE91aFFZYnF3anBxVDJDdWVhaUY3VWh5ZFp2TV83WkRPTFFBcG8?oc=5",
+            "source": "Investing.com",
+            "date": "12/12 00:40"
+          },
+          {
+            "title": "Anthropic headlines slimmed-down Russell indexes reshuffle By Reuters",
+            "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOOGQxSWF5ZzNGZ1ZmbmNkNGhNYkF5LXFaQkFYT01TVlNxZlhxXzVMNXJqR0NBSVJ2SW5KUHh3b0xGQkdXcHNCYk5nbjZGLVdEa3hmTW9DTzFaWVp1YnBYQ29NWEs1Y3MwNGsxRWE4RkpxbEZfOE1KM1VGY3NWclloU1RGU1NyY0V6OWhEY1lOSFUwSmJESDVtdHJnRFkwbUl0MENhQWtWcDJZdWtoWVdaWGlnTTE?oc=5",
+            "source": "Investing.com",
+            "date": "12/11 22:34"
+          },
+          {
+            "title": "Anthropic raises catastrophic AI risk assessment, CEO criticizes tech leaders By Reuters",
+            "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQLWNTOGhZaGFqdXJIX21xZmc2M0RpdGhNdE5Mc3haeUtRVlBwR1VrRS13QkNfYUVoU2F4VG1KN082UlBxLWk1ZFRiaWdvQWZMLVk0S0M2d3FiZUgtQkZnSHZtZ1BBaktCNzZpTWxoVk5QZTZJeTN1WVZ6UHAzWTlGbEY3akNjOGZWYmRyUHd5WWJsek9SbFN2bGdpa3h0b0FLYk84cmFJWXRpaHlnU1B1RE5JWkxsVGZzdEE?oc=5",
+            "source": "Investing.com",
+            "date": "12/11 10:19"
+          },
           {
             "title": "Neocloud stocks slide premarket as Nscale delays $45 bln Anthropic project",
             "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxORjFxUFllclBzY1FPaDNRZDNaM1Y4enN3RGpnNEI4OHhNRGNzTzh1QURncHotZTFkMWlOTTgxeU9mSnZYWnk3S2JzV3ZSVVFDZnZoSlBtWE91dHlyN01fUG0wMGVpSm4wM3N3a1hDNUloVVM2WUI0dzktYWZCVlh1eEVKbXMtQ0FNVG1USWdfVnJKOHpRdl9QYWZBWEtXSDhwaWhmdk94S0JZLV9Xc1V4NTZlWENPTHJSTWN3b3E5YXdHM3JOVWdYTFJn?oc=5",
@@ -1928,34 +1952,10 @@
             "date": "12/10 20:59"
           },
           {
-            "title": "Nscale to temporarily pause construction of Anthropic data center",
-            "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNcVVPN2hWTjFMWnRURHhqR3lhY1lobmoxZ29qOXZFUHpnbzA3RFpGR1VXbWlmSVJncnJlYjZVRUJiNlVvT2o1b0MwcHM3aXptVmNONEloRUxBNE13bTE4elNyZGw2OEhuajdBNS1yeHhkU29uLWJGa3JwY3JKVjNiZGdTV1JERGEyblB5RFF4M056QTV6OEtpUGpuVE14RVQyeUw4ZTU2MEFNV21YemZLb0pjOG5BTFNFSzd2YWR2dw?oc=5",
-            "source": "Investing.com",
-            "date": "12/10 11:31"
-          },
-          {
             "title": "Nvidia-backed Nscale halts work on Anthropic data center over funding crunch By Reuters",
             "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOeElDNXlHbXJ6cnQtRzZIU1lCUGQycHA0MU0wTkxyR1RxeFNKa0w2Y1ZDbU52UTU1NGl5RS1CcWsybW40cTB0UGxuSzhKUDRsU29xRC1HeXVKdHN4MTZIYmd6Mk1ZSkRUXzQ4TXpxRmRsdXFESGNseDFrRnVPRHQ3RjJvZEhqMU05M3RZOXhOUUU4TEZITk4zNzdCdVQwajVqWDVMQUs1UE9ZN2VjcElzMUgtNWZPWTZZd2ktRy00RlRGNHZSdXc3Q0RFS2NpS2JfNDRDZw?oc=5",
             "source": "Investing.com",
             "date": "12/10 10:29"
-          },
-          {
-            "title": "\"Slow down,\" says Anthropic CEO. AI sold this chip giant after a 227% gain",
-            "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQN3lNQTFWMWRxV1haWEtJSHJMdXA4czJHQ1lpZVVZNml3RlVkb25PUzcwVUlHQmo4MDZZdmo5MWxzTDZncDYwM2Q4bmVKeHRJRE1JWjVPUndXQkY2clVIdU5LQ3RRcGVnemxPdWM1WFFVeDZoU0VIaEhhWXlQRVgyakxYaERhTmd6aElkSU9JNFpITGluNEJTZEFkLXJzaVFwRGxlWVotZDNyT3pPSTFib0ZjZ0VzT0NnWmxjcE01NHhwZjZX?oc=5",
-            "source": "Investing.com",
-            "date": "12/08 11:58"
-          },
-          {
-            "title": "Exclusive-Five US state leaders want to delay Anthropic’s index entry, citing SpaceX volatility By Reuters",
-            "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxORUM1aEVJcjhPUmRqd0dId2R1QXVmV0RRTTFFYS1yU1ZPbEJFTWR1YS1fdlZTYXRURVV6YlFwbVlQV2R4Z3FCalJQSjJKSl9nU0JJMEl1STRGeXFyMGZKU3IwbHh3bm9BWTVjaGI5TzhTZW4zcnFPaWE2di1KUlNJdzBqVzFvQ2tTOVpfMWNxSE12WlJTQ05UbEh5N18xM2dzd3lXVmVKWG92TFM4NUZEN25GRlFoRE1BM19OemRKNXVFa21FdnNCSjNTc0x2OXFBVEN2d1p4aHp0TnJzRzNsZ1h3?oc=5",
-            "source": "Investing.com",
-            "date": "12/08 20:15"
-          },
-          {
-            "title": "Anthropic bars Claude use for new methods to break encryption By Reuters",
-            "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPaFNoMHVTMkdHelJwTGJzLVVWdDNhR3NSREJiZDlvUkdsblg1alFRTmZIZGJSZ0VNc1ZvSkszZVRJbWJwajNMZGQ2eDlSX1d2ZWhBQlBjUmQ4Z010LUQ0U3R5X042N19kMlFwSVlPak1qdU40QkYxeTA1c20tMmtCUnI3WkgtTUs3NlZBd1g4LVhmSTFaWng4OWlXazFSeUkwN25NZEpLcWZmY1B6YVBPMkZCN1U0cUx4eXc?oc=5",
-            "source": "Investing.com",
-            "date": "12/09 03:46"
           }
         ]
       },
