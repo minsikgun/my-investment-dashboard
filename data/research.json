@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12 07:55",
+  "updated": "2026-12-13 07:56",
   "companies": [
     {
       "symbol": "TSLA",
@@ -219,6 +219,24 @@
         ],
         "seeking_alpha": [
           {
+            "title": "SA Asks: What should Tesla investors be watching for near term?",
+            "link": "https://seekingalpha.com/symbol/TSLA/news?source=feed_symbol_TSLA",
+            "date": "12/13 04:48",
+            "source": "Seeking Alpha"
+          },
+          {
+            "title": "Insider trades: Tesla, Target, Kinder Morgan among notable names",
+            "link": "https://seekingalpha.com/symbol/TSLA/news?source=feed_symbol_TSLA",
+            "date": "12/13 01:03",
+            "source": "Seeking Alpha"
+          },
+          {
+            "title": "Notable analyst calls this week: Netflix, Target and Uber among top picks",
+            "link": "https://seekingalpha.com/symbol/TSLA/news?source=feed_symbol_TSLA",
+            "date": "12/13 00:05",
+            "source": "Seeking Alpha"
+          },
+          {
             "title": "Nasdaq slips nearly 3% for the week despite Friday gains",
             "link": "https://seekingalpha.com/symbol/TSLA/news?source=feed_symbol_TSLA",
             "date": "12/12 06:19",
@@ -234,24 +252,6 @@
             "title": "Wells Fargo flags Tesla robotaxi threat, downgrades Uber and Lyft",
             "link": "https://seekingalpha.com/symbol/TSLA/news?source=feed_symbol_TSLA",
             "date": "12/11 22:47",
-            "source": "Seeking Alpha"
-          },
-          {
-            "title": "SA analyst upgrades/downgrades: TSLA, SOFI, CHWY, CRM",
-            "link": "https://seekingalpha.com/symbol/TSLA/news?source=feed_symbol_TSLA",
-            "date": "12/11 02:26",
-            "source": "Seeking Alpha"
-          },
-          {
-            "title": "Tesla Cybercab rides in Miami to begin Thursday at 11 a.m. ET",
-            "link": "https://seekingalpha.com/symbol/TSLA/news?source=feed_symbol_TSLA",
-            "date": "12/10 14:04",
-            "source": "Seeking Alpha"
-          },
-          {
-            "title": "EVs account for more than 5% of auto sales in Japan for the first time",
-            "link": "https://seekingalpha.com/symbol/TSLA/news?source=feed_symbol_TSLA",
-            "date": "12/10 04:26",
             "source": "Seeking Alpha"
           }
         ],
@@ -552,6 +552,12 @@
         ],
         "seeking_alpha": [
           {
+            "title": "SpaceX: A $1.4 Trillion Problem Just Disappeared (Rating Upgrade)",
+            "link": "https://seekingalpha.com/article/4977249-spacex-a-1-4-trillion-problem-just-disappeared-rating-upgrade?source=feed_symbol_SPCX",
+            "date": "12/12 08:04",
+            "source": "Seeking Alpha"
+          },
+          {
             "title": "2026’s biggest IPOs: SpaceX, Anthropic and a year of mega-listings",
             "link": "https://seekingalpha.com/symbol/SPCX/news?source=feed_symbol_SPCX",
             "date": "12/11 23:35",
@@ -579,12 +585,6 @@
             "title": "American Tower CEO expects faster growth in 2027, eyes opportunities from SpaceX and AI",
             "link": "https://seekingalpha.com/symbol/SPCX/news?source=feed_symbol_SPCX",
             "date": "12/09 10:31",
-            "source": "Seeking Alpha"
-          },
-          {
-            "title": "SpaceX: The Tesla Merger Drama Is Over, The Lock-Up Saga Continues",
-            "link": "https://seekingalpha.com/article/4975950-spacex-the-tesla-merger-drama-is-over-the-lock-up-saga-continues?source=feed_symbol_SPCX",
-            "date": "12/09 04:11",
             "source": "Seeking Alpha"
           }
         ],
@@ -888,6 +888,12 @@
         ],
         "seeking_alpha": [
           {
+            "title": "Notable tech headlines for the week: Nvidia, Broadcom and Adobe in focus",
+            "link": "https://seekingalpha.com/symbol/NVDA/news?source=feed_symbol_NVDA",
+            "date": "12/13 00:10",
+            "source": "Seeking Alpha"
+          },
+          {
             "title": "Nvidia's Absurd Valuation Is The Real Crime",
             "link": "https://seekingalpha.com/article/4977234-nvidia-absurd-valuation-is-real-crime?source=feed_symbol_NVDA",
             "date": "12/12 06:56",
@@ -915,12 +921,6 @@
             "title": "Nvidia's 10-Q Shows No Signs Of Artificial Demand: I'm Buying More",
             "link": "https://seekingalpha.com/article/4977140-nvidia-10-q-shows-no-signs-of-artificial-demand-im-buying-more?source=feed_symbol_NVDA",
             "date": "12/12 01:19",
-            "source": "Seeking Alpha"
-          },
-          {
-            "title": "Nvidia: I'm Bullish, And I'm Not Buying At A 50% Discount (Rating Downgrade)",
-            "link": "https://seekingalpha.com/article/4977117-nvidia-im-bullish-and-im-not-buying-at-a-50-percent-discount-rating-downgrade?source=feed_symbol_NVDA",
-            "date": "12/12 00:22",
             "source": "Seeking Alpha"
           }
         ],
@@ -1219,6 +1219,12 @@
         ],
         "seeking_alpha": [
           {
+            "title": "Palantir Just Crossed A Historical Moment",
+            "link": "https://seekingalpha.com/article/4977337-palantir-just-crossed-a-historical-moment?source=feed_symbol_PLTR",
+            "date": "12/12 17:47",
+            "source": "Seeking Alpha"
+          },
+          {
             "title": "Palantir now offers Thinking Machines' open-weights models on its AIP",
             "link": "https://seekingalpha.com/symbol/PLTR/news?source=feed_symbol_PLTR",
             "date": "12/10 22:51",
@@ -1246,12 +1252,6 @@
             "title": "Palantir: Anthropic Is Coming For Its Lunch - I'm Buying The Dip",
             "link": "https://seekingalpha.com/article/4973647-palantir-anthropic-is-coming-for-its-lunch-im-buying-the-dip?source=feed_symbol_PLTR",
             "date": "12/02 05:07",
-            "source": "Seeking Alpha"
-          },
-          {
-            "title": "Palantir signs five-year deal with FIS to bring AI to pharmaceutical manufacturing",
-            "link": "https://seekingalpha.com/symbol/PLTR/news?source=feed_symbol_PLTR",
-            "date": "12/02 00:39",
             "source": "Seeking Alpha"
           }
         ],
@@ -1883,6 +1883,12 @@
         ],
         "seeking_alpha": [
           {
+            "title": "Anthropic to join Nasdaq 100 effective Dec. 21; CoreWeave to exit",
+            "link": "https://seekingalpha.com/symbol/ANT/news?source=feed_symbol_ANT",
+            "date": "12/12 21:55",
+            "source": "Seeking Alpha"
+          },
+          {
             "title": "Catalyst watch: Anthropic, G-20 deals, quadruple witching day, and 'Dunesday'",
             "link": "https://seekingalpha.com/symbol/ANT/news?source=feed_symbol_ANT",
             "date": "12/12 05:00",
@@ -1910,12 +1916,6 @@
             "title": "Anthropic raises AI risk warning as CEO criticizes Zuckerberg, Huang over understanding of AI systems",
             "link": "https://seekingalpha.com/symbol/ANT/news?source=feed_symbol_ANT",
             "date": "12/11 15:59",
-            "source": "Seeking Alpha"
-          },
-          {
-            "title": "Anthropic Needs A 50% 5-Year Revenue CAGR - I Think It Can Do 60%",
-            "link": "https://seekingalpha.com/article/4976904-anthropic-needs-a-50-percent-5-year-revenue-cagr-i-think-it-can-do-60-percent?source=feed_symbol_ANT",
-            "date": "12/11 08:08",
             "source": "Seeking Alpha"
           }
         ],
