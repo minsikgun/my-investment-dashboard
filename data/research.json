@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15 08:04",
+  "updated": "2026-12-16 08:03",
   "companies": [
     {
       "symbol": "TSLA",
@@ -219,6 +219,18 @@
         ],
         "seeking_alpha": [
           {
+            "title": "SpaceX: Thinking Of Getting Tesla On The Cheap Is Insane",
+            "link": "https://seekingalpha.com/article/4977931-spacex-thinking-of-getting-tesla-on-the-cheap-is-insane?source=feed_symbol_TSLA",
+            "date": "12/15 22:41",
+            "source": "Seeking Alpha"
+          },
+          {
+            "title": "EU countries vote to approve Tesla assisted driving across the continent",
+            "link": "https://seekingalpha.com/symbol/TSLA/news?source=feed_symbol_TSLA",
+            "date": "12/15 20:11",
+            "source": "Seeking Alpha"
+          },
+          {
             "title": "SA Asks: What should Tesla investors be watching for near term?",
             "link": "https://seekingalpha.com/symbol/TSLA/news?source=feed_symbol_TSLA",
             "date": "12/13 04:48",
@@ -240,18 +252,6 @@
             "title": "Nasdaq slips nearly 3% for the week despite Friday gains",
             "link": "https://seekingalpha.com/symbol/TSLA/news?source=feed_symbol_TSLA",
             "date": "12/12 06:19",
-            "source": "Seeking Alpha"
-          },
-          {
-            "title": "Tesla: Why Losing SpaceX Might Be The Better Deal",
-            "link": "https://seekingalpha.com/article/4977149-tesla-why-losing-spacex-might-be-the-better-deal?source=feed_symbol_TSLA",
-            "date": "12/12 01:44",
-            "source": "Seeking Alpha"
-          },
-          {
-            "title": "Wells Fargo flags Tesla robotaxi threat, downgrades Uber and Lyft",
-            "link": "https://seekingalpha.com/symbol/TSLA/news?source=feed_symbol_TSLA",
-            "date": "12/11 22:47",
             "source": "Seeking Alpha"
           }
         ],
@@ -552,6 +552,18 @@
         ],
         "seeking_alpha": [
           {
+            "title": "SpaceX targets Dec. 20 Starship launch in bid for full rocket recovery",
+            "link": "https://seekingalpha.com/symbol/SPCX/news?source=feed_symbol_SPCX",
+            "date": "12/16 05:45",
+            "source": "Seeking Alpha"
+          },
+          {
+            "title": "SpaceX: Thinking Of Getting Tesla On The Cheap Is Insane",
+            "link": "https://seekingalpha.com/article/4977931-spacex-thinking-of-getting-tesla-on-the-cheap-is-insane?source=feed_symbol_SPCX",
+            "date": "12/15 22:41",
+            "source": "Seeking Alpha"
+          },
+          {
             "title": "Amazon, Google, Meta, SpaceX to accelerate capex in 2027, moderate in 2028: WF",
             "link": "https://seekingalpha.com/symbol/SPCX/news?source=feed_symbol_SPCX",
             "date": "12/15 02:24",
@@ -573,18 +585,6 @@
             "title": "SpaceX: A $1.4 Trillion Problem Just Disappeared (Rating Upgrade)",
             "link": "https://seekingalpha.com/article/4977249-spacex-a-1-4-trillion-problem-just-disappeared-rating-upgrade?source=feed_symbol_SPCX",
             "date": "12/12 08:04",
-            "source": "Seeking Alpha"
-          },
-          {
-            "title": "2026’s biggest IPOs: SpaceX, Anthropic and a year of mega-listings",
-            "link": "https://seekingalpha.com/symbol/SPCX/news?source=feed_symbol_SPCX",
-            "date": "12/11 23:35",
-            "source": "Seeking Alpha"
-          },
-          {
-            "title": "SpaceX cleared to use land in Arizona for 6 GW Colossus 3 site",
-            "link": "https://seekingalpha.com/symbol/SPCX/news?source=feed_symbol_SPCX",
-            "date": "12/10 17:33",
             "source": "Seeking Alpha"
           }
         ],
@@ -888,79 +888,49 @@
         ],
         "seeking_alpha": [
           {
+            "title": "Nvidia: Sell Rating Is Gone, And So Is The Aura Of Invincibility",
+            "link": "https://seekingalpha.com/article/4978049-nvidia-sell-rating-is-gone-and-so-is-the-aura-of-invincibility?source=feed_symbol_NVDA",
+            "date": "12/16 04:23",
+            "source": "Seeking Alpha"
+          },
+          {
+            "title": "Alibaba executive’s firm was a customer of alleged Nvidia smuggler: report",
+            "link": "https://seekingalpha.com/symbol/NVDA/news?source=feed_symbol_NVDA",
+            "date": "12/15 19:50",
+            "source": "Seeking Alpha"
+          },
+          {
+            "title": "Chinese executive accused in Nvidia chip smuggling case resigns",
+            "link": "https://seekingalpha.com/symbol/NVDA/news?source=feed_symbol_NVDA",
+            "date": "12/15 18:51",
+            "source": "Seeking Alpha"
+          },
+          {
+            "title": "Nvidia gives Amazon up to a year to pay for AI chips - report",
+            "link": "https://seekingalpha.com/symbol/NVDA/news?source=feed_symbol_NVDA",
+            "date": "12/15 15:15",
+            "source": "Seeking Alpha"
+          },
+          {
+            "title": "Nscale explored Ionic Digital merger in recent days - Reuters",
+            "link": "https://seekingalpha.com/symbol/NVDA/news?source=feed_symbol_NVDA",
+            "date": "12/15 09:46",
+            "source": "Seeking Alpha"
+          },
+          {
             "title": "Why Jensen Huang Won't Save Nvidia From A Bear Market",
             "link": "https://seekingalpha.com/article/4977717-why-jensen-huang-wont-save-nvidia-from-bear-market?source=feed_symbol_NVDA",
             "date": "12/15 04:22",
-            "source": "Seeking Alpha"
-          },
-          {
-            "title": "Nvidia's Discount Is Too Big To Last",
-            "link": "https://seekingalpha.com/article/4977706-nvidia-discount-is-too-big-to-last?source=feed_symbol_NVDA",
-            "date": "12/15 03:58",
-            "source": "Seeking Alpha"
-          },
-          {
-            "title": "Nvidia CEO not on Trump's G20 dinner guest list; Apple's Cook, others to attend",
-            "link": "https://seekingalpha.com/symbol/NVDA/news?source=feed_symbol_NVDA",
-            "date": "12/15 03:13",
-            "source": "Seeking Alpha"
-          },
-          {
-            "title": "Nvidia: Indicator? Bargain? Falling Knife?",
-            "link": "https://seekingalpha.com/article/4977702-nvidia-indicator-bargain-falling-knife?source=feed_symbol_NVDA",
-            "date": "12/15 03:10",
-            "source": "Seeking Alpha"
-          },
-          {
-            "title": "Samsung plans to start HBM4E production months ahead of schedule: report",
-            "link": "https://seekingalpha.com/symbol/NVDA/news?source=feed_symbol_NVDA",
-            "date": "12/15 02:04",
-            "source": "Seeking Alpha"
-          },
-          {
-            "title": "Nvidia: The Market Is Pricing In A Disaster",
-            "link": "https://seekingalpha.com/article/4977654-nvidia-the-market-is-pricing-in-a-disaster?source=feed_symbol_NVDA",
-            "date": "12/15 02:00",
             "source": "Seeking Alpha"
           }
         ],
         "investing": [
           {
-            "title": "Amdocs expands NVIDIA collaboration for telecom AI agents",
-            "link": "https://www.investing.com/news/company-news/amdocs-expands-nvidia-collaboration-for-telecom-ai-agents-93CH-5085881",
+            "title": "Nvidia provided Oracle’s $15.7 billion equipment financing, Semafor reports",
+            "link": "https://www.investing.com/news/stock-market-news/nvidia-provided-oracles-157-billion-equipment-financing-semafor-reports-5088386",
             "date": "",
             "source": "Investing.com",
             "rating": false
-          },
-          {
-            "title": "Perplexity CEO unveils $35B valuation, Nvidia backing in year-end business update",
-            "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNd3BKenFudDFmRnMtSVVybUJaZ21LaDhPYk84UTJZZjNYamEyMm94eEZ6NldfSjJ3T0J2YTZmN2NaRkNTWmlSNnY1LVNHVW9meUIyMUtqUkF0M3plUnN5Rjk5UGY5NUZEdWlzeXdvN0NSYUp5OXVacXc0UF9JOUtvbWxmOE9sbUJ0N3JDRFI3WjhfQ2dTd1VMN0dJa1Y1LUJEOUtpazl4NFJPNVJjUlZzX2RWUFFMeXNiOHJydnc1TlBFXzd1TjJYS094SDF5bm1R?oc=5",
-            "source": "Investing.com",
-            "date": "12/15 02:46"
-          },
-          {
-            "title": "Nvidia: Evercore cuts price target on rising neocloud financing risks",
-            "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNVlUzbEE2QTVUb2ZtX2JQdFBab0E0UWlXX0FYVlZFd2Jtcm1ESEtkdlpGX1ZYZEtCdkFNS1FMQmZvOTBHRTBjR1RMOXRXSUZLNU13Z0pvTm1IbkdhdXlEV2FNaF9fZ2ZjTk5USWxSTU4xOWNPUU9mcmNHaGxlN2xwN003T0VvRjUtRFlqcnRNM0NKdUV0UmxvWWt6eDZNTVl6OHcxMUhkRm1IU21KOWlFTU5McF82Q0d3ZV90bmZXMGVTejQ?oc=5",
-            "source": "Investing.com",
-            "date": "12/14 19:18"
-          },
-          {
-            "title": "With markets reeling and investors in limbo over Nvidia, uncertainty shrouds AI buildout By Reuters",
-            "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNaE9FLU9qY293aVhRQUw2MmRHTkEwV3JyT3A3SmdsNTBScGdxeGFTamZHN2FHZzdFU21RWWR3UVpLd1JpOEhEaWtDUHZ6NDZvU2M0ejhub3BkLS1zMmh2cTJxaGt3MWQwYWdxYmxXMkk2ZGN1WHk5aXh4U2ZGVW9UWnkzSnNoVmUyRnEtNHR5dkNfSHNBOFlxVDZMTUx2TThYcDAyMjdIdWZwYS1hNU5wUURFSUZlMWprNVNNcTdSa2RlclpubnVVU1MwalEydHFjaEEwMGlB?oc=5",
-            "source": "Investing.com",
-            "date": "12/14 22:21"
-          },
-          {
-            "title": "Morning Bid: Nvidia to Jensen Huang: ’Bah, humbug!’ By Reuters",
-            "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPVWxFTzZycV9CVTRTOVlWT0ZUb0M0QUNLR3BwR01uTGVTcVc0ZWwyMW84Y3Q2VnptYTVaZlRmcld6Vm1VaTJFM2pYaEMtZFQ4WS1nZHByd1hVXy1kZkZnZnRSbWJmeTlPNHFmOWhzaWJHNmhDeWpOdlBNSHZndFZaMXlhd3FlamZvZEhKN281N0stbFE4bm5iQUNEck9tQQ?oc=5",
-            "source": "Investing.com",
-            "date": "12/10 14:43"
-          },
-          {
-            "title": "Analysis-Nvidia trades chip sales for rentals, taking on risks of aging hardware By Reuters",
-            "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQajVnSmlXX3VpRGZ6RlJ1dGJMTDRDd3I5X3EwcVNvNVZ3Y281YWtDYnlFajEzT0QyR3hmMVVkRTVKWlIzdURDR3JxeFAzdnVjZ00tRFQyNXhxQWxJdlNLMmQ4UHJidVNoekxIU2g1a0RtZjl1ZW1NT1ZwRnQ4VmJMMnctTVd1dk9VRDltbzF5T2JmRUl6OU5QbEc4LU52N2VVb2RBcFVtZmtscWU5VmF4RF9iZVkyYktvaS13YzNTWjgzQWxEdHphVXp3?oc=5",
-            "source": "Investing.com",
-            "date": "12/12 05:14"
           }
         ]
       },
@@ -1220,6 +1190,12 @@
         ],
         "seeking_alpha": [
           {
+            "title": "Zeta Global, Palantir expand partnership to include Tealium",
+            "link": "https://seekingalpha.com/symbol/PLTR/news?source=feed_symbol_PLTR",
+            "date": "12/15 23:11",
+            "source": "Seeking Alpha"
+          },
+          {
             "title": "Palantir: The Thinking Machines Lab Deal Just Unlocked A Major Catalyst",
             "link": "https://seekingalpha.com/article/4977750-palantir-the-thinking-machines-lab-deal-just-unlocked-a-major-catalyst?source=feed_symbol_PLTR",
             "date": "12/15 06:51",
@@ -1247,12 +1223,6 @@
             "title": "Palantir's U.S. Commercial Revenue Overtakes U.S. Government Revenue",
             "link": "https://seekingalpha.com/article/4973821-palantirs-us-commercial-revenue-overtakes-us-government-revenue?source=feed_symbol_PLTR",
             "date": "12/02 15:32",
-            "source": "Seeking Alpha"
-          },
-          {
-            "title": "Palantir: Temper Your Expectations (Rating Downgrade)",
-            "link": "https://seekingalpha.com/article/4973704-palantir-temper-your-expectations-rating-downgrade?source=feed_symbol_PLTR",
-            "date": "12/02 07:18",
             "source": "Seeking Alpha"
           }
         ],
@@ -1884,6 +1854,30 @@
         ],
         "seeking_alpha": [
           {
+            "title": "Anthropic's AI agents handle bulk of work at lab; outnumber employees by 8 to 1",
+            "link": "https://seekingalpha.com/symbol/ANT/news?source=feed_symbol_ANT",
+            "date": "12/16 04:10",
+            "source": "Seeking Alpha"
+          },
+          {
+            "title": "Anthropic Lockup Day Arrives Alongside Its $1.9 Billion Australian Data Center Lease",
+            "link": "https://seekingalpha.com/article/4977934-anthropic-lockup-day-arrives-alongside-its-1-9-billion-australian-data-center-lease?source=feed_symbol_ANT",
+            "date": "12/15 22:54",
+            "source": "Seeking Alpha"
+          },
+          {
+            "title": "OpenAI's consumer device looks to separate it from Anthropic's IPO: analyst",
+            "link": "https://seekingalpha.com/symbol/ANT/news?source=feed_symbol_ANT",
+            "date": "12/15 22:42",
+            "source": "Seeking Alpha"
+          },
+          {
+            "title": "Anthropic signs 15-year lease for Australian data centre",
+            "link": "https://seekingalpha.com/symbol/ANT/news?source=feed_symbol_ANT",
+            "date": "12/15 15:53",
+            "source": "Seeking Alpha"
+          },
+          {
             "title": "Anthropic inundated with positive initiations as it drives AI adoption across economy",
             "link": "https://seekingalpha.com/symbol/ANT/news?source=feed_symbol_ANT",
             "date": "12/14 23:37",
@@ -1893,30 +1887,6 @@
             "title": "A divided world checks into Doral for the G20 summit",
             "link": "https://seekingalpha.com/symbol/ANT/news?source=feed_symbol_ANT",
             "date": "12/14 20:16",
-            "source": "Seeking Alpha"
-          },
-          {
-            "title": "Anthropic's CEO Amodei says no AI models are too risky",
-            "link": "https://seekingalpha.com/symbol/ANT/news?source=feed_symbol_ANT",
-            "date": "12/14 16:16",
-            "source": "Seeking Alpha"
-          },
-          {
-            "title": "Microsoft’s Brad Smith urges Congress to accelerate AI regulation amid threats",
-            "link": "https://seekingalpha.com/symbol/ANT/news?source=feed_symbol_ANT",
-            "date": "12/14 05:49",
-            "source": "Seeking Alpha"
-          },
-          {
-            "title": "Investing Experts: All About The Hyperscalers With Alex King",
-            "link": "https://seekingalpha.com/article/4977472-the-next-ai-trade-belongs-to-the-hyperscalers?source=feed_symbol_ANT",
-            "date": "12/14 05:30",
-            "source": "Seeking Alpha"
-          },
-          {
-            "title": "Ahead of G20, Vance presses corporate leaders to share AI-driven wealth with workers",
-            "link": "https://seekingalpha.com/symbol/ANT/news?source=feed_symbol_ANT",
-            "date": "12/13 23:54",
             "source": "Seeking Alpha"
           }
         ],
