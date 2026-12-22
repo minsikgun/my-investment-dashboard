@@ -1,10 +1,10 @@
 {
-  "updated": "2026-12-22 07:28",
+  "updated": "2026-12-23 07:28",
   "briefing": [
-    "관심종목 6개 중 상승 2개, 하락 4개입니다.",
-    "가장 많이 오른 종목은 Palantir(+1.36%)입니다.",
-    "가장 많이 내린 종목은 Anthropic(-4.24%)입니다.",
-    "3% 이상 크게 움직인 종목: Anthropic — 관련 뉴스를 확인해 보세요."
+    "관심종목 6개 중 상승 1개, 하락 5개입니다.",
+    "가장 많이 오른 종목은 Tesla(+0.16%)입니다.",
+    "가장 많이 내린 종목은 IonQ(-9.74%)입니다.",
+    "3% 이상 크게 움직인 종목: NVIDIA, IonQ, Anthropic — 관련 뉴스를 확인해 보세요."
   ],
   "stocks": [
     {
@@ -13,32 +13,31 @@
       "exchange": "NASDAQ",
       "desc": "전기차 · 자율주행 · 로보틱스",
       "tag": "자동차 / AI",
-      "price": 391.54,
+      "price": 392.16,
       "news": [
         {
-          "title": "오늘 테슬라 주가가 상승하는 이유는?",
-          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBGaHlfRl95T2Mta282V0lIZnJnSVJvbWxwdFFEdVhhM3FmWFJVVjBFbnBteXdZckNFT0g5WjZ0dWlhMVV0WEtUV29fT01odnRYMTE3bjBKRlhCM3dvWS1yZXBVYzJybFNZZXQyNVBiMmJrelI3bFJN?oc=5",
+          "title": "[美특징주]테슬라, 11월 유럽 판매량 71% 증가에도 주가 약보합",
+          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPWU1VOFZsLV9EbjhwRFpRSnViUDhiMThtbjZrZk1lU3l0ZXV0U2lTYXYzWXVraENGTmV1WGxOendqeUwwVFZveVYxQk85c21IZktZeVIxckJOelF5NWxBQm9fZnB4ZU0wN21fSm1ITXhmOG9Tc1k4cWtKR1AtQ3BacQ?oc=5",
+          "source": "이데일리",
+          "date": "12/23 05:17"
+        },
+        {
+          "title": "Piper Sandler, 마진 전망 개선에 테슬라 목표주가 490달러로 상향",
+          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9Obk5qZnJlRGxtcEVtOXNJeF8wdHItdnU3c2xnZm92OTU2SGxra1ZkZnZsX2FnVDZQRGJBdzJNY09DcFJta05PQWN3ek5WNWVlV2UxclZaVzV3VzdmUVFwc3ppamlzTk5HdUY3cXlnVWp3U0Z4?oc=5",
           "source": "Investing.com 한국어",
-          "date": "12/18 23:52"
+          "date": "12/22 23:15"
         },
         {
-          "title": "자동차 전문 견적, 가격비교 NO.1 플랫폼",
-          "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPWjRvMm9aUjJ6RDhwTjRCS2h6YzFvSmYyLXFFOUlBZ25iMFJ3SjYtekZEQnpNR0QzNUFha0JQbzZoNkJMS3lJSVB1eFpJY1VDNmdZNDl6UFZ2SV80cjhYMkZkTUhLMENKMzFuaFFwOXpHYzZraTRRWFItWHdST3FfdEZLSU1QV29HdHNlcG1xQW8yT0R0Ung3S1N5bmpGU0RZWHJva19JQUJOYXR5VXBvU2JDM3dyRnBfbU9nSTYzRThsTmZsbHR4RV9tclo4RGVGRlJSaEZn?oc=5",
-          "source": "다나와 자동차",
-          "date": "12/19 01:42"
-        },
-        {
-          "title": "테슬라∙스페이스X 합병 협상 결렬…테슬라 주가 9% 넘게 급락",
-          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9aUGJ2aEZNYnczU1k3UklfLTU5aHJHWjJFWDR3ZUxBa3cwSTJsUWdadEpoY3EtTW13bkg1bHFBNm5VQ29sQThsWXliSmtTbi1NVE1oVFpB?oc=5",
-          "source": "중앙일보",
-          "date": "12/07 17:00"
+          "title": "테슬라 주가 400달러 육박…유럽 자율주행 시장 확대에 반등 탄력",
+          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1VQ3haVVpVVkVGZ2F5OVRPeEJzQ1BQckg5S0RxY1BNYXNGNk5QUmppenZ0M094c2NYcjhMek9zdHQ3Znhqalp1ZVZyR3lsR09JWlRqYnNZZkdMZHV2YVVSSEVOeE5TbjQ?oc=5",
+          "source": "제민일보",
+          "date": "12/22 09:41"
         }
       ],
-      "change": -1.79,
-      "change_pct": -0.46,
+      "change": 0.62,
+      "change_pct": 0.16,
       "currency": "USD",
       "history": [
-        374.41,
         345.82,
         385.46,
         384.68,
@@ -59,7 +58,8 @@
         363.56,
         376.03,
         393.33,
-        391.54
+        391.54,
+        392.16
       ]
     },
     {
@@ -68,32 +68,31 @@
       "exchange": "NASDAQ",
       "desc": "우주항공 · 위성통신 · 우주산업",
       "tag": "우주산업",
-      "price": 151.77,
+      "price": 150.35,
       "news": [
         {
-          "title": "장난감 대신 스페이스X 주식…머스크의 크리스마스 선물",
-          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBtU0tCdlNBSFYyc2Z6YmpDY3VISkZiYS0ycFdtVVA1WjMtMHlXZHY1RkpuMkp0UlQ2TzRNTDgzT1VPT3dhWEw5VTdBQXA4aWZYSEE?oc=5",
-          "source": "매일경제",
-          "date": "12/22 07:01"
+          "title": "스페이스X 주식 나눠준 머스크...주가엔 어떤 영향?",
+          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9VbW9OWnk5cUZHUWZHZDdWNXVKUEk2ekQ4MlVUdnhCQmdMSFJSbEpOVkpHcndZTFhiTEs0dGFlTno3UlpMLUo1c0VaUDlLNjg4amRHZVkybXVNUFhDLWF3RTQ3RWQ4djl0eEpGaktqaDhWUQ?oc=5",
+          "source": "오피니언뉴스",
+          "date": "12/22 13:58"
         },
         {
-          "title": "스페이스X, 스타십 발사 연기에도 주가 상승…이달 12% 올라",
-          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB6ZGRqV1hTcnQ4Z1BVcXRwSnRPMWZqczFESzBRQk5ic1BleDA0bTJPVGQyNmd3NHZqbHVwSVhBNGR3VV9CQlQ2OHY1ZXNWSTNoVXNIMm1Db3owQQ?oc=5",
-          "source": "한국경제",
-          "date": "12/21 15:54"
+          "title": "머스크, 성탄 선물로 26조원 ‘스페이스X 주식’ 쐈다",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5oVS1WMWlfbno5b1owMXYzM2hTUUljUXVxRXptbFNCSWhkYjBKQjlWRnk3RVZ1dU1SRHVITTlYRkdHZXpXNVdRa05rblZRMmZpTDBXaDBhOGlFd9IBX0FVX3lxTE9tNnltdDY0aFFDcDRBU28yeXJpMDhuSHRtWGt5TTRkMm1vdTB0cE91bXJzV2w5ZldWR19JT01NWjFyN0plT0dmSUd0LXg5dm9JS0U5b1pFdkJCMDlYUExJ?oc=5",
+          "source": "경향신문",
+          "date": "12/22 20:00"
         },
         {
-          "title": "'통 큰' 머스크, 美아동에 스페이스X 2주씩 지급..트럼프 \"위대한 인물\"",
-          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9IZDFZUVBtNVYzbUhlMVo4ZWFMQk01eC1ZTnlpOVViZG9UbU5BRjRyalNXcVJ6V0lyVW0wcEtzRlhvR1NrRXlVSVQ4SFAtRXVWOVhhbXRTaVdWcGc1MnNTTA?oc=5",
-          "source": "KBC광주방송",
-          "date": "12/22 07:21"
+          "title": "아동 920만명 계좌에 ‘40만원’ 스페이스X 주식 2주씩 입금한 머스크",
+          "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNY09rck94STVzclFWaVlqWFM2RTNNNmUwNDVYaTMwUUZxOFVjY1lSYzRpYVV1S25VblBrLW9KOFZsWXd0cm9yT3BPSnJZTHZYRnIyUGpwemRONTFJTkNPUWt1UHl0UjF0MFU0NTVfSzNNMWZRQ21hS3JiTUVvNk1OeVJn?oc=5",
+          "source": "한겨레",
+          "date": "12/22 22:09"
         }
       ],
-      "change": -2.23,
-      "change_pct": -1.45,
+      "change": -1.42,
+      "change_pct": -0.94,
       "currency": "USD",
       "history": [
-        138.43,
         127.79,
         133.35,
         125.81,
@@ -114,7 +113,8 @@
         147.21,
         152.41,
         154.0,
-        151.77
+        151.77,
+        150.35
       ]
     },
     {
@@ -123,32 +123,31 @@
       "exchange": "NASDAQ",
       "desc": "AI 반도체 · GPU · 데이터센터",
       "tag": "AI 반도체",
-      "price": 141.44,
+      "price": 134.93,
       "news": [
         {
-          "title": "오늘 엔비디아 주가가 오르는 이유는?",
-          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5CS2RpLWlLT3RmYlppeVlzT2VqOHU3WXNuYVFvREk4VVhMTzJkUlFPVEN2RmkyVndHeWw5X1ZSalphUl9aZUVza2Z6b3lJaldCOEpiNUR2aDNLMGhjZHpISWJhSjNYaURwendfalltdXpqbFpXXzBv?oc=5",
-          "source": "Investing.com 한국어",
-          "date": "12/21 21:06"
+          "title": "이란산 드론서 엔비디아 칩 발견…하락했던 주가는 시간외서↑",
+          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5RcFBRdC1CRHZWN3RkX1JSVEdXTHh4YzdaQThFQjdwUE9nOVhzQ0M4cGNjVUxnODRua21qOEpkTURYcVN4bmh4bldjUFYxZXVTYlNMX0d6RjNzQ2Z0OWtVTnRocDZOc1g3a2hUdElFdDhlRDg?oc=5",
+          "source": "마켓인",
+          "date": "12/23 06:59"
         },
         {
-          "title": "엔비디아 주가 반토막에…\"싸다\" vs \"악재 더 있다\"",
-          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5hQklrbmYyZjEwd2swbE9xZGlZaVFyVzlZTmk3X2RJaGp5SXZpSXB3cmEwRXU0UnpCelJMNWg1MmdabVBIZnAxcF9uLWdQejJjVmsyT2M5OEhvczMxSTd4R00wWmxSTzg?oc=5",
-          "source": "연합뉴스TV",
-          "date": "12/16 08:56"
+          "title": "엔비디아, 수출 규제 강화에 신용등급 하향까지…주가 4%↓",
+          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE4zRl9hSFBpZW1tUjZvRGREQTlyX18zUDZ4T0Y0cHJoMGlKX05ISFNfR2lhdkFqYk52ZUE0X09VMlRRYkFFTUpBckJQMktRQ1RKSlNJVHk3MmhUeDdMOFREUUphemlBQzFKTHlQYVZ3ZjEtVXM?oc=5",
+          "source": "마켓인",
+          "date": "12/23 04:57"
         },
         {
-          "title": "[美특징주]엔비디아, 美 상원 반도체 수출규제 강화 법안 통과에도 주가 강보합",
-          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPblpyZFl4ZFJKVXkyUGNlMUtIX2dJZjF5a0JEVlJSbzJTNU0tdmNPajBXUV95WVdWQVU2VUpTazNERFY3ZGlkWW5xVWhBblM1U3NVQ2JDZ05ldDhlNTg4OVRUdTV4dlo2Y2hBRDhhZ0JVanpKVk5ZMDdEOUtkMzNMMA?oc=5",
-          "source": "이데일리",
-          "date": "12/22 03:03"
+          "title": "제프 킬버그 “엔비디아 주가 급락, 매력적 매수 기회”",
+          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBieGhCTUxlZnJETFJDM3BhZ1JITUFtdUNTUklKVG5ySWh0V2Q1M2FuaXE3RThoNnJJMTczczgwVFUzYTZPN0NORWVBRzMyUlhYTUE1NC1Za3JXT1k0N2JCXzM3Z3FUVUtnVmpRTl9GV0hHZlE?oc=5",
+          "source": "마켓인",
+          "date": "12/23 05:31"
         }
       ],
-      "change": 0.22,
-      "change_pct": 0.16,
+      "change": -6.51,
+      "change_pct": -4.6,
       "currency": "USD",
       "history": [
-        145.98,
         125.53,
         165.05,
         155.38,
@@ -169,7 +168,8 @@
         123.28,
         137.77,
         141.22,
-        141.44
+        141.44,
+        134.93
       ]
     },
     {
@@ -178,32 +178,31 @@
       "exchange": "NASDAQ",
       "desc": "인공지능 · 빅데이터 · 소프트웨어",
       "tag": "AI 소프트웨어",
-      "price": 207.04,
+      "price": 205.75,
       "news": [
         {
-          "title": "팔란티어 테크 주가, 오늘 왜 오르나?",
-          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE53NGFXc1dTV2lnVkJTY2xVdkVlT244ZWJ4WDJQcDZlRGNvMEZtUWJlbXpOMGZqVlprMHlsaXNuT2dEWU9DbXU0VHBYd09jdU9kVzltdzJyX3p4eHh3SHdYUGplR25tSEI0ZFFIOWRNelZycDN3YlNN?oc=5",
+          "title": "팔란티어 테크 주가, 오늘 급등한 이유는?",
+          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBlbFB5Q0c3cVpvUjhhS3YzX1VfbkJES1QwVDhhbGhQZ0l1NU5hbkthZUYxQW83UXJXWEozd0lBcXI2VGZESGN3bE9TR2hXbGxKV0JLdUJ4T2FXekJuUk1NVjYtVEk3TjRLMkhXdDhRSHhRdTVoOW04?oc=5",
           "source": "Investing.com 한국어",
-          "date": "12/21 23:56"
+          "date": "12/19 00:42"
         },
         {
-          "title": "팔란티어 주가 기술적 분석: 상승세 이어지며 $220.69 저항선 향해",
-          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPb09KYklOS3VfOUlUQ1NDQ0NBWV9ZNXdVaGhKbjNQcXJHZERIZnVlRXZKRFY5WmQwd3V4UnJBdkxqX0NjY3gyZ3RPTEFBZ1hSUXpsVjRSbE83X3RjdGV5UTdraEw0QlZvOG96b2t6M0RxTTBvVjVxUWhmeEVDcndfRGhvd3BPdmh6bk9TeENlYm5LeG9fTVpIaA?oc=5",
-          "source": "Traders Union",
-          "date": "12/22 00:33"
+          "title": "팔란티어, JP모건 2027년 핵심 기술주 선정…목표주가 262달러",
+          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5ucGpaY2RiNVRhbFZQLWpTYTdZRXhmYzJJelN0RERIZGdHR3dRVTYyTFdaeGVzbDg4aTBiTGJ0NURjRV96VE9RaXlvUEl3bW1OZS1WbWFOVWhsWUhQMWdrNTI3cmhsYzg?oc=5",
+          "source": "제민일보",
+          "date": "12/18 20:54"
         },
         {
-          "title": "팔란티어 204달러, 매출은 석 달에 +29%인데 남은 계약은 +4.5%… '첫 갱신' 시험을 숫자 세 개로 채점합니다",
-          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQeHJEMDlXLUZybVNOWmMxVFlqRzZYbjR6eHdjcmpVcTdwdjhNT21Xc1k4OEJDckxSaE5YY1FSUW52eDFiaV9LLWtwVi1QelJoMG1hSGdBX0JIckxXdVZ0VVBER3paMkVOUUhULUgwRWtZYm9xYXlid2RzcGJ0aXhZZFFLLTRpdUE2WkdWY0lXcWZtODFv?oc=5",
-          "source": "네이버 프리미엄콘텐츠",
-          "date": "12/21 13:34"
+          "title": "4년 연속 시장 이긴 '1월의 승자'...\"앤트로픽·메타·팔란티어 주목\"",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1OYnR2VldHNGtjMWFBbWFaSFFjMlZyNlFQWnZKRzlKNkV5N0NReXVsTVVOVmV6VXByV2VKSHZQRFZIUzM3TTRwNG94OFFUSk5pTEY1cWxvOUhOQQ?oc=5",
+          "source": "한국경제",
+          "date": "12/22 15:54"
         }
       ],
-      "change": 2.78,
-      "change_pct": 1.36,
+      "change": -1.29,
+      "change_pct": -0.62,
       "currency": "USD",
       "history": [
-        153.68,
         143.49,
         159.36,
         161.18,
@@ -224,7 +223,8 @@
         182.96,
         194.8,
         204.26,
-        207.04
+        207.04,
+        205.75
       ]
     },
     {
@@ -233,13 +233,13 @@
       "exchange": "NYSE",
       "desc": "양자컴퓨터 · 양자기술",
       "tag": "양자컴퓨팅",
-      "price": 36.23,
+      "price": 32.7,
       "news": [
         {
           "title": "아이온큐(IONQ) 주가 전망 2026: 평균 목표가 54달러, 스카이워터 인수와 엔비디아 협업",
           "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOM08zbU5qZ0ZVZ0JuTWZzYXFQVUQyLWZtYzFHMmVoT1FRRlg1VGRsVllYLXJpb0o5aDZsOC1wWGpjQmNaVk1JdE55Z1hrLUMyU0cxX012Q2JVdmtqa0JnTzZOQjhadUJ4ZGM2MXRBTkd5eS1zanRzU3dyVUFTYWxCbHNKSQ?oc=5",
           "source": "Mitrade",
-          "date": "12/14 17:00"
+          "date": "12/22 19:16"
         },
         {
           "title": "66% 하락한 아이온큐(IONQ), 지금이 매수 기회인 이유.",
@@ -254,11 +254,10 @@
           "date": "12/04 17:00"
         }
       ],
-      "change": -0.49,
-      "change_pct": -1.33,
+      "change": -3.53,
+      "change_pct": -9.74,
       "currency": "USD",
       "history": [
-        22.71,
         20.72,
         23.34,
         22.4,
@@ -279,7 +278,8 @@
         29.97,
         33.05,
         36.72,
-        36.23
+        36.23,
+        32.7
       ]
     },
     {
@@ -288,7 +288,7 @@
       "exchange": "NASDAQ",
       "desc": "Claude AI · 인공지능 모델",
       "tag": "생성형 AI",
-      "price": 148.5,
+      "price": 137.85,
       "news": [
         {
           "title": "앤트로픽, 나스닥100 편입 첫날 한때 12% 급락",
@@ -297,23 +297,22 @@
           "date": "12/22 07:05"
         },
         {
-          "title": "[서학개미 레이더] 스페이스X 주가 154달러…챗GPT ‘앤트로픽보다 낫다’",
-          "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9ETHI3M0JCdVQ0bUM0a0xnX2FKZndOVEE0ejBYR3dVSnlVbkFONkkyMjk3YnEtTkxtQTdXMmUwNzExVmVhbmJrdGZB?oc=5",
-          "source": "코인리더스",
-          "date": "12/21 07:04"
+          "title": "앤트로픽은 과연 '타임지의 저주'를 피해갈 수 있을까?",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9WNkZRWWM1VnM1cGNVbHQxd080anp3ZDBDdEpQRzVqRFloTXdSRFVxOHNYbUw3aC04TGZuZWFnR25pTDgyTUI1eEVfYVdBZDE0WUd3MXFBcWtaUQ?oc=5",
+          "source": "한국경제",
+          "date": "12/22 14:26"
         },
         {
-          "title": "앤트로픽, 나스닥100 편입 첫날 10% 급락…클로드 연구 제한 논란",
-          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFA5ckFic2xMTDU1U1F3ckh0dXZNRDdVYzdpY2ZMUXVVTkk0azVGRkdGby05VlJtOXk4T011MWZnOU5TcHBmemxNWGZRZC1fX0hlWFlLOFNvLWJ4ZnY0Vmg3TW5zendNaHV20gFsQVVfeXFMUFhKSHRYZFhWUXhnZTJNNEtqOFVKNDBSNmRjTTRSNnlLU19HZFluZktmVFBhZlVjaDd0MXZmSmdnNEJoQTQwWmp2SDlFQmRWalVveXd4WmFnSEZyZmlwdDZrYzhQcTFiWkk4bEJX?oc=5",
-          "source": "블로터",
-          "date": "12/22 02:36"
+          "title": "젠슨 황, 엔비디아 복귀…앤트로픽 주가 악재?",
+          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1UeWFlVWhDdlFmMnhBMHpsVW9PZk1lWnlMQjdyNHdYWFRuRzhPMFBjYlk3dWplVEM0ZzJkMmJqa3BoS3RDWHVDSnRwR01hV3hJWXVrY0x0YnBDcTRLV2tBRXl3X2VwdUlGM3dvVUg2Mm92TW8?oc=5",
+          "source": "BeInCrypto",
+          "date": "12/20 03:20"
         }
       ],
-      "change": -6.57,
-      "change_pct": -4.24,
+      "change": -10.65,
+      "change_pct": -7.17,
       "currency": "USD",
       "history": [
-        97.17,
         88.91,
         87.64,
         81.91,
@@ -334,7 +333,8 @@
         131.4,
         137.5,
         155.07,
-        148.5
+        148.5,
+        137.85
       ]
     }
   ],
@@ -343,28 +343,28 @@
       "topic": "미국 증시",
       "items": [
         {
-          "title": "SC제일은행 \"내년 글로벌 증시 상승세 지속…미국 주식 선호\"",
-          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1lVHh4YThkREg0WndjNHF0ckNoNXFpamtpdU5VOENGdGhIVFJPTEFndFZoUzl0eEZJSmhPSkRrU19JeWpZUDA5SmllNFFGYzJiTzBvclhiS1RtNjTSAWBBVV95cUxPWWdwcnhueHVWSmxWa29SbWVkS1pQNWlxeXBBbkxyZURGQ2laNWhqLXMtTlRQb1ZqNDdZeldZQ2FWUFFFal9ibHlEZUV2MTVSRTlWRmp2M25idFlZVzJiNkQ?oc=5",
-          "source": "연합뉴스",
-          "date": "12/21 16:44"
+          "title": "[미국증시] 성장주가 가치주보다 싸다…금융위기 후 처음",
+          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1XNTZ4ek5ycDdVUEVGZ3hCQzRielpvVncyZ1BBNjVrclp4TmFGYmdtNlRUU3NJTGQ0d3RzbW9ONFZfVm5JeVdiZ0c5VHdIclZXbWlXeHdOQnhETllhV2F3T0NFRFl1b0pP?oc=5",
+          "source": "자본시장뉴스",
+          "date": "12/22 16:30"
         },
         {
-          "title": "韓, 5년간 미국주식 284조원 쓸어담아…조세피난처 빼면 세계1위",
-          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE93b2w3OGtsSW1KeXNGUE5iaDYzSTZqZGhubkNZX1ZjS1pmMEdjNXE4aU5sUEQxaEoxOHNuOU1yNEpoMm1pQXdwLUtFUUQ0elNmbHc?oc=5",
-          "source": "매일경제 마켓",
-          "date": "12/21 17:39"
+          "title": "미국증시 마감 1시간 前...나스닥 & 반도체주 '급락', 4대지수 '하락'",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBvTzQ4MTVtRDdiNkRob25fcTNEaG4tOS0wM25fdEFtNUczMlFUM24zc0duc1h2M0dXSk9vcjRYaGdJbHpGVzNlbUVfY1V4d1FaUTFkNTJCT2F4VDJISzl4cFcxLW9VblBLbEFvalhqY27SAXNBVV95cUxOcTF0M2MwYjM2aGh4b1A1MjZFMEo5RUNfUW5ZNXgtVjZZOG5adjBVVmZqQ1NVZDVQVENtdVpUY2x1Z1E3ZktuRnRLTTlTS1pVbEtuSHlKYkY2WUNqMW1kcHd6cE5jdG1ReG9sTUhFMHpMYURR?oc=5",
+          "source": "초이스경제",
+          "date": "12/23 05:35"
         },
         {
-          "title": "불확실성 덜어낸 AI株…연말 기술주發 증시 반등 기대↑ [글로벌 레이더]",
-          "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1Qb2hlMmttN3RZNEVUVmNtSGxRRkhPX1EtMDg4Qml3UzN3NmhBSUY5YjhzMmtjNnV2Q2l6WHE1d2p0aTRzZ1NyX1RXelU4U2lseUFyd1JhLTVQQ20xREJNdnZNQQ?oc=5",
-          "source": "에너지경제신문",
-          "date": "12/22 05:00"
+          "title": "미국증시, 엔비디아 4.6% 급락…반도체 매도에 나스닥 1.08% 하락",
+          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1pWlpNMXNob3hpVGtNeHh1Ti1lbkpYU3A0UjRZVTVNR0Z0Q0o1V0NDM0o4SkcwZnlRWVRTWTNlWWduMV9GTlpJWnFFN1Q1b1ZIZVBDdTdSUEMxcGI0b0hNa1NBZnBHTjlPYzRkdk1LYUcwdw?oc=5",
+          "source": "톱스타뉴스",
+          "date": "12/23 06:44"
         },
         {
-          "title": "다시 고개 드는 AI주 강세론…월가, 일제히 랠리 베팅[박신영의 개장전 요것만]",
-          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE0yYkhfalcyNFpyM1U2Yl9LMllSRDYwNnpQV3pKQ0VwQ1U5UHpPUFRhcjBCZlF0RWwzXzFFM3dVV1QweW9Ca2JMX01XS2diaFozdHgtSlNNZ0tCdw?oc=5",
-          "source": "한국경제",
-          "date": "12/22 01:11"
+          "title": "AI·반도체주 반등에 다시 살아난 미국 증시",
+          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9INE1sX1ZjN2FZeDlDQXEyUVdNXzV5bjZyelZGcEpXczRjRTQxU1JiQkdLWWhxYjJjWGFHOFc0S2pkVXJwODVBSHNaVVJ2TVZGTUE?oc=5",
+          "source": "네이버페이 머니스토리",
+          "date": "12/22 14:45"
         }
       ]
     },
@@ -372,28 +372,28 @@
       "topic": "기술주 나스닥",
       "items": [
         {
-          "title": "“나스닥100서 비기술주 덜어냈다”…우리자산운용, 기술주 집중 ETF 주목",
-          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1NWEdjSUE3X3I3WnRLYUd2TlFqMm01Umc5S1dFS0xqaXdTd2diUjI4c0lhekE4aVQ1RjNCVDk2bS1wZUtpYXJ0RHljLUNoQ0U2UXc?oc=5",
-          "source": "매일경제 마켓",
-          "date": "12/21 15:10"
+          "title": "美 반도체 수출규제 강화에 기술주 급락 … 나스닥 1.1% 하락",
+          "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1UU0xDUVlYVWtHMzhEeXFNT2JmelN3YjJyVjhuSHgyWkR4bFRuX25GNWVVM2tfVDFkNkpjZmZvd3B6LWRScGlDZklHUC1FNnA1WTVINlBYWDBjUGgxV1NkdTV3b1JIeGRYZFdibWZyZGVGVUhNcXRFbE54ONIBgAFBVV95cUxNbUVJOWUwY1BhWlZscUstUU9JUHd4OGtFVnRaQ1BxSmFZdFNfN01uekNGQWs5cmk5QnhwTHRqN0lOdUxmWWNublpySENNdjhHOF9hbmxKSjNaTUVYMTNoYzJWa3dlb1gzcm5mVmxONXZJNURLY3dmU3REU1paLUpsMQ?oc=5",
+          "source": "뉴데일리",
+          "date": "12/23 06:49"
         },
         {
-          "title": "뉴욕증시, 기술주 강세에 상승 출발…나스닥 0.73%↑",
-          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOTVh1QndsS0EtYTlqYzYyTmpwTy1pQ3FILXRLaDdwSUVyVTBfZnFoRGJPNjFoa1Jnb3pWWTVjQS1nSXFmNXBlcjJzOHozSk1FRUZJYkRKSW10YTBwamZOT1ptbUpuTnRCS2NRZHV5ZlRrNm1Jand2ckh0aUM2dWlDZ25MU1VjcEdRWDVhSERJOWtQcUxucUotOHN2ZTV2UdIBsgFBVV95cUxNb0w5bGNlZFJVUE1wX3hxTFo0Q1l6NHBkcmxSdmx5TWxRaENiNE9iLUhPWlFXRzI2ekxOcnNJdF8yVDQxQS1UVTZfeWVGU3ZmazB5MWd3S3FsTzBJbDY0dm02VXpvWkVVZ0N2SVpsX0tnUDRUMDIyUnItNEMzQXpja3hFOTNuc0I4cTN0NGZJM05aUEphQmpoNzdmdDF1cnhmc2dUSjZvYU5rWk90enh3LS1B?oc=5",
-          "source": "Chosunbiz",
-          "date": "12/21 23:48"
+          "title": "뉴욕증시, 기술주 강세에 사흘째 상승…나스닥 1.9%↑",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1ZMkpULTRvWGp4c0pxbUJJTWlCWUVMQUdjeWdaZFRyMjAwWC1wLXNHUFItcC1TNHpXUUs1YzA4VFN3eldYZ2VQUFFfUEhFRGgwX2phOFQzem1LUHPSAWBBVV95cUxOVWFSZ25IWllKel9qMXF3TVhINDhGX0NzOElsRXQ5NHlrTHhEMjdiQTBCTGt2ZERSQmFvZ0I4c1NYYW92OW81WjljM1U2bGY0dFFETTJHX3VqbzRlS1BQbEM?oc=5",
+          "source": "연합뉴스",
+          "date": "12/19 06:14"
         },
         {
-          "title": "[뉴욕증시] 기술주 훈풍에 나스닥 2만 5,000선 회복…S&P 500 4거래일 연속 랠리",
-          "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNRThBbkJZVl8wWE1BOUhnR3ozM1dpQi1LNVhGR29aVUxneUZPSVRPRTUwbnpKSGZhQ0ZYVjlBZm52ZXZNTTUzMlFUd09XazB4ZXhNejJvMlUtQnoxTDAxRWRuZWxLdVpCMEdTWW5OVHpSbWlKczhRS3lURktEMHBvUlF3?oc=5",
-          "source": "글로벌이코노믹",
-          "date": "12/22 06:39"
+          "title": "美 반도체 수출 규제에 꺾인 기술주 랠리… 나스닥 1.1% 하락",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFAybDBwZ2llOElIUXpMd1lOUVQ5V3VEX1VHbTM2NkVrZWJiUTNmbW5qaUxkNjRFajJSSlRmMDk0VjBQelptMVRGZDZHUjlwQUVKQ1MzWnJpV1V5aktfN3dhR2ZPX2pONmI5dXJVQjJpaWvSAXRBVV95cUxOU1gtOGhXLUN4eC1XUTNjRXBtOHltMjFtbzhDbjFldnZmc3U2UXg2SGtNUF9BV2JDTzd4Qi1fOVVVZi0wZnlhN0Z1anRJZE5DZV9ZSHdIVndOSEdvOE96cnVsZlFfWjF2TTQ4OHotbEV6NkxjSQ?oc=5",
+          "source": "IT조선",
+          "date": "12/23 06:46"
         },
         {
-          "title": "美증시, 기술주 반등에 상승...‘나스닥100 편입’ 앤트로픽 4% ↓ [데일리국제금융]",
-          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1mS21LYWpPU0puMkdVUGptYWFCNEVCczhGUnVDV2tPNV9Ba3dOQXpWZmlGTjRhZmtNQ0hVdV9ScHY3Y1BUR0twMGVMSmJ3ajZvSWfSAVNBVV95cUxPRWxMNzZmX3RlNG4xbWk5S0kta054dXNHcXBDR3pMRUNVLXJYQ3BQVkpCRWhMTEVPcG4tZ3ZRZWtwVldTaHBiSVN5cGhMUGZkR3QyWQ?oc=5",
-          "source": "서울경제",
-          "date": "12/22 06:49"
+          "title": "나스닥 1.1%↓…\"반도체 규제, AI 붐 늦출 뿐 못 끝낸다\"[월스트리트in]",
+          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQVWx5c3VpVGRRV2E2Q0VRVnFnYkM0Z0RyZ1BPRHozemRWMXRyejh2SXNIVlJyLV9zVjNSNnl6UWJYUGVZbzM1STBBSG01Y0NndG9wb1lmT1A3Y3FhMm9LcV9ucmk2MDM2bkdtcG9jcWNEUEJfS0V0dEJBaFlGb2ZJRQ?oc=5",
+          "source": "이데일리",
+          "date": "12/23 06:45"
         }
       ]
     },
@@ -401,16 +401,16 @@
       "topic": "AI 반도체 시장",
       "items": [
         {
-          "title": "[2027 산업 대전망-① 반도체] AI 반도체 호황의 이면…삼성·SK, 증설보다 수익성 싸움",
-          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1UWjFUWXNYbzE1eEUtbEhHNkc5X2dRcFJCTGhPa3IxWk1objhTZ1A3LWQxclZYZS1SR2dka3pLNXphNlZUTVRPWVlHbTJWM0puQW45RUNwcm5wUFBjZVQyTzZvS0h1aHo1UFZVTQ?oc=5",
-          "source": "뉴시안",
-          "date": "12/22 06:55"
+          "title": "[2026 전자 10대 뉴스] 반도체부터 로봇까지…AI가 바꾼 사업 지형도",
+          "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9BamFzdmdHanp1RHVuVTEtUks1eldGWnZOQjlTWEpCUF90dkFNMmNGejhNWHdoYWk5S2lxeDAyZnFoSVc0enJXUmxZZjZGTnk2RkZUNWtWU1hTNDZQZ1E?oc=5",
+          "source": "뉴스투데이",
+          "date": "12/23 06:29"
         },
         {
-          "title": "GPU 넘어 ASIC으로…AI 반도체 투자 지형 넓어진다",
-          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE40QUpzMWRDb1c2c0JySWptQ1NSRXNLSno1a1pmd1BvM25PWUUxWHFhdklEMlZBY0FqV08tYWk1N1ZDVFlIako5TDVXT1d4ZVMtY0xnNngyOHJEdG1U?oc=5",
-          "source": "뉴스핌",
-          "date": "12/21 17:44"
+          "title": "미국 의회, AI칩 중국 수출 통제 강화…산타랠리 조기 종료 우려[박신영의 개장전 요것만]",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1FSXpJOWFZY2hKVS1UOHF4cFluSkhKc2VCUkJROUJlN3JUVEROWGNGMEtTbkc5dWVNb0tOeC1yXzBIQXlqVElVM2hfSXRmUnExTFFQQ0thWk5SUQ?oc=5",
+          "source": "한국경제",
+          "date": "12/23 00:18"
         },
         {
           "title": "삼성전자 전영현 \"AI 반도체 시장 주도권 확보 위한 경쟁력 갖추겠다\"",
@@ -419,10 +419,10 @@
           "date": "12/20 11:39"
         },
         {
-          "title": "HBM만 무조건 고집할 순 없다···中 AI칩, 메모리 부족이 만든 '선택과 집중'",
-          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9YLTM5RG1YcXdmMF9vRzJyZC13eDlpRFZWTFhVbWF0S3BHWUNQbWsxLV9TeGRWR200LWZmWFNtSlFVT0ZVX1JENnkxOW5wRkJEbDBQWTlvSUw5WDI3YUtTVS16X3NneHduejFKNTlrQ2dWVTjSAXdBVV95cUxPT0tCNGR1MlhUUjdLb2NUWmVfZVFTdjhocktsX1FaeFJLbmFycWphNXhSZXVTb1doek5xaU9URkNKNHFRTW9CYXltSW1falhtWVNaNkxHTFRkYVZmS3JpYkdUXy1tc0JHdXFSTmZEckF1ZmdtSFF3cw?oc=5",
-          "source": "여성경제신문",
-          "date": "12/21 18:00"
+          "title": "AI 반도체 황제 엔비디아 흔들…미국 수출통제까지 겹쳤다",
+          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5talpEdGJJbzhyVXo3YURBZmN3blcwS3d6VFdFNENhRTdJSXh1bVBLbDNZQk4zYmJtaTQ4UVhRMWV0dVRKeEswSGpEbVZ3dmkzWUZVY2huSEVSblhzal9aQ2M4VFNxNE5nNU41b0ZMZHJpTnfSAXdBVV95cUxNMk1ZckQzMFhQXzV3bllNS2F4OHFKRDRibWRLWDVsNHBSY3AzTjk3cENXXzVPbkh2TWJ1R3ZNRW9tdzBoNjlZWWxGVkMwcVdQRkh6MW1ESHZLTVZWVHRSMzlPSVdxZlV5bjBaT05sS2JHb2Zia19jZw?oc=5",
+          "source": "핀포인트뉴스",
+          "date": "12/23 04:27"
         }
       ]
     }
