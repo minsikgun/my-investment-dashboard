@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23 07:28",
+ "updated": "2026-12-24 07:28",
  "companies": [
   {
    "symbol": "TSLA",
@@ -32,10 +32,10 @@
    "name": "NVIDIA",
    "consensus": {
     "symbol": "NVDA",
-    "targetHigh": 465,
-    "targetLow": 78,
-    "targetConsensus": 246.18,
-    "targetMedian": 230
+    "targetHigh": 350,
+    "targetLow": 154,
+    "targetConsensus": 234.34,
+    "targetMedian": 222.5
    },
    "consensus_err": "",
    "analysts": [],
@@ -50,8 +50,8 @@
     "symbol": "PLTR",
     "targetHigh": 262,
     "targetLow": 80,
-    "targetConsensus": 224.35,
-    "targetMedian": 246.5
+    "targetConsensus": 223.43,
+    "targetMedian": 245
    },
    "consensus_err": "",
    "analysts": [],
